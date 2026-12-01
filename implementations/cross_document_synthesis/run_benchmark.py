@@ -131,7 +131,7 @@ async def run(  # noqa: PLR0915 - metered execution and checkpoint lifecycle
     spec = experiment_spec(corpus, method, response_cache=response_cache, models=models)
     report = open_report(output, spec)
     if report["completed"]:
-        report["scores"] = summarize(corpus.questions, report["records"])
+        report["scores"] = summarize(corpus.questions, report["records"], corpus.support_map)
         return report
     spend.session()
     docs, encode, manifest = corpus_vectors(corpus, cache)
@@ -240,7 +240,7 @@ async def run(  # noqa: PLR0915 - metered execution and checkpoint lifecycle
     await asyncio.gather(*(one(q) for q in corpus.questions if q.question_id not in done))
     order = {q.question_id: i for i, q in enumerate(corpus.questions)}
     report["records"].sort(key=lambda row: order[row["question_id"]])
-    report["scores"] = summarize(corpus.questions, report["records"])
+    report["scores"] = summarize(corpus.questions, report["records"], corpus.support_map)
     report["coverage_complete"] = len(report["records"]) == len(corpus.questions)
     report["completed"] = report["coverage_complete"]
     report["execution_success"] = not any(row["failure"] for row in report["records"])
@@ -271,7 +271,11 @@ def main() -> None:
     """Require explicit live execution; saved reports can be inspected offline."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--live", action="store_true")
-    parser.add_argument("--corpus", choices=("musique", "nq", "multihop-rag"), default="musique")
+    parser.add_argument(
+        "--corpus",
+        choices=("musique", "nq", "multihop-rag", "financebench", "financebench-synthetic", "financebench-plus"),
+        default="musique",
+    )
     parser.add_argument(
         "--method", choices=("dense", "decomposition", "ircot", "corrective", "graded-single-pass"), default="dense"
     )
@@ -291,6 +295,18 @@ def main() -> None:
     )
     parser.add_argument("--rewrites", type=Path)
     parser.add_argument("--article-ruling", type=Path)
+    parser.add_argument(
+        "--financebench-root",
+        type=Path,
+        help="RI #3 section folders (default: the ingestion cache ingest_financebench.py writes)",
+    )
+    parser.add_argument(
+        "--multihop-questions",
+        type=Path,
+        action="append",
+        default=[],
+        help="Extra FinanceBench-extension question file, such as the real-evidence multi-hop set; repeatable",
+    )
     args = parser.parse_args()
     if args.per_category < 0 or args.workers < 1:
         parser.error("selection must be non-negative and workers positive")
@@ -301,6 +317,8 @@ def main() -> None:
             args.corpus,
             DEFAULT_CACHE if args.corpus == "musique" else args.cache_dir / args.corpus,
             ruling=args.article_ruling,
+            financebench_root=args.financebench_root,
+            multihop_files=args.multihop_questions,
         )
         if args.rewrites:
             corpus = load_rewrites(args.rewrites, corpus)

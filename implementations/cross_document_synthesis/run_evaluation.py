@@ -54,7 +54,7 @@ def replay(report: dict[str, Any], corpus: Corpus) -> tuple[dict[str, Any], Corp
             or len(generation) > budget
         ):
             raise ValueError("invalid retrieved or generation passage IDs")
-    scores = summarize(selected, report["records"])
+    scores = summarize(selected, report["records"], corpus.support_map)
     if scores != report["scores"]:
         raise ValueError("saved metrics do not replay")
     return report | {
@@ -143,7 +143,8 @@ def compare(
             ):
                 raise ValueError("comparison arms have unmatched inputs or answer settings")
             questions = selected[arm["spec_sha256"]].questions
-            paired = paired_comparison(questions, arm["records"], control["records"])
+            support = selected[arm["spec_sha256"]].support_map
+            paired = paired_comparison(questions, arm["records"], control["records"], support_map=support)
             comparisons.append({"corpus": a["corpus"], "method": a["method"], "control": b["method"], **paired})
             for wording in ("plain", "obfuscated"):
                 subset = [q for q in questions if q.wording == wording]
@@ -159,6 +160,7 @@ def compare(
                                 subset,
                                 [r for r in arm["records"] if r["question_id"] in ids],
                                 [r for r in control["records"] if r["question_id"] in ids],
+                                support_map=support,
                             ),
                         }
                     )
@@ -217,6 +219,8 @@ def main() -> None:
     )
     parser.add_argument("--rewrites", type=Path)
     parser.add_argument("--article-ruling", type=Path)
+    parser.add_argument("--financebench-root", type=Path, help="RI #3 section folders for FinanceBench reports")
+    parser.add_argument("--multihop-questions", type=Path, action="append", default=[])
     args = parser.parse_args()
     reports = [json.loads(path.read_text()) for path in args.reports]
     corrective = [json.loads(path.read_text()) for path in args.corrective_reports] if args.corrective_reports else None
@@ -226,6 +230,8 @@ def main() -> None:
             name,
             DEFAULT_CACHE if name == "musique" else DEFAULT_CACHE.parent / "ri2-complete" / name,
             ruling=args.article_ruling,
+            financebench_root=args.financebench_root,
+            multihop_files=args.multihop_questions,
         )
         corpora[name] = load_rewrites(args.rewrites, corpus) if args.rewrites and name == "musique" else corpus
     result = compare(reports, corpora, corrective_reports=corrective)

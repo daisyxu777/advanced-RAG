@@ -163,6 +163,64 @@ allocation, not on a login node.
 
 [CORPUS.md](CORPUS.md) records source revisions, digests, attribution, and rights.
 
+## FinanceBench corpora
+
+RI #2's methods also run over financial filings, using RI #3's table-aware chunks
+as passages. Three corpora are available to `run_benchmark.py --corpus`:
+
+| Corpus | Filings | Questions | Needs |
+| --- | --- | --- | --- |
+| `financebench-synthetic` | 11 fictional filings | 38 synthetic multi-hop | Nothing; committed in `data/financebench_synthetic/` |
+| `financebench` | RI #3's 84 ingested filings | 150 FinanceBench single-filing, plus any `--multihop-questions` | RI #3 ingestion |
+| `financebench-plus` | Both collections in one index | 150 + 38, plus any `--multihop-questions` | RI #3 ingestion |
+
+The 150 original questions play the role NaturalQuestions plays for MuSiQue: the
+single-hop control. Search covers the whole collection, unlike RI #3, which
+scopes each question to its own filing.
+
+How it differs from MuSiQue:
+
+- **Passages.** Each filing is chunked with RI #3's table-aware chunker at 1,200
+  characters. The passage title is the filing identity plus the section heading,
+  such as `Northwind Robotics 10-K FY2023: ...`, because the title is embedded
+  with the text and is what separates two companies' near-identical statements.
+  Synthetic filings skip Docling: their pipe tables are rebuilt as table grids and
+  chunked by the same code.
+- **Page-level judgments.** Supporting IDs are page keys (`COCACOLA_2022_10K#62`),
+  and `Corpus.support_map` records the pages each passage covers. Retrieved and
+  generation passages are mapped to pages before recall, so any chunk of a gold
+  page counts, and `all_supports_at_k` asks whether every cited page was found.
+- **Two added metrics.** `numeric_recall` is the share of the reference answer's
+  figures the answer states, within 1% or after rounding (token F1 for a reference
+  with no figures). It is a heuristic: a reference that shows its working lists
+  intermediate figures an answer need not repeat. `abstention_correct` is 1 when a
+  method abstains exactly on the unanswerable questions, which also earn full
+  answer credit for abstaining. Paired comparisons judge quality on
+  `numeric_recall` instead of token F1. MuSiQue and NQ scores are unchanged.
+- **Coverage.** A question whose gold page produced no chunk, such as an
+  image-only page, is listed in `provenance["uncovered_questions"]` and left out.
+
+Run the synthetic set first; it needs no ingestion or download:
+
+```bash
+export PYTHONPATH=aieng-advanced-rag
+python implementations/cross_document_synthesis/run_benchmark.py \
+  --live --corpus financebench-synthetic --method ircot --per-category 0 \
+  --output 'Arm Store/ri2-experiments/fb-synth-ircot.json'
+```
+
+For the real filings, run RI #3's `ingest_financebench.py` first (see its
+README), then use `--corpus financebench` or `financebench-plus`. Add the
+real-evidence multi-hop questions with `--multihop-questions <path>`; that file
+quotes FinanceBench evidence and stays local under CC BY-NC 4.0, as RI #3's
+derived files do. `--financebench-root` points at section folders outside the
+default ingestion cache. `run_evaluation.py` takes the same two options when it
+replays FinanceBench reports.
+
+Settings worth recording with each run: the recorded MuSiQue runs cap answers at
+256 completion tokens and five passages, which can be tight for answers that show
+their working or compare two companies' tables.
+
 ## Run an experiment
 
 Inside compute, from the repository root with the bootcamp environment:
@@ -182,7 +240,9 @@ resumption, cache namespaces, score replay, and custom inputs.
 ## Files
 
 - `synthesis_lab/` contains reusable methods, local embedding/runtime helpers,
-  corpus adapters, and scoring.
+  corpus adapters, and scoring. `synthesis_lab/financebench.py` builds the
+  FinanceBench corpora.
+- `data/financebench_synthetic/` holds the committed synthetic filings and questions.
 - `run_benchmark.py`, `run_evaluation.py`, and `export_results.py` run matched
   experiments, replay comparisons, and export compact predictions.
 - `run_dense_baseline.py`, `run_decomposition.py`, and `run_agent_lab.py` expose
