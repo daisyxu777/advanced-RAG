@@ -165,31 +165,51 @@ allocation, not on a login node.
 
 ## FinanceBench corpora
 
-RI #2's methods also run over financial filings, using RI #3's table-aware chunks
-as passages. Three corpora are available to `run_benchmark.py --corpus`:
+RI #2's methods also run over financial filings. Three corpora are available to
+`run_benchmark.py --corpus` and to `load_corpus`:
 
-| Corpus | Filings | Questions | Needs |
-| --- | --- | --- | --- |
-| `financebench-synthetic` | 11 fictional filings | 38 synthetic multi-hop | Nothing; committed in `data/financebench_synthetic/` |
-| `financebench` | RI #3's 84 ingested filings | 150 FinanceBench single-filing, plus any `--multihop-questions` | RI #3 ingestion |
-| `financebench-plus` | Both collections in one index | 150 + 38, plus any `--multihop-questions` | RI #3 ingestion |
+| Corpus | Filings | Questions |
+| --- | --- | --- |
+| `financebench-plus` | 84 real + 11 synthetic, one index | 150 FinanceBench + 32 real-evidence multi-hop + 38 synthetic multi-hop |
+| `financebench` | 84 real | 150 FinanceBench + 32 real-evidence multi-hop |
+| `financebench-synthetic` | 11 synthetic | 38 synthetic multi-hop; needs no download |
 
-The 150 original questions play the role NaturalQuestions plays for MuSiQue: the
-single-hop control. Search covers the whole collection, unlike RI #3, which
-scopes each question to its own filing.
+`financebench-plus` is the default for the team's experiments: each filing
+collection acts as a distractor for the other, and search covers every filing,
+unlike RI #3, which scopes each question to its own filing. The 150 FinanceBench
+questions play the role NaturalQuestions plays for MuSiQue: the single-hop control.
+[`01_query_decomposition_SL.ipynb`](01_query_decomposition_SL.ipynb) loads it,
+compares dense retrieval with decomposition, and breaks results down by dataset.
+
+**Real filings come from one of two sources** (`--financebench-source`):
+
+- `ingested`: RI #3's section folders, all ~11,700 pages of the 84 PDFs, chunked
+  with the table-aware chunker. Run `implementations/table_structured_reasoning/ingest_financebench.py`
+  first. This is the realistic setting.
+- `evidence-pages`: the ~170 pages FinanceBench cites, from the pinned,
+  digest-checked annotation file RI #3 already downloads, chunked into plain
+  1,200-character windows. No PDF download or Docling run, so it is a quick start,
+  but every page in it is a gold page for some question, so retrieval scores are
+  optimistic.
+- `auto` (default) uses `ingested` when the section folders exist and otherwise
+  falls back to `evidence-pages` with a warning. The source is recorded in the
+  corpus provenance, so reports from the two are never treated as the same run.
+
+Synthetic filings (`data/financebench_synthetic/`) skip Docling: their pipe
+tables are rebuilt as table grids and chunked by the same table-aware code.
 
 How it differs from MuSiQue:
 
-- **Passages.** Each filing is chunked with RI #3's table-aware chunker at 1,200
-  characters. The passage title is the filing identity plus the section heading,
-  such as `Northwind Robotics 10-K FY2023: ...`, because the title is embedded
-  with the text and is what separates two companies' near-identical statements.
-  Synthetic filings skip Docling: their pipe tables are rebuilt as table grids and
-  chunked by the same code.
+- **Passages.** The title is the filing identity plus the section heading, such as
+  `Coca-Cola 10-K FY2022: ...`, because the title is embedded with the text and is
+  what separates two companies' near-identical statements.
 - **Page-level judgments.** Supporting IDs are page keys (`COCACOLA_2022_10K#62`),
   and `Corpus.support_map` records the pages each passage covers. Retrieved and
   generation passages are mapped to pages before recall, so any chunk of a gold
   page counts, and `all_supports_at_k` asks whether every cited page was found.
+- **Categories name the dataset.** `single-filing:<question_type>`,
+  `real:<multihop_type>`, and `synthetic:<multihop_type>`, so `--per-category`
+  samples every type of each dataset and scores break down by source.
 - **Two added metrics.** `numeric_recall` is the share of the reference answer's
   figures the answer states, within 1% or after rounding (token F1 for a reference
   with no figures). It is a heuristic: a reference that shows its working lists
@@ -197,29 +217,31 @@ How it differs from MuSiQue:
   method abstains exactly on the unanswerable questions, which also earn full
   answer credit for abstaining. Paired comparisons judge quality on
   `numeric_recall` instead of token F1. MuSiQue and NQ scores are unchanged.
-- **Coverage.** A question whose gold page produced no chunk, such as an
+- **Coverage.** A question whose gold page produced no passage, such as an
   image-only page, is listed in `provenance["uncovered_questions"]` and left out.
-
-Run the synthetic set first; it needs no ingestion or download:
 
 ```bash
 export PYTHONPATH=aieng-advanced-rag
 python implementations/cross_document_synthesis/run_benchmark.py \
-  --live --corpus financebench-synthetic --method ircot --per-category 0 \
-  --output 'Arm Store/ri2-experiments/fb-synth-ircot.json'
+  --live --corpus financebench-plus --method decomposition --per-category 3 \
+  --output 'Arm Store/ri2-experiments/financebench/plus-decomposition.json'
 ```
 
-For the real filings, run RI #3's `ingest_financebench.py` first (see its
-README), then use `--corpus financebench` or `financebench-plus`. Add the
-real-evidence multi-hop questions with `--multihop-questions <path>`; that file
-quotes FinanceBench evidence and stays local under CC BY-NC 4.0, as RI #3's
-derived files do. `--financebench-root` points at section folders outside the
-default ingestion cache. `run_evaluation.py` takes the same two options when it
-replays FinanceBench reports.
+The real-evidence multi-hop set is read from `data/financebench/` by default;
+`--multihop-questions <path>` (repeatable) replaces it. `--financebench-root`
+points at section folders outside the default ingestion cache. `run_evaluation.py`
+takes the same options when it replays FinanceBench reports.
 
-Settings worth recording with each run: the recorded MuSiQue runs cap answers at
-256 completion tokens and five passages, which can be tight for answers that show
-their working or compare two companies' tables.
+Licence: FinanceBench is CC BY-NC 4.0. The loader reads filings and annotations
+from the local cache; reports quote its questions and answers, so keep them in
+`Arm Store/`, which is not committed. The real-evidence question file in
+`data/financebench/` quotes short FinanceBench excerpts; RI #3 keeps all
+FinanceBench-derived files out of the repository, so confirm the team is
+comfortable committing it.
+
+The recorded MuSiQue runs cap answers at 256 completion tokens and five
+passages, which can be tight for answers that show their working or compare two
+companies' tables.
 
 ## Run an experiment
 

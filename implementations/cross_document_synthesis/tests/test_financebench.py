@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 from synthesis_lab import financebench as fb
-from synthesis_lab.corpora import Question, load_corpus
+from synthesis_lab.corpora import Question, load_corpus, load_financebench
 from synthesis_lab.evaluation import figures, numeric_recall, paired_comparison, question_scores, summarize
 
 
@@ -41,7 +41,8 @@ def test_synthetic_corpus_covers_every_gold_page(synthetic):
 def test_unanswerable_rows_keep_their_flag(synthetic):
     flags = {q.question_id: q.answerable for q in synthetic.questions}
     assert sum(not v for v in flags.values()) == 3
-    assert all(q.category == "unanswerable" for q in synthetic.questions if not q.answerable)
+    assert all(q.category == "synthetic:unanswerable" for q in synthetic.questions if not q.answerable)
+    assert all(q.category.startswith("synthetic:") for q in synthetic.questions)
 
 
 def test_passage_titles_carry_filing_identity(synthetic):
@@ -87,9 +88,9 @@ def test_meta_from_name():
     assert fb.meta_from_name("JOHNSON_JOHNSON_2023_8K_dated-2023-08-30").company == "Johnson Johnson"
 
 
-def test_real_corpus_requires_ri3_ingestion(tmp_path):
+def test_ingested_source_requires_ri3_ingestion(tmp_path):
     with pytest.raises(FileNotFoundError, match="ingest_financebench"):
-        load_corpus("financebench", tmp_path, financebench_root=tmp_path)
+        load_corpus("financebench", tmp_path, financebench_root=tmp_path, financebench_source="ingested")
 
 
 def test_extra_question_files_report_uncovered_pages(tmp_path):
@@ -105,6 +106,7 @@ def test_extra_question_files_report_uncovered_pages(tmp_path):
     path.write_text(json.dumps(record) + "\n")
     corpus = load_corpus("financebench-synthetic", tmp_path, multihop_files=[path])
     assert corpus.provenance["uncovered_questions"] == ["extra_00001"]
+    assert fb.multihop_questions(path)[0]["category"] == "real:bridge_entity"
     assert "extra.jsonl" in corpus.provenance["multihop_files"]
     assert len(corpus.questions) == 38
 
@@ -122,7 +124,7 @@ def test_original_questions_map_gold_pages(tmp_path):
     path.write_text(json.dumps(record) + "\n")
     (row,) = fb.original_questions(path)
     assert row["supporting_ids"] == ("3M_2018_10K#59",)
-    assert row["category"] == "single-filing"
+    assert row["category"] == "single-filing:metrics-generated"
 
 
 # ---------------------------------------------------------------------- scoring
@@ -192,3 +194,92 @@ def test_numeric_recall(prediction, reference, expected):
 def test_figures_skip_years_and_letter_glued_numbers():
     assert figures("In 2023 and FY2022 the margin was 18.0% on 2,905") == [(18.0, 1), (2905.0, 0)]
     assert numeric_recall("anything", "Copperline Materials Corp.") is None
+
+
+# ------------------------------------------------------------ real FinanceBench data
+
+
+def _write_annotations(tmp_path):
+    """Write a two-question FinanceBench fixture in the pinned files' schema."""
+    pad = "Net income" + "." * 40 + "   629,551\n\n\n\n"
+    rows = [
+        {
+            "financebench_id": "financebench_id_00001",
+            "question": "What was 3M's FY2018 capex?",
+            "answer": "$1577.00",
+            "doc_name": "3M_2018_10K",
+            "question_type": "metrics-generated",
+            "evidence": [
+                {
+                    "doc_name": "3M_2018_10K",
+                    "evidence_page_num": 59,
+                    "evidence_text": "capex",
+                    "evidence_text_full_page": "CASH FLOWS\n" + pad * 120,
+                }
+            ],
+        },
+        {
+            "financebench_id": "financebench_id_00002",
+            "question": "Coke revenue?",
+            "answer": "$43,004",
+            "doc_name": "COCACOLA_2022_10K",
+            "question_type": "metrics-generated",
+            "evidence": [
+                {
+                    "doc_name": "COCACOLA_2022_10K",
+                    "evidence_page_num": 62,
+                    "evidence_text": "revenue",
+                    "evidence_text_full_page": "INCOME\nNet Operating Revenues 43,004",
+                }
+            ],
+        },
+    ]
+    open_source = tmp_path / "open.jsonl"
+    open_source.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    info = tmp_path / "info.jsonl"
+    info.write_text(
+        json.dumps({"doc_name": "COCACOLA_2022_10K", "company": "Coca-Cola", "doc_type": "10k", "doc_period": 2022})
+        + "\n"
+    )
+    return {"open_source": open_source, "document_information": info}
+
+
+def test_clean_page_drops_padding_but_keeps_lines():
+    assert fb.clean_page("Net income........  629,551 \n\n\n\n  Total   1") == "Net income 629,551\n\nTotal 1"
+
+
+def test_evidence_pages_corpus_chunks_one_page_per_passage(tmp_path):
+    files = _write_annotations(tmp_path)
+    with pytest.warns(UserWarning, match="evidence pages only"):
+        built = fb.build("financebench", financebench_root=tmp_path, multihop_files=[], **files)
+    assert built.provenance["financebench_source"] == "evidence-pages"
+    assert {r["category"] for r in built.rows} == {"single-filing:metrics-generated"}
+    three_m = [p for p in built.passages if p.passage_id.startswith("3M_2018_10K::p059::")]
+    assert len(three_m) > 1
+    assert all(built.support[p.passage_id] == ("3M_2018_10K#59",) for p in three_m)
+    assert all("...." not in p.text for p in three_m)
+    coke = next(p for p in built.passages if p.passage_id.startswith("COCACOLA_2022_10K"))
+    assert coke.title == "Coca-Cola 10-K FY2022: page 63"
+    assert next(p for p in three_m).title.startswith("3M 10-K FY2018")
+
+
+def test_plus_corpus_combines_real_and_synthetic(tmp_path):
+    files = _write_annotations(tmp_path)
+    corpus = load_financebench("financebench-plus", financebench_root=tmp_path, source="evidence-pages", **files)
+    assert sum(q.category.startswith("single-filing:") for q in corpus.questions) == 2
+    assert sum(q.category.startswith("synthetic:") for q in corpus.questions) == 38
+    docs = {pid.split("::")[0] for pid in corpus.support_map}
+    assert {"3M_2018_10K", "COCACOLA_2022_10K", "NORTHWIND_2023_10K"} <= docs
+    # The default real-evidence set cites pages this two-question fixture lacks,
+    # so its answerable questions are reported as uncovered, not silently scored.
+    real_rows = fb.multihop_questions(fb.REAL_MULTIHOP)
+    assert set(corpus.provenance["uncovered_questions"]) == {r["question_id"] for r in real_rows if r["answerable"]}
+    assert "financebench_multihop_real_evidence.jsonl" in corpus.provenance["multihop_files"]
+    unanswerable = [q for q in corpus.questions if q.category == "real:unanswerable"]
+    assert len(unanswerable) == 3
+
+
+def test_explicit_empty_multihop_list_drops_the_defaults(tmp_path):
+    files = _write_annotations(tmp_path)
+    built = fb.build("financebench", financebench_root=tmp_path, source="evidence-pages", multihop_files=[], **files)
+    assert "multihop_files" not in built.provenance

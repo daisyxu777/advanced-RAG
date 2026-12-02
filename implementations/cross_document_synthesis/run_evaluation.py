@@ -221,6 +221,7 @@ def main() -> None:
     parser.add_argument("--article-ruling", type=Path)
     parser.add_argument("--financebench-root", type=Path, help="RI #3 section folders for FinanceBench reports")
     parser.add_argument("--multihop-questions", type=Path, action="append", default=[])
+    parser.add_argument("--financebench-source", choices=("auto", "ingested", "evidence-pages"), default="auto")
     args = parser.parse_args()
     reports = [json.loads(path.read_text()) for path in args.reports]
     corrective = [json.loads(path.read_text()) for path in args.corrective_reports] if args.corrective_reports else None
@@ -231,7 +232,8 @@ def main() -> None:
             DEFAULT_CACHE if name == "musique" else DEFAULT_CACHE.parent / "ri2-complete" / name,
             ruling=args.article_ruling,
             financebench_root=args.financebench_root,
-            multihop_files=args.multihop_questions,
+            multihop_files=args.multihop_questions or None,
+            financebench_source=args.financebench_source,
         )
         corpora[name] = load_rewrites(args.rewrites, corpus) if args.rewrites and name == "musique" else corpus
     result = compare(reports, corpora, corrective_reports=corrective)

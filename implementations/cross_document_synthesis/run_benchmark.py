@@ -305,7 +305,13 @@ def main() -> None:
         type=Path,
         action="append",
         default=[],
-        help="Extra FinanceBench-extension question file, such as the real-evidence multi-hop set; repeatable",
+        help="FinanceBench-extension question file replacing the default multi-hop sets; repeatable",
+    )
+    parser.add_argument(
+        "--financebench-source",
+        choices=("auto", "ingested", "evidence-pages"),
+        default="auto",
+        help="Real filings from RI #3 ingestion or FinanceBench's evidence pages (auto: ingestion when present)",
     )
     args = parser.parse_args()
     if args.per_category < 0 or args.workers < 1:
@@ -318,7 +324,8 @@ def main() -> None:
             DEFAULT_CACHE if args.corpus == "musique" else args.cache_dir / args.corpus,
             ruling=args.article_ruling,
             financebench_root=args.financebench_root,
-            multihop_files=args.multihop_questions,
+            multihop_files=args.multihop_questions or None,
+            financebench_source=args.financebench_source,
         )
         if args.rewrites:
             corpus = load_rewrites(args.rewrites, corpus)

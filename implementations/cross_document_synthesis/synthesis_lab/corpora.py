@@ -60,18 +60,22 @@ def load_corpus(
     *,
     ruling: Path | None = None,
     financebench_root: Path | None = None,
-    multihop_files: Sequence[Path] = (),
+    multihop_files: Sequence[Path] | None = None,
+    financebench_source: str = "auto",
 ) -> Corpus:
     """Load the available corpora; MultiHop-RAG articles need a rights record.
 
     The FinanceBench corpora (``financebench``, ``financebench-synthetic``,
     ``financebench-plus``) are documented in :mod:`synthesis_lab.financebench`.
     ``financebench_root`` overrides where RI #3's section folders are read from,
-    and ``multihop_files`` adds question files in the FinanceBench-extension
-    schema, such as the real-evidence multi-hop set.
+    ``financebench_source`` picks ingested filings or evidence pages, and
+    ``multihop_files`` replaces the default multi-hop question files (None keeps
+    the defaults).
     """
     if name.startswith("financebench"):
-        return load_financebench(name, financebench_root=financebench_root, multihop_files=multihop_files)
+        return load_financebench(
+            name, financebench_root=financebench_root, multihop_files=multihop_files, source=financebench_source
+        )
     if name == "musique":
         passages, questions = load_musique(fetch_musique(dest=cache / "corpus"))
         return Corpus(
@@ -126,46 +130,39 @@ def load_financebench(
     name: str,
     *,
     financebench_root: Path | None = None,
-    multihop_files: Sequence[Path] = (),
-    originals: Path | None = None,
+    multihop_files: Sequence[Path] | None = None,
+    source: str = "auto",
+    open_source: Path | None = None,
+    document_information: Path | None = None,
 ) -> Corpus:
     """Build a FinanceBench corpus with page-level judgments.
 
-    - ``financebench``: RI #3's ingested filings, the 150 original questions, and
-      any ``multihop_files``.
+    - ``financebench``: real filings; FinanceBench's 150 single-filing questions
+      and the real-evidence multi-hop set.
     - ``financebench-synthetic``: the committed synthetic filings and their 38
-      questions. Needs no ingestion and no download.
-    - ``financebench-plus``: real and synthetic filings in one collection, so the
-      real filings act as distractors for the synthetic questions; the 150
-      originals, the 38 synthetic questions, and any ``multihop_files``.
+      questions. Needs no download.
+    - ``financebench-plus``: real and synthetic filings in one collection, so each
+      acts as a distractor for the other; all three question sets.
+
+    ``source`` picks where real filings come from (see
+    :mod:`synthesis_lab.financebench`): ``ingested`` RI #3 section folders,
+    ``evidence-pages`` from the pinned annotations, or ``auto``. Questions whose
+    gold pages produced no passage are listed in
+    ``provenance["uncovered_questions"]`` and left out.
     """
     from . import financebench as fb  # noqa: PLC0415
 
-    if name not in fb.CORPORA:
-        raise ValueError(f"unknown FinanceBench corpus {name!r}; choose from {fb.CORPORA}")
-    filings: dict[str, Any] = {}
-    meta: dict[str, Any] = {}
-    rows: list[dict[str, Any]] = []
-    provenance: dict[str, Any] = {"chunking": f"table_aware/{fb.MAX_CHARS}", "judgment": "page"}
-    if name in ("financebench", "financebench-plus"):
-        filings.update(fb.chunk_real(financebench_root or fb.default_ingestion_root()))
-        rows += fb.original_questions(originals)
-        from aieng.advanced_rag.corpora.financebench import FINANCEBENCH_COMMIT  # noqa: PLC0415
-
-        provenance["financebench_commit"] = FINANCEBENCH_COMMIT
-    if name in ("financebench-synthetic", "financebench-plus"):
-        filings.update(fb.chunk_synthetic())
-        meta.update(fb.synthetic_meta())
-        rows += fb.multihop_questions(fb.SYNTHETIC_QUESTIONS)
-        provenance["synthetic_pages_sha256"] = fb.file_digest(fb.SYNTHETIC_PAGES)
-        provenance["synthetic_questions_sha256"] = fb.file_digest(fb.SYNTHETIC_QUESTIONS)
-    for path in multihop_files:
-        rows += fb.multihop_questions(path)
-        provenance.setdefault("multihop_files", {})[Path(path).name] = fb.file_digest(path)
-    passages, support = fb.filings_to_passages(filings, meta)
-    covered = {key for keys in support.values() for key in keys}
+    built = fb.build(
+        name,
+        source=source,
+        financebench_root=financebench_root,
+        multihop_files=multihop_files,
+        open_source=open_source,
+        document_information=document_information,
+    )
+    covered = {key for keys in built.support.values() for key in keys}
     questions, uncovered = [], []
-    for r in rows:
+    for r in built.rows:
         # A gold page that produced no chunk (an image-only page, or a filing not
         # in this collection) makes the question unanswerable before retrieval.
         if r["answerable"] and not set(r["supporting_ids"]) <= covered:
@@ -183,10 +180,11 @@ def load_financebench(
         )
     if len({q.question_id for q in questions}) != len(questions):
         raise ValueError("duplicate question IDs across FinanceBench question files")
-    provenance["corpus_sha256"] = fb.passages_digest(passages)
+    provenance = dict(built.provenance)
+    provenance["corpus_sha256"] = fb.passages_digest(built.passages)
     provenance["questions_sha256"] = hashlib.sha256(json.dumps([q.question_id for q in questions]).encode()).hexdigest()
     provenance["uncovered_questions"] = uncovered
-    return Corpus(name, tuple(passages), tuple(questions), provenance, support_map=support)
+    return Corpus(name, tuple(built.passages), tuple(questions), provenance, support_map=built.support)
 
 
 def load_rewrites(path: Path, corpus: Corpus) -> Corpus:
