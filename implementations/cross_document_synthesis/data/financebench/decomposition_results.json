@@ -1,0 +1,817 @@
+[
+  {
+    "question_id":"real_xdoc_mh_id_00001",
+    "question":"What was the compound annual growth rate of Adobe's operating cash flow from FY2015 to FY2022? Use the FY2015 and FY2022 10-Ks.",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"About 27.0% per year: from $1,469.5M in FY2015 to $7,838M in FY2022 (7 years).",
+    "generated_answer":"26.8%",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ADOBE_2022_10K::page_53",
+      "ADOBE_2022_10K::page_56",
+      "ADOBE_2015_10K::page_62",
+      "ADOBE_2017_10K::page_60",
+      "ADOBE_2016_10K::page_61"
+    ],
+    "cited_ids":[
+      "ADOBE_2015_10K::page_62",
+      "ADOBE_2022_10K::page_56"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.701330748
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00002",
+    "question":"How did Adobe's operating margin change between FY2014 and FY2022?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"It rose from 10.0% in FY2014 (412,685\/4,147,065, $ thousands) to 34.6% in FY2022 (6,098\/17,606, $ millions).",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ADOBE_2022_10K::page_53",
+      "ADOBE_2016_10K::page_61",
+      "ADOBE_2017_10K::page_56",
+      "ADOBE_2022_10K::page_56",
+      "ADOBE_2015_10K::page_58"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.02714275
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00003",
+    "question":"What share of Adobe's total revenue came from subscriptions in FY2014 versus FY2022?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"50.1% in FY2014 vs 93.1% in FY2022.",
+    "generated_answer":"FY2014: 50.07%; FY2022: 93.08%",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ADOBE_2022_10K::page_53",
+      "ADOBE_2016_10K::page_61",
+      "ADOBE_2017_10K::page_56",
+      "ADOBE_2022_10K::page_56",
+      "ADOBE_2015_10K::page_58"
+    ],
+    "cited_ids":[
+      "ADOBE_2016_10K::page_61",
+      "ADOBE_2022_10K::page_53"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.03036623
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00004",
+    "question":"Adobe's FY2015 operating cash flow appears in both its FY2015 and FY2017 10-Ks. Are the FY2015 working-capital line items presented the same way in both filings?",
+    "hop_count":3,
+    "multihop_type":"conflicting_sources",
+    "answerable":true,
+    "expected_answer":"No. Total FY2015 operating cash flow is identical ($1,469,502K) in both, but line items were reclassified: 'Accrued expenses' is $(5,944)K in the FY2015 10-K vs $(22,564)K in the FY2017 10-K, and 'Income taxes payable' is $29,801K vs $97,934K. The FY2017 filing also no longer shows a separate 'Tax benefit from stock-based compensation' line.",
+    "generated_answer":"No",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ADOBE_2022_10K::page_56",
+      "ADOBE_2022_10K::page_53",
+      "ADOBE_2017_10K::page_60",
+      "ADOBE_2015_10K::page_62",
+      "ADOBE_2017_10K::page_56"
+    ],
+    "cited_ids":[
+      "ADOBE_2015_10K::page_62",
+      "ADOBE_2017_10K::page_60"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.051684271
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00005",
+    "question":"How did Adobe's total share repurchases over FY2020\u2013FY2022 compare with FY2015\u2013FY2017?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"FY2020\u2013FY2022: $13,550M (3,050 + 3,950 + 6,550). FY2015\u2013FY2017: $2,800M (625,000 + 1,075,000 + 1,100,000 in $ thousands). Recent buybacks were about 4.8x the earlier period.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ADOBE_2022_10K::page_53",
+      "ADOBE_2016_10K::page_61",
+      "ADOBE_2017_10K::page_56",
+      "ADOBE_2022_10K::page_56",
+      "ADOBE_2015_10K::page_58"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.5,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.04552391
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00006",
+    "question":"How did Coca-Cola's net operating revenues and gross margin in FY2022 compare with FY2015?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Revenues fell 2.9% ($44,294M \u2192 $43,004M) and gross margin declined from 60.5% to 58.1%.",
+    "generated_answer":"In FY2022, net operating revenues were $43,004 million with a gross margin of 58.14%, compared to $44,294 million and a gross margin of 60.53% in FY2015.",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "COCACOLA_2022_10K::page_62",
+      "COCACOLA_2021_10K::page_61",
+      "COCACOLA_2017_10K::page_73",
+      "COCACOLA_2022_10K::page_65",
+      "COCACOLA_2017_10K::page_75"
+    ],
+    "cited_ids":[
+      "COCACOLA_2017_10K::page_73",
+      "COCACOLA_2022_10K::page_62"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.037734765
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00007",
+    "question":"Compare Coca-Cola's effective tax rate on continuing operations in FY2017 with FY2022.",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"FY2017: 82.5% (5,560\/6,742), an outlier year with tax expense near pretax income. FY2022: 18.1% (2,115\/11,686).",
+    "generated_answer":"FY2017: 82.47%; FY2022: 18.10%",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "COCACOLA_2017_10K::page_73",
+      "COCACOLA_2022_10K::page_62",
+      "COCACOLA_2021_10K::page_61",
+      "COCACOLA_2022_10K::page_65",
+      "COCACOLA_2017_10K::page_75"
+    ],
+    "cited_ids":[
+      "COCACOLA_2017_10K::page_73",
+      "COCACOLA_2022_10K::page_62"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.028104171
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00008",
+    "question":"Did PepsiCo's free cash flow (operating cash flow minus capital spending) grow between FY2019 and FY2022?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Slightly: FY2019 FCF $5,417M (9,649 \u2212 4,232) vs FY2022 $5,604M (10,811 \u2212 5,207), up 3.5%.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "PEPSICO_2022_10K::page_63",
+      "PEPSICO_2021_10K::page_62",
+      "PEPSICO_2023_8K_dated-2023-05-30::page_1",
+      "PEPSICO_2023Q1_EARNINGS::page_0",
+      "PEPSICO_2022_10K::page_77"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.039697385
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00009",
+    "question":"Applying PepsiCo's raised FY2023 organic revenue growth guidance to its FY2022 net revenue, what FY2023 revenue does that roughly imply, and why is this only an approximation?",
+    "hop_count":3,
+    "multihop_type":"guidance_vs_actual",
+    "answerable":true,
+    "expected_answer":"About $93,303M (86,392 \u00d7 1.08). It's approximate because organic growth excludes foreign exchange and M&A effects; reported revenue will differ (Q1 2023 already had a \u22122.5% FX impact).",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "PEPSICO_2023Q1_EARNINGS::page_0",
+      "PEPSICO_2022_10K::page_61",
+      "PEPSICO_2022_10K::page_77",
+      "PEPSICO_2021_10K::page_62",
+      "PEPSICO_2022_10K::page_63"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.036092489
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00010",
+    "question":"In FY2022, which had higher gross and operating margins: Coca-Cola or PepsiCo?",
+    "hop_count":2,
+    "multihop_type":"cross_company_comparison",
+    "answerable":true,
+    "expected_answer":"Coca-Cola: gross 58.1%, operating 25.4%. PepsiCo: gross 53.0%, operating 13.3%. Coca-Cola is higher on both.",
+    "generated_answer":"Coca-Cola had a higher gross margin, while PepsiCo had a higher operating margin.",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "COCACOLA_2022_10K::page_62",
+      "PEPSICO_2021_10K::page_62",
+      "PEPSICO_2022_10K::page_61",
+      "COCACOLA_2021_10K::page_61",
+      "PEPSICO_2022_10K::page_63"
+    ],
+    "cited_ids":[
+      "COCACOLA_2022_10K::page_62",
+      "PEPSICO_2022_10K::page_61"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.027631339
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00011",
+    "question":"Compare Coca-Cola's and PepsiCo's FY2022 capital intensity (capex as a % of revenue).",
+    "hop_count":2,
+    "multihop_type":"cross_company_comparison",
+    "answerable":true,
+    "expected_answer":"PepsiCo 6.0% (5,207\/86,392) vs Coca-Cola 3.5% (1,484\/43,004). PepsiCo is more capital-intensive.",
+    "generated_answer":"Coca-Cola's FY2022 capital intensity was approximately 3.45% (capex of $1,484 million on net operating revenues of $43,004 million), while PepsiCo's FY2022 capital intensity was approximately 6.03% (capital spending of $5,207 million on net revenue of $86,392 million).",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "COCACOLA_2022_10K::page_65",
+      "COCACOLA_2022_10K::page_62",
+      "PEPSICO_2022_10K::page_63",
+      "PEPSICO_2022_10K::page_61",
+      "COCACOLA_2017_10K::page_75"
+    ],
+    "cited_ids":[
+      "COCACOLA_2022_10K::page_62",
+      "COCACOLA_2022_10K::page_65",
+      "PEPSICO_2022_10K::page_61",
+      "PEPSICO_2022_10K::page_63"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.039026032
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00012",
+    "question":"Which grew revenue faster from FY2021 to FY2022: Coca-Cola or PepsiCo?",
+    "hop_count":2,
+    "multihop_type":"cross_company_comparison",
+    "answerable":true,
+    "expected_answer":"Coca-Cola 11.3% (38,655 \u2192 43,004) vs PepsiCo 8.7% (79,474 \u2192 86,392).",
+    "generated_answer":"Coca-Cola grew revenue faster (11.25% vs. 8.70%)",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "COCACOLA_2021_10K::page_61",
+      "COCACOLA_2022_10K::page_62",
+      "PEPSICO_2022_10K::page_61",
+      "PEPSICO_2023Q1_EARNINGS::page_0",
+      "PEPSICO_2022_10K::page_63"
+    ],
+    "cited_ids":[
+      "COCACOLA_2021_10K::page_61",
+      "COCACOLA_2022_10K::page_62",
+      "PEPSICO_2022_10K::page_61"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.035498353
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00013",
+    "question":"How did J&J's 2023 adjusted operational EPS guidance change between its January 2023 earnings release and its August 2023 8-K, and why?",
+    "hop_count":3,
+    "multihop_type":"guidance_vs_actual",
+    "answerable":true,
+    "expected_answer":"It went from $10.50 (Jan 24, 2023) to $9.90\u2013$10.00 (Aug 30, 2023), a midpoint $0.55 lower. The 8-K guidance reflects the Kenvue separation: the Consumer Health business is now presented as discontinued operations, so guidance covers only Pharmaceutical and MedTech.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_0",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_1",
+      "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30::page_3",
+      "JOHNSON_JOHNSON_2023Q2_EARNINGS::page_9",
+      "AMCOR_2023Q4_EARNINGS::page_11"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.036706785
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00014",
+    "question":"The business J&J began reporting as discontinued operations in August 2023 accounted for what share of J&J's Q4 2022 sales?",
+    "hop_count":2,
+    "multihop_type":"bridge_entity",
+    "answerable":true,
+    "expected_answer":"Consumer Health: $3,767M of $23,706M, or 15.9%.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30::page_3",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_0",
+      "JOHNSON_JOHNSON_2022_10K::page_27",
+      "JOHNSON_JOHNSON_2022_10K::page_46",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_1"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.030739027
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00015",
+    "question":"How do the cash proceeds J&J secured from the Kenvue separation compare with its cash and short-term loans at year-end 2022?",
+    "hop_count":2,
+    "multihop_type":"multi_document_compute",
+    "answerable":true,
+    "expected_answer":"$13.2B of proceeds equals about 93.4% of year-end 2022 cash and cash equivalents ($14,127M) and exceeds loans and notes payable ($12,771M).",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30::page_3",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_0",
+      "JOHNSON_JOHNSON_2023Q2_EARNINGS::page_9",
+      "JOHNSON_JOHNSON_2022_10K::page_45",
+      "JPMORGAN_2022Q2_10Q::page_20"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.029574968
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00016",
+    "question":"Does J&J's FY2022 GAAP net earnings in its Q4 2022 earnings release match the 10-K, and how much higher were adjusted net earnings?",
+    "hop_count":3,
+    "multihop_type":"counterparty_reconciliation",
+    "answerable":true,
+    "expected_answer":"Yes, both show $17,941M. Adjusted net earnings were $27,038M, $9,097M (50.7%) higher, excluding intangible amortization and special items.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_0",
+      "JOHNSON_JOHNSON_2023Q2_EARNINGS::page_9",
+      "BESTBUY_2024Q2_10Q::page_19",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_1",
+      "JOHNSON_JOHNSON_2022_10K::page_46"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.037384523
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00017",
+    "question":"Was J&J's Q2 2023 effective tax rate higher or lower than its full-year FY2022 rate?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Higher: 23.9% in Q2 2023 vs 17.4% for FY2022 (3,784\/21,725).",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "JOHNSON_JOHNSON_2023Q2_EARNINGS::page_9",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_0",
+      "BESTBUY_2024Q2_10Q::page_19",
+      "JOHNSON_JOHNSON_2022Q4_EARNINGS::page_1",
+      "JOHNSON_JOHNSON_2022_10K::page_45"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.5,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.028427707
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00018",
+    "question":"Amcor's FY2023 earnings release shows 'Interest expense, net' of $259M. Reconcile this with the FY2023 10-K income statement.",
+    "hop_count":2,
+    "multihop_type":"counterparty_reconciliation",
+    "answerable":true,
+    "expected_answer":"It equals 10-K interest expense of $290M less interest income of $31M (290 \u2212 31 = 259).",
+    "generated_answer":"Interest expense of $290 million minus interest income of $31 million equals $259 million",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "AMCOR_2023Q4_EARNINGS::page_11",
+      "AMCOR_2023_10K::page_49",
+      "AMCOR_2020_10K::page_49",
+      "AMCOR_2023_10K::page_51",
+      "AMCOR_2022_8K_dated-2022-07-01::page_1"
+    ],
+    "cited_ids":[
+      "AMCOR_2023Q4_EARNINGS::page_11",
+      "AMCOR_2023_10K::page_49"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.032184727
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00019",
+    "question":"Amcor's 10-K reports a pre-tax gain of $215M on selling its Russian business, while its FY2023 adjusted-earnings reconciliation shows a Russia-Ukraine adjustment of only \u2212$90M. Why do they differ, and what does that imply?",
+    "hop_count":3,
+    "multihop_type":"conflicting_sources",
+    "answerable":true,
+    "expected_answer":"The \u2212$90M adjustment nets the $215M disposal gain against incremental restructuring and other costs incurred to offset the divested earnings. That implies roughly $125M (215 \u2212 90) of related costs in FY2023.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "AMCOR_2023_10K::page_63",
+      "AMCOR_2023Q4_EARNINGS::page_11",
+      "AMCOR_2023Q2_10Q::page_14",
+      "AMCOR_2023_10K::page_49",
+      "AMCOR_2023_10K::page_51"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.039050921
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00020",
+    "question":"What was Amcor's net debt to adjusted EBITDA at the end of FY2023, and how did it change from FY2022?",
+    "hop_count":2,
+    "multihop_type":"multi_document_compute",
+    "answerable":true,
+    "expected_answer":"FY2023: net debt $6,057M (13 + 80 + 6,653 \u2212 689) \/ adjusted EBITDA $2,018M = 3.0x. FY2022: $5,715M (14 + 136 + 6,340 \u2212 775) \/ $2,117M = 2.7x. Leverage rose.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "AMCOR_2023Q4_EARNINGS::page_11",
+      "AMCOR_2023_10K::page_51",
+      "AMCOR_2020_10K::page_49",
+      "AMCOR_2023_10K::page_49",
+      "AMCOR_2022_8K_dated-2022-07-01::page_1"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.031383726
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00021",
+    "question":"Foot Locker appointed a new CEO effective September 1, 2022. What company did she previously lead, and what net sales outlook did that company give for its next fiscal year?",
+    "hop_count":2,
+    "multihop_type":"bridge_entity",
+    "answerable":true,
+    "expected_answer":"Mary Dillon, former CEO and Executive Chair of Ulta Beauty. Ulta guided fiscal 2023 net sales of $10.95B\u2013$11.05B, about 7.8% above fiscal 2022's $10.2B at the midpoint. Note: the document labelled ULTABEAUTY_2023Q4_EARNINGS reports fiscal 2022 results.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "FOOTLOCKER_2022_8K_dated_2022-08-19::page_1",
+      "BESTBUY_2023_10K::page_50",
+      "FOOTLOCKER_2022_8K_dated-2022-05-20::page_1",
+      "CORNING_2022_10K::page_23",
+      "NIKE_2023_10K::page_61"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.3333333333,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.039220426
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00022",
+    "question":"Foot Locker's CEO appointed in 2022 once ran a division of a large food and beverage company in the corpus. Name the company and give its FY2022 net revenue.",
+    "hop_count":2,
+    "multihop_type":"bridge_entity",
+    "answerable":true,
+    "expected_answer":"PepsiCo (she was President of its Quaker Foods division in 2004\u20132005). PepsiCo's FY2022 net revenue was $86,392M.",
+    "generated_answer":"PepsiCo, Inc., $86,392 million",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "FOOTLOCKER_2022_8K_dated_2022-08-19::page_1",
+      "PEPSICO_2022_10K::page_61",
+      "FOOTLOCKER_2022_8K_dated-2022-05-20::page_1",
+      "PEPSICO_2022_10K::page_63",
+      "BESTBUY_2023_10K::page_50"
+    ],
+    "cited_ids":[
+      "FOOTLOCKER_2022_8K_dated_2022-08-19::page_1",
+      "PEPSICO_2022_10K::page_61"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.038784522
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00023",
+    "question":"MGM Resorts and Ulta Beauty each announced a $2.0 billion share repurchase program in March 2022. How much of each program had been used by their fiscal 2022 year-ends?",
+    "hop_count":2,
+    "multihop_type":"cross_company_comparison",
+    "answerable":true,
+    "expected_answer":"MGM used about $1.52B (~76%), with $475.0M remaining at Dec 31, 2022. Ulta used $900M (45%), with $1.1B remaining at Jan 28, 2023.",
+    "generated_answer":"MGM: not stated; Ulta Beauty: $900.0 million",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "MGMRESORTS_2022_10K::page_31",
+      "ULTABEAUTY_2023Q4_EARNINGS::page_2",
+      "MGMRESORTS_2020_10K::page_64",
+      "ULTABEAUTY_2023_10K::page_56",
+      "MGMRESORTS_2022Q4_EARNINGS::page_12"
+    ],
+    "cited_ids":[
+      "MGMRESORTS_2022_10K::page_31",
+      "ULTABEAUTY_2023Q4_EARNINGS::page_2"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.035191907
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00024",
+    "question":"Best Buy's Q2 FY2024 10-Q and its FY2023 10-K report different cash figures for January 28, 2023. What are they, why do they differ, and how much did cash and equivalents fall by July 29, 2023?",
+    "hop_count":3,
+    "multihop_type":"conflicting_sources",
+    "answerable":true,
+    "expected_answer":"The 10-Q shows cash and cash equivalents of $1,874M; the 10-K cash flow statement shows $2,253M because it includes restricted cash (difference $379M). Cash and equivalents fell to $1,093M by July 29, 2023, down 41.7%.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "BESTBUY_2019_10K::page_51",
+      "BESTBUY_2024Q2_10Q::page_17",
+      "BESTBUY_2024Q2_10Q::page_16",
+      "BESTBUY_2023_10K::page_50",
+      "PAYPAL_2022_10K::page_60"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.0,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.054861247
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00025",
+    "question":"If Best Buy's second-half FY2024 operating income matched the second half of FY2023, what would full-year FY2024 operating income be, and how would it compare with FY2023?",
+    "hop_count":2,
+    "multihop_type":"multi_document_compute",
+    "answerable":true,
+    "expected_answer":"About $1,621M: H1 FY2024 $659M + H2 FY2023 $962M (1,795 \u2212 833). That is 9.7% below FY2023's $1,795M.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "BESTBUY_2024Q2_10Q::page_17",
+      "BESTBUY_2024Q2_10Q::page_16",
+      "BESTBUY_2023_10K::page_50",
+      "BESTBUY_2023_10K::page_39",
+      "BESTBUY_2023_10K::page_41"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.5,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.045747175
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00026",
+    "question":"How do Best Buy's cumulative share repurchases over FY2021\u2013FY2023 compare with its total equity at the end of FY2019?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Repurchases totalled $4,828M (312 + 3,502 + 1,014), about 1.46x total equity of $3,306M at February 2, 2019.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "BESTBUY_2023_10K::page_50",
+      "BESTBUY_2019_10K::page_51",
+      "MGMRESORTS_2022_10K::page_31",
+      "BESTBUY_2024Q2_10Q::page_16",
+      "BESTBUY_2024Q2_10Q::page_17"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":0.5,
+    "all_supports_at_5":0.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.032467306
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00027",
+    "question":"Lockheed Martin's total stockholders' equity more than tripled between December 31, 2019 and December 31, 2021. How much of the increase came from accumulated other comprehensive loss versus retained earnings?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Equity rose $7,832M (3,127 \u2192 10,959). AOCI improved $4,548M (\u221215,554 \u2192 \u221211,006), about 58% of the increase. Retained earnings added $3,199M (18,401 \u2192 21,600). Accrued pension liabilities fell from $13,234M to $8,319M over the same period.",
+    "generated_answer":"Retained earnings increased by $3,199 million (from $18,401 million to $21,600 million) and accumulated other comprehensive loss decreased by $4,548 million (from $(15,554) million to $(11,006) million, representing a $4,548 million reduction in loss\/increase in equity).",
+    "abstained":false,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "LOCKHEEDMARTIN_2020_10K::page_68",
+      "LOCKHEEDMARTIN_2021_10K::page_67",
+      "LOCKHEEDMARTIN_2020_10K::page_66",
+      "LOCKHEEDMARTIN_2022_10K::page_62",
+      "BOEING_2018_10K::page_51"
+    ],
+    "cited_ids":[
+      "LOCKHEEDMARTIN_2020_10K::page_68",
+      "LOCKHEEDMARTIN_2021_10K::page_67"
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":1.0,
+    "elapsed_seconds":0.043289148
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00028",
+    "question":"What was Lockheed Martin's net sales CAGR from 2018 to 2022, and did its operating margin improve over that period?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Sales CAGR about 5.3% ($53,762M \u2192 $65,984M). Operating margin declined from 13.6% to 12.7%.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "LOCKHEEDMARTIN_2021_10K::page_67",
+      "LOCKHEEDMARTIN_2022_10K::page_62",
+      "LOCKHEEDMARTIN_2020_10K::page_68",
+      "LOCKHEEDMARTIN_2020_10K::page_66",
+      "BOEING_2022_10K::page_54"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.030207826
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00029",
+    "question":"How did Walmart's operating margin and dividends declared per share change from FY2016 to FY2019?",
+    "hop_count":2,
+    "multihop_type":"temporal_cross_document",
+    "answerable":true,
+    "expected_answer":"Operating margin fell from 5.0% (24,105\/482,130) to 4.3% (21,957\/514,405). Dividends per share rose from $1.96 to $2.08 (6.1%).",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "WALMART_2020_10K::page_55",
+      "WALMART_2020_10K::page_50",
+      "WALMART_2018_10K::page_56",
+      "WALMART_2018_10K::page_58",
+      "WALMART_2019_10K::page_47"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":1.0,
+    "all_supports_at_5":1.0,
+    "citation_recall":0.0,
+    "elapsed_seconds":0.035869441
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00030",
+    "question":"How did Ulta Beauty's actual fiscal 2023 net sales compare with its fiscal 2023 outlook?",
+    "hop_count":2,
+    "multihop_type":"unanswerable",
+    "answerable":false,
+    "expected_answer":"Not answerable from the corpus. ULTABEAUTY_2023Q4_EARNINGS reports fiscal 2022 results and gives the fiscal 2023 outlook ($10.95B\u2013$11.05B); no document reports fiscal 2023 actuals.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "ULTABEAUTY_2023Q4_EARNINGS::page_2",
+      "ULTABEAUTY_2023Q4_EARNINGS::page_1",
+      "ULTABEAUTY_2023_10K::page_56",
+      "ULTABEAUTY_2023_10K::page_0",
+      "BESTBUY_2023_10K::page_50"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":null,
+    "all_supports_at_5":null,
+    "citation_recall":null,
+    "elapsed_seconds":0.036984927
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00031",
+    "question":"What organic revenue growth did PepsiCo actually deliver for full-year 2023?",
+    "hop_count":1,
+    "multihop_type":"unanswerable",
+    "answerable":false,
+    "expected_answer":"Not answerable from the corpus. Only the Q1 2023 release is included, which raised full-year guidance to 8%; no full-year 2023 results are available.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"decomposed",
+    "retrieved_ids":[
+      "PEPSICO_2023Q1_EARNINGS::page_0",
+      "PEPSICO_2022_10K::page_61",
+      "PEPSICO_2021_10K::page_62",
+      "PEPSICO_2022_10K::page_63",
+      "PEPSICO_2022_10K::page_77"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":null,
+    "all_supports_at_5":null,
+    "citation_recall":null,
+    "elapsed_seconds":0.0254901
+  },
+  {
+    "question_id":"real_xdoc_mh_id_00032",
+    "question":"What were Foot Locker's net sales in fiscal 2022?",
+    "hop_count":2,
+    "multihop_type":"unanswerable",
+    "answerable":false,
+    "expected_answer":"Not answerable from the corpus. The only Foot Locker documents are two 8-Ks (CEO appointment and shareholder vote results), neither of which reports net sales.",
+    "generated_answer":"Not stated in the provided sources.",
+    "abstained":true,
+    "plan_outcome":"invalid-plan",
+    "retrieved_ids":[
+      "FOOTLOCKER_2022_8K_dated_2022-08-19::page_1",
+      "FOOTLOCKER_2022_8K_dated-2022-05-20::page_1",
+      "BESTBUY_2023_10K::page_50",
+      "ULTABEAUTY_2023Q4_EARNINGS::page_2",
+      "CORNING_2022_10K::page_23"
+    ],
+    "cited_ids":[
+
+    ],
+    "recall_at_5":null,
+    "all_supports_at_5":null,
+    "citation_recall":null,
+    "elapsed_seconds":0.018081705
+  }
+]
