@@ -89,6 +89,9 @@ def question_scores(
     figures). ``abstention_correct`` is 1 when the method abstained exactly when
     the question is unanswerable. An unanswerable question earns full answer
     credit for abstaining and none for answering.
+
+    A row carrying a ``judgement`` from :mod:`synthesis_lab.judging` adds
+    ``answer_correct`` and ``answer_grounded``.
     """
     abstained = bool(row.get("abstained", True)) or bool(row.get("failure"))
     if not question.answerable:
@@ -133,6 +136,10 @@ def question_scores(
     if support_map is not None:
         result["numeric_recall"] = numeric
         result["abstention_correct"] = float(abstained != question.answerable)
+    if "judgement" in row:
+        # Verdicts from the shared answer judge (synthesis_lab.judging).
+        result["answer_correct"] = float(bool(row["judgement"]["correct"]))
+        result["answer_grounded"] = float(bool(row["judgement"]["grounded"]))
     return result
 
 
@@ -205,6 +212,9 @@ def paired_comparison(
     keys = ["exact_match", "token_f1", "recall_at_5", "generation_all_supports"]
     if support_map is not None:
         keys += ["numeric_recall", "abstention_correct"]
+    judged = all("judgement" in r for r in [*arm, *control])
+    if judged:
+        keys += ["answer_correct", "answer_grounded"]
     for key in keys:
         differences = np.asarray(
             [
@@ -228,7 +238,7 @@ def paired_comparison(
         result["differences"][key] = {"mean": float(differences.mean()), "low": float(low), "high": float(high)}
     # Lexical F1 under-credits sentence-length financial answers, so FinanceBench
     # corpora judge quality on the figures the answer states.
-    quality_key = "numeric_recall" if support_map is not None else "token_f1"
+    quality_key = "answer_correct" if judged else "numeric_recall" if support_map is not None else "token_f1"
     result["quality_metric"] = quality_key
     result["quality_improvement_supported"] = result["differences"][quality_key]["low"] > 0
     result["added_calls"] = sum(r.get("usage", {}).get("calls", 0) for r in arm) - sum(

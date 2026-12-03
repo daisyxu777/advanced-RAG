@@ -219,6 +219,20 @@ How it differs from MuSiQue:
   `numeric_recall` instead of token F1. MuSiQue and NQ scores are unchanged.
 - **Coverage.** A question whose gold page produced no passage, such as an
   image-only page, is listed in `provenance["uncovered_questions"]` and left out.
+- **Judged answer correctness.** `synthesis_lab/judging.py` grades answers with
+  the shared judge in `aieng.advanced_rag.evaluation.answers`, the prompt and
+  verdict fields other reference implementations use, on the **judging** model
+  role. The judge sees the question, the reference, the five passages the reader
+  was given, and the answer, and returns `correct`, `grounded`, and a reason.
+  Abstentions are decided without a call (incorrect on an answerable question,
+  correct on an unanswerable one), and an answer to an unanswerable question is
+  always incorrect. Verdicts are saved beside each report as `*.judged.json`
+  with the judge model and prompt hash, and only missing verdicts are judged.
+  Judged rows add `answer_correct` and `answer_grounded` to `summarize`, and
+  paired comparisons then use `answer_correct` as their quality metric.
+  `answer_report` returns the shared correctness, grounding, hallucination, and
+  abstention table row. Compare judged correctness across implementations only
+  with the same judge model and the same five-passage budget.
 
 ```bash
 export PYTHONPATH=aieng-advanced-rag
