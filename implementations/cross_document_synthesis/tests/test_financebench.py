@@ -1,12 +1,14 @@
 """FinanceBench corpora: synthetic ingestion, page-level judgments, and scoring."""
 
 import json
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
 from synthesis_lab import financebench as fb
 from synthesis_lab.corpora import Question, load_corpus, load_financebench
 from synthesis_lab.evaluation import figures, numeric_recall, paired_comparison, question_scores, summarize
+from synthesis_lab.vectors import vector_folder_name
 
 
 @pytest.fixture(scope="module")
@@ -283,3 +285,11 @@ def test_explicit_empty_multihop_list_drops_the_defaults(tmp_path):
     files = _write_annotations(tmp_path)
     built = fb.build("financebench", financebench_root=tmp_path, source="evidence-pages", multihop_files=[], **files)
     assert "multihop_files" not in built.provenance
+
+
+def test_vector_folders_separate_financebench_passage_sets(synthetic):
+    changed = replace(synthetic, provenance={**synthetic.provenance, "corpus_sha256": "f" * 64})
+    assert vector_folder_name(synthetic).startswith("financebench-synthetic-")
+    assert vector_folder_name(synthetic) != vector_folder_name(changed)
+    musique = replace(synthetic, name="musique")
+    assert vector_folder_name(musique) == "musique"

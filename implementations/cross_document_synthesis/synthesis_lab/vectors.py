@@ -17,6 +17,20 @@ from .dense_baseline import passage_text
 from .runtime import DEFAULT_CACHE, MODEL, MODEL_REVISION, embeddings, local_embedder, write_json
 
 
+def vector_folder_name(corpus: Corpus) -> str:
+    """Return the cache folder name for a corpus's document vectors.
+
+    MuSiQue, NQ, and MultiHop-RAG keep one folder per corpus name. A FinanceBench
+    corpus name covers more than one passage set (real filings from evidence pages
+    or from RI #3's ingestion, and synthetic data that can be edited), so its
+    folder also carries the passage digest: switching sources or editing data
+    embeds into a new folder instead of failing the identity check on the old one.
+    """
+    if not corpus.name.startswith("financebench"):
+        return corpus.name
+    return f"{corpus.name}-{corpus.provenance['corpus_sha256'][:12]}"
+
+
 def corpus_vectors(corpus: Corpus, cache: Path) -> tuple[np.ndarray, Any, dict[str, Any]]:
     """Return documents, a gold-free query encoder, and checked vector metadata."""
     encoder = local_embedder(DEFAULT_CACHE)
@@ -28,7 +42,7 @@ def corpus_vectors(corpus: Corpus, cache: Path) -> tuple[np.ndarray, Any, dict[s
         "encoder": encoder.describe(),
         "format": "title + newline + text",
     }
-    folder = cache / "vectors" / corpus.name
+    folder = cache / "vectors" / vector_folder_name(corpus)
     folder.mkdir(parents=True, exist_ok=True)
     matrix_path, manifest_path = folder / "documents.npy", folder / "manifest.json"
     if matrix_path.exists() and manifest_path.exists():
