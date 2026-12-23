@@ -4,12 +4,13 @@
 import json
 import os
 from pathlib import Path
-from openai import OpenAI
 
 from aieng.advanced_rag.cache.paths import root as cache_root
 from aieng.advanced_rag.corpora.financebench import load_queries
 from aieng.advanced_rag.evaluation.multihop import mcnemar_exact, paired_bootstrap
 from numeric_answers import question_scale, reference_quantity, score_numeric
+from openai import OpenAI
+
 
 BUDGET_CHARS = 12_000
 MAX_CHUNK_CHARS = 1200
@@ -65,7 +66,9 @@ def main() -> None:
 
     contexts = {s: load_latest_contexts(s) for s in ("plain", "table_aware")}
     numeric_queries = [q for q in load_queries() if reference_quantity(q.answer) is not None]
-    print(f"Evaluating {len(numeric_queries)} numeric questions at budget={BUDGET_CHARS:,} chars using {READER_MODEL}...\n")
+    print(
+        f"Evaluating {len(numeric_queries)} numeric questions at budget={BUDGET_CHARS:,} chars using {READER_MODEL}...\n"
+    )
 
     hits = {"plain": [], "table_aware": []}
     chunk_counts = {"plain": [], "table_aware": []}
@@ -92,8 +95,12 @@ def main() -> None:
         seed=0,
     )
 
-    print(f"plain       (<=12k chars, avg {sum(chunk_counts['plain'])/n:.1f} chunks): {plain_correct}/{n} ({plain_correct/n:.1%})")
-    print(f"table_aware (<=12k chars, avg {sum(chunk_counts['table_aware'])/n:.1f} chunks): {aware_correct}/{n} ({aware_correct/n:.1%})")
+    print(
+        f"plain       (<=12k chars, avg {sum(chunk_counts['plain']) / n:.1f} chunks): {plain_correct}/{n} ({plain_correct / n:.1%})"
+    )
+    print(
+        f"table_aware (<=12k chars, avg {sum(chunk_counts['table_aware']) / n:.1f} chunks): {aware_correct}/{n} ({aware_correct / n:.1%})"
+    )
     print(f"Only plain correct: {test.only_a} | Only table_aware correct: {test.only_b}")
     print(
         f"Difference (table_aware - plain): {boot.mean_difference:+.3f} "

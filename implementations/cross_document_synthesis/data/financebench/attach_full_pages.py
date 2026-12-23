@@ -4,8 +4,12 @@ from the PatronusAI/financebench dataset itself (streams it; nothing is saved be
     pip install datasets
     python attach_full_pages.py financebench_multihop_real_evidence.jsonl
 """
-import json, sys
+
+import json
+import sys
+
 from datasets import load_dataset
+
 
 src = sys.argv[1] if len(sys.argv) > 1 else "financebench_multihop_real_evidence.jsonl"
 dst = src.replace(".jsonl", "_full.jsonl")
