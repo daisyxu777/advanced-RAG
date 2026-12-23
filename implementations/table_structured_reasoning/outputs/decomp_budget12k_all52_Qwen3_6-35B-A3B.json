@@ -1,0 +1,2144 @@
+{
+ "financebench_id_03029": {
+  "query_id": "financebench_id_03029",
+  "sub_queries": [
+   "3M FY2018 capital expenditure cash flow statement"
+  ],
+  "gold_pages": [
+   59
+  ],
+  "packed_chunk_ids": [
+   "3M_2018_10K::0278",
+   "3M_2018_10K::0276",
+   "3M_2018_10K::0277",
+   "3M_2018_10K::0220",
+   "3M_2018_10K::0232",
+   "3M_2018_10K::0552",
+   "3M_2018_10K::0446",
+   "3M_2018_10K::0127",
+   "3M_2018_10K::0509",
+   "3M_2018_10K::0200",
+   "3M_2018_10K::0068",
+   "3M_2018_10K::0268"
+  ],
+  "packed_pages": [
+   55,
+   43,
+   46,
+   101,
+   85,
+   24,
+   95,
+   40,
+   12,
+   53
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Statement of Cash Flows for the year ended December 31, 2018, capital expenditures are reported under \"Purchases of property, plant and equipment (PP&E)\" in the investing activities section, which shows an outflow of $1,577 million.\n\nANSWER: 1,577 million"
+ },
+ "financebench_id_04672": {
+  "query_id": "financebench_id_04672",
+  "sub_queries": [
+   "3M FY2018 balance sheet net property plant and equipment"
+  ],
+  "gold_pages": [
+   57
+  ],
+  "packed_chunk_ids": [
+   "3M_2018_10K::0222",
+   "3M_2018_10K::0209",
+   "3M_2018_10K::0552",
+   "3M_2018_10K::0267",
+   "3M_2018_10K::0060",
+   "3M_2018_10K::0206",
+   "3M_2018_10K::0398",
+   "3M_2018_10K::0289",
+   "3M_2018_10K::0532",
+   "3M_2018_10K::0509",
+   "3M_2018_10K::0277"
+  ],
+  "packed_pages": [
+   43,
+   41,
+   101,
+   53,
+   11,
+   75,
+   59,
+   97,
+   95,
+   55
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Balance Sheet (Page 53) and Note 7 (Page 75), 3M's \"Property, plant and equipment - net\" as of December 31, 2018, is reported as $8,738 million. Converting to billions: $8,738 million \u00f7 1,000 = $8.738 billion.\n\nANSWER: $8.738 billion"
+ },
+ "financebench_id_02987": {
+  "query_id": "financebench_id_02987",
+  "sub_queries": [
+   "Activision Blizzard FY2019 revenue",
+   "Activision Blizzard FY2018 FY2019 property plant and equipment PP&E"
+  ],
+  "gold_pages": [
+   68,
+   69
+  ],
+  "packed_chunk_ids": [
+   "ACTIVISIONBLIZZARD_2019_10K::0327",
+   "ACTIVISIONBLIZZARD_2019_10K::0252",
+   "ACTIVISIONBLIZZARD_2019_10K::0328",
+   "ACTIVISIONBLIZZARD_2019_10K::0337",
+   "ACTIVISIONBLIZZARD_2019_10K::0324",
+   "ACTIVISIONBLIZZARD_2019_10K::0485",
+   "ACTIVISIONBLIZZARD_2019_10K::0200",
+   "ACTIVISIONBLIZZARD_2019_10K::0331",
+   "ACTIVISIONBLIZZARD_2019_10K::0201",
+   "ACTIVISIONBLIZZARD_2019_10K::0338",
+   "ACTIVISIONBLIZZARD_2019_10K::0376",
+   "ACTIVISIONBLIZZARD_2019_10K::0525"
+  ],
+  "packed_pages": [
+   67,
+   50,
+   70,
+   99,
+   39,
+   68,
+   78,
+   108
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFY2019 Total Net Revenues = $6,489 million (from Consolidated Statements of Operations)\nFY2019 PP&E, net = $253 million (from Consolidated Balance Sheets)\nFY2018 PP&E, net = $282 million (from Consolidated Balance Sheets)\nAverage PP&E = ($253 + $282) / 2 = $267.5 million\nFixed Asset Turnover Ratio = $6,489 / $267.5 \u2248 24.2579\n\nANSWER: 24.26"
+ },
+ "financebench_id_07966": {
+  "query_id": "financebench_id_07966",
+  "sub_queries": [
+   "Activision Blizzard FY2017 FY2018 FY2019 revenue statement of income",
+   "Activision Blizzard FY2017 FY2018 FY2019 capital expenditures cash flow statement"
+  ],
+  "gold_pages": [
+   69,
+   72
+  ],
+  "packed_chunk_ids": [
+   "ACTIVISIONBLIZZARD_2019_10K::0328",
+   "ACTIVISIONBLIZZARD_2019_10K::0337",
+   "ACTIVISIONBLIZZARD_2019_10K::0327",
+   "ACTIVISIONBLIZZARD_2019_10K::0339",
+   "ACTIVISIONBLIZZARD_2019_10K::0338",
+   "ACTIVISIONBLIZZARD_2019_10K::0324",
+   "ACTIVISIONBLIZZARD_2019_10K::0485",
+   "ACTIVISIONBLIZZARD_2019_10K::0499",
+   "ACTIVISIONBLIZZARD_2019_10K::0476",
+   "ACTIVISIONBLIZZARD_2019_10K::0475",
+   "ACTIVISIONBLIZZARD_2019_10K::0486"
+  ],
+  "packed_pages": [
+   67,
+   70,
+   99,
+   102,
+   96
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFY2017: Capex = $155M, Revenue = $7,017M \u2192 155 / 7,017 = 2.21%\nFY2018: Capex = $131M, Revenue = $7,500M \u2192 131 / 7,500 = 1.75%\nFY2019: Capex = $116M, Revenue = $6,489M \u2192 116 / 6,489 = 1.79%\n3-year average = (2.21% + 1.75% + 1.79%) / 3 \u2248 1.914% \u2192 1.9%\n\nANSWER: 1.9%"
+ },
+ "financebench_id_04735": {
+  "query_id": "financebench_id_04735",
+  "sub_queries": [
+   "Adobe FY2015 cash from operations",
+   "Adobe FY2015 total current liabilities"
+  ],
+  "gold_pages": [
+   58,
+   62
+  ],
+  "packed_chunk_ids": [
+   "ADOBE_2015_10K::0352",
+   "ADOBE_2015_10K::0534",
+   "ADOBE_2015_10K::0402",
+   "ADOBE_2015_10K::0442",
+   "ADOBE_2015_10K::0455",
+   "ADOBE_2015_10K::0232",
+   "ADOBE_2015_10K::0544",
+   "ADOBE_2015_10K::0446",
+   "ADOBE_2015_10K::0432",
+   "ADOBE_2015_10K::0515",
+   "ADOBE_2015_10K::0291",
+   "ADOBE_2015_10K::0560",
+   "ADOBE_2015_10K::0259",
+   "ADOBE_2015_10K::0548",
+   "ADOBE_2015_10K::0475",
+   "ADOBE_2015_10K::0396"
+  ],
+  "packed_pages": [
+   60,
+   94,
+   69,
+   77,
+   79,
+   38,
+   96,
+   75,
+   89,
+   49,
+   98,
+   44,
+   83,
+   68
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, net cash provided by operating activities for fiscal 2015 is $1.47 billion (Page 49). However, the total current liabilities figure required for the denominator is not included in the provided excerpts. Therefore, the operating cash flow ratio cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_07507": {
+  "query_id": "financebench_id_07507",
+  "sub_queries": [
+   "Adobe 2016 operating income income statement FY2015 FY2016"
+  ],
+  "gold_pages": [
+   61
+  ],
+  "packed_chunk_ids": [
+   "ADOBE_2016_10K::0231",
+   "ADOBE_2016_10K::0327",
+   "ADOBE_2016_10K::0214",
+   "ADOBE_2016_10K::0330",
+   "ADOBE_2016_10K::0434",
+   "ADOBE_2016_10K::0512",
+   "ADOBE_2016_10K::0511",
+   "ADOBE_2016_10K::0419",
+   "ADOBE_2016_10K::0388",
+   "ADOBE_2016_10K::0520",
+   "ADOBE_2016_10K::0402",
+   "ADOBE_2016_10K::0464"
+  ],
+  "packed_pages": [
+   41,
+   60,
+   38,
+   81,
+   97,
+   79,
+   72,
+   101,
+   75,
+   87
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Income table or the total revenue and operating income figures for fiscal years 2015 and 2016. Without these values, the year-over-year change in unadjusted operating income cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03856": {
+  "query_id": "financebench_id_03856",
+  "sub_queries": [
+   "Adobe FY2017 cash from operations",
+   "Adobe FY2017 total current liabilities"
+  ],
+  "gold_pages": [
+   56,
+   60
+  ],
+  "packed_chunk_ids": [
+   "ADOBE_2017_10K::0352",
+   "ADOBE_2017_10K::0391",
+   "ADOBE_2017_10K::0311",
+   "ADOBE_2017_10K::0480",
+   "ADOBE_2017_10K::0401",
+   "ADOBE_2017_10K::0405",
+   "ADOBE_2017_10K::0472",
+   "ADOBE_2017_10K::0453",
+   "ADOBE_2017_10K::0385",
+   "ADOBE_2017_10K::0486",
+   "ADOBE_2017_10K::0444",
+   "ADOBE_2017_10K::0411",
+   "ADOBE_2017_10K::0211",
+   "ADOBE_2017_10K::0376",
+   "ADOBE_2017_10K::0212",
+   "ADOBE_2017_10K::0301",
+   "ADOBE_2017_10K::0495"
+  ],
+  "packed_pages": [
+   67,
+   74,
+   59,
+   92,
+   76,
+   91,
+   87,
+   73,
+   93,
+   84,
+   77,
+   38,
+   71,
+   56,
+   96
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain the numerical values for cash from operations or total current liabilities required to calculate the operating cash flow ratio.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_01319": {
+  "query_id": "financebench_id_01319",
+  "sub_queries": [
+   "AES Corporation FY2022 income statement restructuring costs"
+  ],
+  "gold_pages": [
+   131
+  ],
+  "packed_chunk_ids": [
+   "AES_2022_10K::0444",
+   "AES_2022_10K::0606",
+   "AES_2022_10K::0440",
+   "AES_2022_10K::0607",
+   "AES_2022_10K::0396",
+   "AES_2022_10K::0897",
+   "AES_2022_10K::0385",
+   "AES_2022_10K::1024",
+   "AES_2022_10K::0603",
+   "AES_2022_10K::0617",
+   "AES_2022_10K::0386"
+  ],
+  "packed_pages": [
+   97,
+   128,
+   95,
+   83,
+   176,
+   82,
+   198,
+   131
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided excerpts, there are no line items or explicit mentions of \"restructuring costs\" in the Consolidated Statements of Operations or any of the provided financial reconciliations for FY2022. \n\nANSWER: 0"
+ },
+ "financebench_id_10420": {
+  "query_id": "financebench_id_10420",
+  "sub_queries": [
+   "AES FY2022 net income",
+   "AES total assets FY2021 FY2022"
+  ],
+  "gold_pages": [
+   129,
+   131
+  ],
+  "packed_chunk_ids": [
+   "AES_2022_10K::1023",
+   "AES_2022_10K::0387",
+   "AES_2022_10K::1024",
+   "AES_2022_10K::0603",
+   "AES_2022_10K::0386",
+   "AES_2022_10K::0444",
+   "AES_2022_10K::1004",
+   "AES_2022_10K::0385",
+   "AES_2022_10K::1087",
+   "AES_2022_10K::0396",
+   "AES_2022_10K::0519"
+  ],
+  "packed_pages": [
+   198,
+   82,
+   128,
+   97,
+   195,
+   210,
+   83,
+   109
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nBased on the provided excerpts:\n- FY2022 Net Income = $(546) million\n- Total Assets (FY2021) = $32,963 million\n- Total Assets (FY2022) = $38,363 million\n- Average Total Assets = ($32,963 + $38,363) / 2 = $35,663 million\n- ROA = $(546) / $35,663 \u2248 -0.01531, or -1.53%\n\nANSWER: -1.53%"
+ },
+ "financebench_id_06655": {
+  "query_id": "financebench_id_06655",
+  "sub_queries": [
+   "Amazon FY2016 FY2017 accounts payable inventory balance sheet",
+   "Amazon FY2017 cost of goods sold income statement"
+  ],
+  "gold_pages": [
+   37,
+   39
+  ],
+  "packed_chunk_ids": [
+   "AMAZON_2017_10K::0171",
+   "AMAZON_2017_10K::0158",
+   "AMAZON_2017_10K::0182",
+   "AMAZON_2017_10K::0183",
+   "AMAZON_2017_10K::0339",
+   "AMAZON_2017_10K::0039",
+   "AMAZON_2017_10K::0006",
+   "AMAZON_2017_10K::0238",
+   "AMAZON_2017_10K::0372",
+   "AMAZON_2017_10K::0191",
+   "AMAZON_2017_10K::0003",
+   "AMAZON_2017_10K::0172",
+   "AMAZON_2017_10K::0008",
+   "AMAZON_2017_10K::0348",
+   "AMAZON_2017_10K::0346"
+  ],
+  "packed_pages": [
+   33,
+   31,
+   37,
+   67,
+   8,
+   1,
+   48,
+   74,
+   40,
+   0,
+   35,
+   2,
+   68
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nAverage Accounts Payable = ($25,309 + $34,616) / 2 = $29,962.5 million\nChange in Inventory = $16,047 - $11,461 = $4,586 million\nThe provided excerpts do not contain the FY2017 Cost of Goods Sold (COGS) figure required for the denominator of the given formula.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_08135": {
+  "query_id": "financebench_id_08135",
+  "sub_queries": [
+   "Amazon FY2016 total revenue",
+   "Amazon FY2017 total revenue"
+  ],
+  "gold_pages": [
+   37
+  ],
+  "packed_chunk_ids": [
+   "AMAZON_2017_10K::0231",
+   "AMAZON_2017_10K::0346",
+   "AMAZON_2017_10K::0348",
+   "AMAZON_2017_10K::0339",
+   "AMAZON_2017_10K::0180",
+   "AMAZON_2017_10K::0350",
+   "AMAZON_2017_10K::0352",
+   "AMAZON_2017_10K::0344",
+   "AMAZON_2017_10K::0341",
+   "AMAZON_2017_10K::0008",
+   "AMAZON_2017_10K::0238",
+   "AMAZON_2017_10K::0262",
+   "AMAZON_2017_10K::0177",
+   "AMAZON_2017_10K::0191"
+  ],
+  "packed_pages": [
+   47,
+   68,
+   67,
+   37,
+   69,
+   2,
+   48,
+   52,
+   36,
+   40
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the consolidated net sales figures provided in the excerpts:\n- 2016 Net Sales: $135,987 million\n- 2017 Net Sales: $177,866 million\n\nYear-over-year change = (($177,866 - $135,987) / $135,987) \u00d7 100 = 30.797...%\nRounded to one decimal place: 30.8%\n\nANSWER: 30.8%"
+ },
+ "financebench_id_08286": {
+  "query_id": "financebench_id_08286",
+  "sub_queries": [
+   "Amazon FY2019 net income attributable to shareholders income statement"
+  ],
+  "gold_pages": [
+   37
+  ],
+  "packed_chunk_ids": [
+   "AMAZON_2019_10K::0166",
+   "AMAZON_2019_10K::0185",
+   "AMAZON_2019_10K::0180",
+   "AMAZON_2019_10K::0365",
+   "AMAZON_2019_10K::0382",
+   "AMAZON_2019_10K::0373",
+   "AMAZON_2019_10K::0177",
+   "AMAZON_2019_10K::0006",
+   "AMAZON_2019_10K::0182",
+   "AMAZON_2019_10K::0381",
+   "AMAZON_2019_10K::0190",
+   "AMAZON_2019_10K::0363"
+  ],
+  "packed_pages": [
+   32,
+   38,
+   36,
+   73,
+   80,
+   76,
+   1,
+   37,
+   79,
+   40
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts only contain the titles/headers of the financial statements (e.g., \"CONSOLIDATED STATEMENTS OF OPERATIONS\") and various executive/auditor certifications, but do not include the actual numerical data from the income statement. Therefore, the requested value cannot be determined from the given text.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03882": {
+  "query_id": "financebench_id_03882",
+  "sub_queries": [
+   "Amcor FY2020 balance sheet accounts receivable"
+  ],
+  "gold_pages": [
+   49
+  ],
+  "packed_chunk_ids": [
+   "AMCOR_2020_10K::0224",
+   "AMCOR_2020_10K::0225",
+   "AMCOR_2020_10K::0226",
+   "AMCOR_2020_10K::0229",
+   "AMCOR_2020_10K::0201",
+   "AMCOR_2020_10K::0510",
+   "AMCOR_2020_10K::0223",
+   "AMCOR_2020_10K::0511",
+   "AMCOR_2020_10K::0215",
+   "AMCOR_2020_10K::0235",
+   "AMCOR_2020_10K::0236",
+   "AMCOR_2020_10K::0463"
+  ],
+  "packed_pages": [
+   47,
+   49,
+   41,
+   105,
+   106,
+   44,
+   50,
+   97
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Balance Sheet as of June 30, 2020, the \"Trade receivables, net\" line item under Current Assets is reported as $1,615.9 million.\n\nANSWER: $1,615.9 million"
+ },
+ "financebench_id_03069": {
+  "query_id": "financebench_id_03069",
+  "sub_queries": [
+   "AMD FY2015 statement of cash flows depreciation and amortization",
+   "AMD FY2015 revenue P&L statement"
+  ],
+  "gold_pages": [
+   55,
+   59
+  ],
+  "packed_chunk_ids": [
+   "AMD_2015_10K::0018",
+   "AMD_2015_10K::0552",
+   "AMD_2015_10K::0551",
+   "AMD_2015_10K::0328",
+   "AMD_2015_10K::0275",
+   "AMD_2015_10K::0191",
+   "AMD_2015_10K::0008",
+   "AMD_2015_10K::0533",
+   "AMD_2015_10K::0553",
+   "AMD_2015_10K::0268",
+   "AMD_2015_10K::0324"
+  ],
+  "packed_pages": [
+   3,
+   101,
+   100,
+   58,
+   47,
+   32,
+   2,
+   94,
+   46,
+   57
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, while FY2015 net revenue is listed as $3,991 million (Page 32), the actual Consolidated Statements of Cash Flows table (referenced on Page 57) is not included in the text. Therefore, the FY2015 depreciation and amortization expense is not provided, making it impossible to calculate the D&A margin.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_05718": {
+  "query_id": "financebench_id_05718",
+  "sub_queries": [
+   "American Water Works FY2020 cash dividends paid statement of cash flows"
+  ],
+  "gold_pages": [
+   85
+  ],
+  "packed_chunk_ids": [
+   "AMERICANWATERWORKS_2020_10K::0481",
+   "AMERICANWATERWORKS_2020_10K::0482",
+   "AMERICANWATERWORKS_2020_10K::0479",
+   "AMERICANWATERWORKS_2020_10K::0480",
+   "AMERICANWATERWORKS_2020_10K::0468",
+   "AMERICANWATERWORKS_2020_10K::0473",
+   "AMERICANWATERWORKS_2020_10K::0470",
+   "AMERICANWATERWORKS_2020_10K::0485",
+   "AMERICANWATERWORKS_2020_10K::0476",
+   "AMERICANWATERWORKS_2020_10K::0484"
+  ],
+  "packed_pages": [
+   82,
+   80,
+   81,
+   84
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nFrom the Consolidated Statements of Cash Flows, the line item \"Dividends paid\" for the year ended December 31, 2020 is listed as $(389) million. Converting this amount to billions: 389 / 1,000 = 0.389.\n\nANSWER: 0.389 billion"
+ },
+ "financebench_id_04254": {
+  "query_id": "financebench_id_04254",
+  "sub_queries": [
+   "American Water Works FY 2021 operating income income statement",
+   "American Water Works FY 2021 depreciation and amortization cash flow statement"
+  ],
+  "gold_pages": [
+   85,
+   87
+  ],
+  "packed_chunk_ids": [
+   "AMERICANWATERWORKS_2021_10K::0484",
+   "AMERICANWATERWORKS_2021_10K::0491",
+   "AMERICANWATERWORKS_2021_10K::0489",
+   "AMERICANWATERWORKS_2021_10K::0467",
+   "AMERICANWATERWORKS_2021_10K::0490",
+   "AMERICANWATERWORKS_2021_10K::0485",
+   "AMERICANWATERWORKS_2021_10K::0492",
+   "AMERICANWATERWORKS_2021_10K::0777",
+   "AMERICANWATERWORKS_2021_10K::0763",
+   "AMERICANWATERWORKS_2021_10K::0758",
+   "AMERICANWATERWORKS_2021_10K::0774",
+   "AMERICANWATERWORKS_2021_10K::0778",
+   "AMERICANWATERWORKS_2021_10K::0860"
+  ],
+  "packed_pages": [
+   83,
+   85,
+   79,
+   142,
+   140,
+   141,
+   168
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nOperating income (FY2021) = $1,196 million\nDepreciation and amortization (FY2021, from cash flow statement) = $636 million\nUnadjusted EBITDA = $1,196 + $636 = $1,832 million\nANSWER: 1,832 USD millions"
+ },
+ "financebench_id_02608": {
+  "query_id": "financebench_id_02608",
+  "sub_queries": [
+   "Best Buy FY2015 FY2016 FY2017 net income revenue income statement"
+  ],
+  "gold_pages": [
+   55
+  ],
+  "packed_chunk_ids": [
+   "BESTBUY_2017_10K::0266",
+   "BESTBUY_2017_10K::0268",
+   "BESTBUY_2017_10K::0278",
+   "BESTBUY_2017_10K::0111",
+   "BESTBUY_2017_10K::0454",
+   "BESTBUY_2017_10K::0166",
+   "BESTBUY_2017_10K::0275",
+   "BESTBUY_2017_10K::0276",
+   "BESTBUY_2017_10K::0328",
+   "BESTBUY_2017_10K::0451",
+   "BESTBUY_2017_10K::0263",
+   "BESTBUY_2017_10K::0112"
+  ],
+  "packed_pages": [
+   53,
+   54,
+   57,
+   25,
+   93,
+   35,
+   66,
+   92
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain total revenue figures for fiscal years 2015, 2016, or 2017, which are required to calculate the net profit margin (Net Income \u00f7 Revenue). \n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04417": {
+  "query_id": "financebench_id_04417",
+  "sub_queries": [
+   "Best Buy FY2019 total inventories balance sheet"
+  ],
+  "gold_pages": [
+   51
+  ],
+  "packed_chunk_ids": [
+   "BESTBUY_2019_10K::0246",
+   "BESTBUY_2019_10K::0465",
+   "BESTBUY_2019_10K::0006",
+   "BESTBUY_2019_10K::0237",
+   "BESTBUY_2019_10K::0466",
+   "BESTBUY_2019_10K::0144",
+   "BESTBUY_2019_10K::0112",
+   "BESTBUY_2019_10K::0410",
+   "BESTBUY_2019_10K::0469",
+   "BESTBUY_2019_10K::0467",
+   "BESTBUY_2019_10K::0468",
+   "BESTBUY_2019_10K::0143"
+  ],
+  "packed_pages": [
+   50,
+   91,
+   1,
+   48,
+   31,
+   25,
+   79,
+   93,
+   30
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided filing excerpts do not include the asset section of the Consolidated Balance Sheet or any mention of inventory balances for fiscal year 2019. The balance sheet excerpt only contains liability and equity line items. Therefore, the requested value cannot be determined from the given text.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04660": {
+  "query_id": "financebench_id_04660",
+  "sub_queries": [
+   "Block FY2016 total current assets",
+   "Block FY2016 total current liabilities"
+  ],
+  "gold_pages": [
+   67
+  ],
+  "packed_chunk_ids": [
+   "BLOCK_2016_10K::0383",
+   "BLOCK_2016_10K::0418",
+   "BLOCK_2016_10K::0434",
+   "BLOCK_2016_10K::0380",
+   "BLOCK_2016_10K::0420",
+   "BLOCK_2016_10K::0422",
+   "BLOCK_2016_10K::0379",
+   "BLOCK_2016_10K::0381",
+   "BLOCK_2016_10K::0378",
+   "BLOCK_2016_10K::0414",
+   "BLOCK_2016_10K::0377",
+   "BLOCK_2016_10K::0333",
+   "BLOCK_2016_10K::0291",
+   "BLOCK_2016_10K::0317",
+   "BLOCK_2016_10K::0285",
+   "BLOCK_2016_10K::0417",
+   "BLOCK_2016_10K::0474"
+  ],
+  "packed_pages": [
+   80,
+   83,
+   85,
+   79,
+   84,
+   65,
+   56,
+   61,
+   96
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nBased on the provided excerpts:\n- **Total Current Assets** = Cash and cash equivalents ($452,030) + Short-term investments ($59,901) + Short-term restricted cash ($22,131) + Other current assets ($56,331) = $590,393 (in thousands)\n- **Total Current Liabilities** = $577,464 (in thousands)\n\nWorking Capital Ratio = Total Current Assets / Total Current Liabilities\n= $590,393 / $577,464 \u2248 1.0224\n\nANSWER: 1.02"
+ },
+ "financebench_id_03838": {
+  "query_id": "financebench_id_03838",
+  "sub_queries": [
+   "Block FY2019 total revenue statement of income",
+   "Block FY2020 total revenue statement of income"
+  ],
+  "gold_pages": [
+   85
+  ],
+  "packed_chunk_ids": [
+   "BLOCK_2020_10K::0674",
+   "BLOCK_2020_10K::0666",
+   "BLOCK_2020_10K::0667",
+   "BLOCK_2020_10K::0564",
+   "BLOCK_2020_10K::0645",
+   "BLOCK_2020_10K::0501",
+   "BLOCK_2020_10K::0668",
+   "BLOCK_2020_10K::0422",
+   "BLOCK_2020_10K::0465",
+   "BLOCK_2020_10K::0064",
+   "BLOCK_2020_10K::0302",
+   "BLOCK_2020_10K::0617",
+   "BLOCK_2020_10K::0425"
+  ],
+  "packed_pages": [
+   129,
+   128,
+   108,
+   124,
+   97,
+   80,
+   91,
+   16,
+   60,
+   120,
+   81
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the consolidated statements of operations provided in the excerpts:\n- FY2020 Total Net Revenue: $9,497,578\n- FY2019 Total Net Revenue: $4,713,500\n\nRevenue Growth Rate = [(FY2020 Revenue - FY2019 Revenue) / FY2019 Revenue] \u00d7 100\n= [($9,497,578 - $4,713,500) / $4,713,500] \u00d7 100\n= ($4,784,078 / $4,713,500) \u00d7 100 \u2248 101.497%\n\nRounded to one decimal place: 101.5%\n\nANSWER: 101.5%"
+ },
+ "financebench_id_07661": {
+  "query_id": "financebench_id_07661",
+  "sub_queries": [
+   "Block Square cash flow from operating activities FY2020"
+  ],
+  "gold_pages": [
+   89
+  ],
+  "packed_chunk_ids": [
+   "BLOCK_2020_10K::0435",
+   "BLOCK_2020_10K::0438",
+   "BLOCK_2020_10K::0437",
+   "BLOCK_2020_10K::0379",
+   "BLOCK_2020_10K::0436",
+   "BLOCK_2020_10K::0066",
+   "BLOCK_2020_10K::0382",
+   "BLOCK_2020_10K::0384",
+   "BLOCK_2020_10K::0376",
+   "BLOCK_2020_10K::0380",
+   "BLOCK_2020_10K::0680",
+   "BLOCK_2020_10K::0657"
+  ],
+  "packed_pages": [
+   82,
+   70,
+   17,
+   71,
+   69,
+   130,
+   127
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided Consolidated Statements of Cash Flows, the \"Net cash provided by operating activities\" for the year ended December 31, 2020, is listed as $381,603 (in thousands). Converting to millions: $381,603 \u00f7 1,000 = $381.603 million.\n\nANSWER: $381.6 million"
+ },
+ "financebench_id_10285": {
+  "query_id": "financebench_id_10285",
+  "sub_queries": [
+   "Boeing FY2018 property plant and equipment balance sheet"
+  ],
+  "gold_pages": [
+   51
+  ],
+  "packed_chunk_ids": [
+   "BOEING_2018_10K::0224",
+   "BOEING_2018_10K::0212",
+   "BOEING_2018_10K::0216",
+   "BOEING_2018_10K::0226",
+   "BOEING_2018_10K::0218",
+   "BOEING_2018_10K::0215",
+   "BOEING_2018_10K::0206",
+   "BOEING_2018_10K::0358",
+   "BOEING_2018_10K::0205",
+   "BOEING_2018_10K::0213",
+   "BOEING_2018_10K::0222",
+   "BOEING_2018_10K::0217"
+  ],
+  "packed_pages": [
+   54,
+   50,
+   51,
+   52,
+   48,
+   81
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided filing excerpts, specifically the Consolidated Statements of Comprehensive Income (Balance Sheet) on Page 50 and Note 11 on Page 81, the net property, plant, and equipment for the year ended December 31, 2018 is listed as $12,645 million.\n\nANSWER: $12,645 million"
+ },
+ "financebench_id_03473": {
+  "query_id": "financebench_id_03473",
+  "sub_queries": [
+   "Coca Cola FY2017 net income",
+   "Coca Cola total assets FY2016 FY2017"
+  ],
+  "gold_pages": [
+   73,
+   75
+  ],
+  "packed_chunk_ids": [
+   "COCACOLA_2017_10K::0472",
+   "COCACOLA_2017_10K::0537",
+   "COCACOLA_2017_10K::0744",
+   "COCACOLA_2017_10K::0443",
+   "COCACOLA_2017_10K::0919",
+   "COCACOLA_2017_10K::0449",
+   "COCACOLA_2017_10K::0305",
+   "COCACOLA_2017_10K::0442",
+   "COCACOLA_2017_10K::0844",
+   "COCACOLA_2017_10K::0855",
+   "COCACOLA_2017_10K::0435",
+   "COCACOLA_2017_10K::0294",
+   "COCACOLA_2017_10K::0177",
+   "COCACOLA_2017_10K::0854",
+   "COCACOLA_2017_10K::0226"
+  ],
+  "packed_pages": [
+   80,
+   90,
+   125,
+   73,
+   167,
+   76,
+   48,
+   147,
+   150,
+   70,
+   46,
+   28,
+   36
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nFY2017 Net Income (Consolidated) = $1,283 million (Page 80)\nFY2016 Total Assets = $87,270 million (Page 28)\nFY2017 Total Assets = $87,896 million (Page 28)\nAverage Total Assets = ($87,270 + $87,896) / 2 = $87,583 million\nROA = $1,283 / $87,583 = 0.0146489 \u2248 1.46%\n\nANSWER: 1.46%"
+ },
+ "financebench_id_09724": {
+  "query_id": "financebench_id_09724",
+  "sub_queries": [
+   "Coca Cola FY2021 Cost of Goods Sold",
+   "Coca Cola FY2021 Total Revenue"
+  ],
+  "gold_pages": [
+   61
+  ],
+  "packed_chunk_ids": [
+   "COCACOLA_2021_10K::0384",
+   "COCACOLA_2021_10K::0295",
+   "COCACOLA_2021_10K::0392",
+   "COCACOLA_2021_10K::0455",
+   "COCACOLA_2021_10K::0389",
+   "COCACOLA_2021_10K::0387",
+   "COCACOLA_2021_10K::0458",
+   "COCACOLA_2021_10K::0385",
+   "COCACOLA_2021_10K::0393",
+   "COCACOLA_2021_10K::0394",
+   "COCACOLA_2021_10K::0456",
+   "COCACOLA_2021_10K::0383",
+   "COCACOLA_2021_10K::0025",
+   "COCACOLA_2021_10K::0470"
+  ],
+  "packed_pages": [
+   59,
+   44,
+   63,
+   73,
+   61,
+   5,
+   76
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nCOGS % margin = (Cost of goods sold / Net Operating Revenues) \u00d7 100\n= ($15,357 / $38,655) \u00d7 100 \u2248 39.73%\n\nANSWER: 39.73%"
+ },
+ "financebench_id_06272": {
+  "query_id": "financebench_id_06272",
+  "sub_queries": [
+   "Coca Cola FY2022 cash dividends paid cash flow statement",
+   "Coca Cola FY2022 net income attributable to shareholders income statement"
+  ],
+  "gold_pages": [
+   62,
+   65
+  ],
+  "packed_chunk_ids": [
+   "COCACOLA_2022_10K::0398",
+   "COCACOLA_2022_10K::0390",
+   "COCACOLA_2022_10K::0399",
+   "COCACOLA_2022_10K::0404",
+   "COCACOLA_2022_10K::0400",
+   "COCACOLA_2022_10K::0402",
+   "COCACOLA_2022_10K::0403",
+   "COCACOLA_2022_10K::0393",
+   "COCACOLA_2022_10K::0391",
+   "COCACOLA_2022_10K::0396",
+   "COCACOLA_2022_10K::0392",
+   "COCACOLA_2022_10K::0739",
+   "COCACOLA_2022_10K::0395"
+  ],
+  "packed_pages": [
+   64,
+   61,
+   65,
+   62,
+   124
+  ],
+  "gold_pages_in_context": 2,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nDividends paid (2022) = $7,616 million (from Cash Flow Statement)\nNet income attributable to shareowners (2022) = $9,542 million (from Income Statement)\nDividend Payout Ratio = $7,616 / $9,542 = 0.798155... \u2248 80.00%\n\nANSWER: 80.00%"
+ },
+ "financebench_id_10130": {
+  "query_id": "financebench_id_10130",
+  "sub_queries": [
+   "Corning accounts payable inventory FY2019 FY2020 balance sheet",
+   "Corning cost of goods sold FY2020 income statement"
+  ],
+  "gold_pages": [
+   69,
+   71
+  ],
+  "packed_chunk_ids": [
+   "CORNING_2020_10K::0553",
+   "CORNING_2020_10K::0106",
+   "CORNING_2020_10K::0295",
+   "CORNING_2020_10K::0099",
+   "CORNING_2020_10K::0294",
+   "CORNING_2020_10K::0108",
+   "CORNING_2020_10K::0268",
+   "CORNING_2020_10K::0168",
+   "CORNING_2020_10K::0265",
+   "CORNING_2020_10K::0310",
+   "CORNING_2020_10K::0182",
+   "CORNING_2020_10K::0101",
+   "CORNING_2020_10K::0296"
+  ],
+  "packed_pages": [
+   121,
+   26,
+   69,
+   24,
+   27,
+   63,
+   38,
+   61,
+   73,
+   42
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain the necessary balance sheet and income statement figures required to compute the formula, specifically:\n- Accounts Payable balances for FY2019 and FY2020\n- Cost of Goods Sold (COGS) for FY2020\n- Inventory balances for FY2019 and FY2020 (only the cash flow changes are provided)\n\nWithout these absolute values, the DPO calculation cannot be performed.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_02981": {
+  "query_id": "financebench_id_02981",
+  "sub_queries": [
+   "Corning FY2019 FY2020 FY2021 operating income",
+   "Corning FY2019 FY2020 FY2021 net sales revenue"
+  ],
+  "gold_pages": [
+   64
+  ],
+  "packed_chunk_ids": [
+   "CORNING_2021_10K::0381",
+   "CORNING_2021_10K::0112",
+   "CORNING_2021_10K::0110",
+   "CORNING_2021_10K::0108",
+   "CORNING_2021_10K::0127",
+   "CORNING_2021_10K::0171",
+   "CORNING_2021_10K::0296",
+   "CORNING_2021_10K::0356",
+   "CORNING_2021_10K::0288",
+   "CORNING_2021_10K::0117",
+   "CORNING_2021_10K::0124",
+   "CORNING_2021_10K::0406",
+   "CORNING_2021_10K::0125",
+   "CORNING_2021_10K::0352",
+   "CORNING_2021_10K::0274"
+  ],
+  "packed_pages": [
+   81,
+   24,
+   23,
+   29,
+   36,
+   64,
+   77,
+   63,
+   26,
+   28,
+   87,
+   76,
+   58
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nBased on the \"RESULTS OF OPERATIONS\" table on Page 24, the operating income as a percentage of net sales for FY2021, FY2020, and FY2019 are reported as `(3)%`, `(1)%`, and `(2)%`, respectively. In standard financial reporting, parentheses indicate negative values.\n\nCalculation: `[(-3%) + (-1%) + (-2%)] / 3 = -2.0%`\n\nANSWER: -2.0%"
+ },
+ "financebench_id_04209": {
+  "query_id": "financebench_id_04209",
+  "sub_queries": [
+   "Costco FY2021 balance sheet total assets"
+  ],
+  "gold_pages": [
+   37
+  ],
+  "packed_chunk_ids": [
+   "COSTCO_2021_10K::0164",
+   "COSTCO_2021_10K::0158",
+   "COSTCO_2021_10K::0141",
+   "COSTCO_2021_10K::0257",
+   "COSTCO_2021_10K::0104",
+   "COSTCO_2021_10K::0218",
+   "COSTCO_2021_10K::0170",
+   "COSTCO_2021_10K::0156",
+   "COSTCO_2021_10K::0161",
+   "COSTCO_2021_10K::0165",
+   "COSTCO_2021_10K::0169",
+   "COSTCO_2021_10K::0162"
+  ],
+  "packed_pages": [
+   37,
+   35,
+   30,
+   58,
+   22,
+   48,
+   39,
+   34,
+   38
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts only include the title/header for the Consolidated Balance Sheets on Page 35, but do not contain the actual balance sheet data or total assets figure. Therefore, the information is insufficient to answer the question.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_05915": {
+  "query_id": "financebench_id_05915",
+  "sub_queries": [
+   "CVS Health FY2018 revenue",
+   "CVS Health FY2017 FY2018 property plant and equipment"
+  ],
+  "gold_pages": [
+   301,
+   303
+  ],
+  "packed_chunk_ids": [
+   "CVSHEALTH_2018_10K::1456",
+   "CVSHEALTH_2018_10K::0414",
+   "CVSHEALTH_2018_10K::1492",
+   "CVSHEALTH_2018_10K::1331",
+   "CVSHEALTH_2018_10K::1713",
+   "CVSHEALTH_2018_10K::1332",
+   "CVSHEALTH_2018_10K::1453",
+   "CVSHEALTH_2018_10K::1611",
+   "CVSHEALTH_2018_10K::0007",
+   "CVSHEALTH_2018_10K::1635",
+   "CVSHEALTH_2018_10K::1141",
+   "CVSHEALTH_2018_10K::1343",
+   "CVSHEALTH_2018_10K::1345"
+  ],
+  "packed_pages": [
+   323,
+   62,
+   329,
+   300,
+   371,
+   353,
+   1,
+   357,
+   262,
+   303,
+   305
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, FY2018 revenue is available ($243,398 million from Page 329). However, the excerpts do not contain the Property, Plant, and Equipment (PP&E) balances for FY2017 or FY2018 (the balance sheet excerpt on Page 300 only displays the Liabilities and Shareholders' Equity sections). Without the PP&E values, the fixed asset turnover ratio cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04103": {
+  "query_id": "financebench_id_04103",
+  "sub_queries": [
+   "General Mills FY 2019 income statement revenue cost of goods sold",
+   "General Mills FY 2018 FY 2019 balance sheet inventory accounts receivable accounts payable"
+  ],
+  "gold_pages": [
+   52,
+   54
+  ],
+  "packed_chunk_ids": [
+   "GENERALMILLS_2019_10K::0231",
+   "GENERALMILLS_2019_10K::0250",
+   "GENERALMILLS_2019_10K::0083",
+   "GENERALMILLS_2019_10K::0386",
+   "GENERALMILLS_2019_10K::0234",
+   "GENERALMILLS_2019_10K::0236",
+   "GENERALMILLS_2019_10K::0247",
+   "GENERALMILLS_2019_10K::0384",
+   "GENERALMILLS_2019_10K::0248",
+   "GENERALMILLS_2019_10K::0232",
+   "GENERALMILLS_2019_10K::0224",
+   "GENERALMILLS_2019_10K::0286",
+   "GENERALMILLS_2019_10K::0245",
+   "GENERALMILLS_2019_10K::0537",
+   "GENERALMILLS_2019_10K::0237"
+  ],
+  "packed_pages": [
+   50,
+   54,
+   19,
+   76,
+   47,
+   61,
+   51,
+   108
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nExtracted values (in millions):\n- FY2019 COGS: $11,108.4\n- FY2019 Revenue: $16,865.2\n- Inventory FY2019: $1,559.3 | FY2018: $1,642.2\n- Accounts Receivable FY2019: $1,679.7 | FY2018: $1,684.2\n- Accounts Payable FY2019: $2,854.1 | FY2018: $2,746.2\n\nAverages:\n- Avg Inventory = (1,559.3 + 1,642.2) / 2 = 1,600.75\n- Avg Accounts Receivable = (1,679.7 + 1,684.2) / 2 = 1,681.95\n- Avg Accounts Payable = (2,854.1 + 2,746.2) / 2 = 2,800.15\n\nComponent Calculations:\n- Change in Inventory = 1,559.3 - 1,642.2 = -82.9\n- DIO = 365 \u00d7 1,600.75 / 11,108.4 \u2248 52.5978 days\n- DSO = 365 \u00d7 1,681.95 / 16,865.2 \u2248 36.3998 days\n- DPO = 365 \u00d7 2,800.15 / (11,108.4 + (-82.9)) = 365 \u00d7 2,800.15 / 11,025.5 \u2248 92.6992 days\n\nCCC = DIO + DSO - DPO\nCCC = 52.5978 + 36.3998 - 92.6992 = -3.7016 days\n\nANSWER: -3.70 days"
+ },
+ "financebench_id_03471": {
+  "query_id": "financebench_id_03471",
+  "sub_queries": [
+   "General Mills FY2020 total current assets",
+   "General Mills FY2020 total current liabilities"
+  ],
+  "gold_pages": [
+   49
+  ],
+  "packed_chunk_ids": [
+   "GENERALMILLS_2020_10K::0256",
+   "GENERALMILLS_2020_10K::0266",
+   "GENERALMILLS_2020_10K::0263",
+   "GENERALMILLS_2020_10K::0265",
+   "GENERALMILLS_2020_10K::0261",
+   "GENERALMILLS_2020_10K::0099",
+   "GENERALMILLS_2020_10K::0260",
+   "GENERALMILLS_2020_10K::0251",
+   "GENERALMILLS_2020_10K::0264",
+   "GENERALMILLS_2020_10K::0252",
+   "GENERALMILLS_2020_10K::0257",
+   "GENERALMILLS_2020_10K::0254",
+   "GENERALMILLS_2020_10K::0267"
+  ],
+  "packed_pages": [
+   46,
+   49,
+   18,
+   45,
+   50
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided balance sheet for FY2020 (May 31, 2020):\n- Total current assets = $5,121.3\n- Total current liabilities = $7,491.5\n\nWorking capital ratio = Total current assets / Total current liabilities\n= 5,121.3 / 7,491.5 \u2248 0.6836\n\nANSWER: 0.68"
+ },
+ "financebench_id_04854": {
+  "query_id": "financebench_id_04854",
+  "sub_queries": [
+   "General Mills 2020 cash from operations statement of cash flows",
+   "General Mills 2020 capital expenditures capex statement of cash flows"
+  ],
+  "gold_pages": [
+   51
+  ],
+  "packed_chunk_ids": [
+   "GENERALMILLS_2020_10K::0266",
+   "GENERALMILLS_2020_10K::0263",
+   "GENERALMILLS_2020_10K::0265",
+   "GENERALMILLS_2020_10K::0099",
+   "GENERALMILLS_2020_10K::0256",
+   "GENERALMILLS_2020_10K::0262",
+   "GENERALMILLS_2020_10K::0264",
+   "GENERALMILLS_2020_10K::0532",
+   "GENERALMILLS_2020_10K::0240",
+   "GENERALMILLS_2020_10K::0395",
+   "GENERALMILLS_2020_10K::0541",
+   "GENERALMILLS_2020_10K::0542",
+   "GENERALMILLS_2020_10K::0267"
+  ],
+  "packed_pages": [
+   49,
+   18,
+   46,
+   48,
+   96,
+   42,
+   68,
+   98,
+   99,
+   50
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided filing excerpts:\n- Cash from operations (FY2020) = $3,676.2 million (Net cash provided by operating activities)\n- Capex (FY2020) = $460.8 million (Purchases of land, buildings, and equipment)\nFCF = 3,676.2 - 460.8 = 3,215.4\n\nANSWER: 3,215.4 USD millions"
+ },
+ "financebench_id_10136": {
+  "query_id": "financebench_id_10136",
+  "sub_queries": [
+   "General Mills FY2022 net income attributable to shareholders",
+   "General Mills FY2022 total cash dividends paid cash flow statement"
+  ],
+  "gold_pages": [
+   44,
+   48
+  ],
+  "packed_chunk_ids": [
+   "GENERALMILLS_2022_10K::0226",
+   "GENERALMILLS_2022_10K::0225",
+   "GENERALMILLS_2022_10K::0355",
+   "GENERALMILLS_2022_10K::0227",
+   "GENERALMILLS_2022_10K::0220",
+   "GENERALMILLS_2022_10K::0229",
+   "GENERALMILLS_2022_10K::0353",
+   "GENERALMILLS_2022_10K::0228",
+   "GENERALMILLS_2022_10K::0088",
+   "GENERALMILLS_2022_10K::0372",
+   "GENERALMILLS_2022_10K::0494",
+   "GENERALMILLS_2022_10K::0141",
+   "GENERALMILLS_2022_10K::0459",
+   "GENERALMILLS_2022_10K::0224"
+  ],
+  "packed_pages": [
+   45,
+   65,
+   43,
+   47,
+   17,
+   69,
+   91,
+   26,
+   82
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided excerpts:\n- Net earnings attributable to General Mills (FY2022) = $2,707.3 million\n- Cash dividends declared/paid (FY2022) = $1,244.5 million\n\nRetention Ratio = (Net Income - Dividends) / Net Income\n= ($2,707.3 - $1,244.5) / $2,707.3\n= $1,462.8 / $2,707.3\n\u2248 0.5403\n\nANSWER: 0.54"
+ },
+ "financebench_id_10499": {
+  "query_id": "financebench_id_10499",
+  "sub_queries": [
+   "Kraft Heinz FY2019 cost of goods sold COGS",
+   "Kraft Heinz FY2018 FY2019 inventory balance sheet"
+  ],
+  "gold_pages": [
+   49,
+   51
+  ],
+  "packed_chunk_ids": [
+   "KRAFTHEINZ_2019_10K::0639",
+   "KRAFTHEINZ_2019_10K::0290",
+   "KRAFTHEINZ_2019_10K::0636",
+   "KRAFTHEINZ_2019_10K::0291",
+   "KRAFTHEINZ_2019_10K::0642",
+   "KRAFTHEINZ_2019_10K::0651",
+   "KRAFTHEINZ_2019_10K::0284",
+   "KRAFTHEINZ_2019_10K::0649",
+   "KRAFTHEINZ_2019_10K::0644",
+   "KRAFTHEINZ_2019_10K::0663",
+   "KRAFTHEINZ_2019_10K::0647",
+   "KRAFTHEINZ_2019_10K::0648",
+   "KRAFTHEINZ_2019_10K::0645"
+  ],
+  "packed_pages": [
+   107,
+   49,
+   106,
+   108,
+   48,
+   113
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided filing excerpts:\n\n- **FY2019 Cost of Products Sold (COGS):** $16,830 million (from Consolidated Statements of Income, Dec 28, 2019)\n- **FY2018 Inventory:** $2,667 million (from Consolidated Balance Sheets, Dec 29, 2018)\n- **FY2019 Inventory:** $2,721 million (from Consolidated Balance Sheets, Dec 28, 2019)\n\n**Average Inventory** = ($2,667 + $2,721) / 2 = $2,694 million\n\n**Inventory Turnover Ratio** = FY2019 COGS / Average Inventory  \n= $16,830 / $2,694 \u2248 6.2472\n\nRounded to two decimal places:\n\nANSWER: 6.25"
+ },
+ "financebench_id_04412": {
+  "query_id": "financebench_id_04412",
+  "sub_queries": [
+   "Lockheed Martin FY2020 revenue",
+   "Lockheed Martin total assets FY2019 FY2020"
+  ],
+  "gold_pages": [
+   66,
+   68
+  ],
+  "packed_chunk_ids": [
+   "LOCKHEEDMARTIN_2020_10K::0393",
+   "LOCKHEEDMARTIN_2020_10K::0401",
+   "LOCKHEEDMARTIN_2020_10K::0407",
+   "LOCKHEEDMARTIN_2020_10K::0396",
+   "LOCKHEEDMARTIN_2020_10K::0402",
+   "LOCKHEEDMARTIN_2020_10K::0403",
+   "LOCKHEEDMARTIN_2020_10K::0405",
+   "LOCKHEEDMARTIN_2020_10K::0646",
+   "LOCKHEEDMARTIN_2020_10K::0406",
+   "LOCKHEEDMARTIN_2020_10K::0394",
+   "LOCKHEEDMARTIN_2020_10K::0338",
+   "LOCKHEEDMARTIN_2020_10K::0378",
+   "LOCKHEEDMARTIN_2020_10K::0286",
+   "LOCKHEEDMARTIN_2020_10K::0263"
+  ],
+  "packed_pages": [
+   65,
+   68,
+   69,
+   66,
+   112,
+   56,
+   62,
+   48,
+   44
+  ],
+  "gold_pages_in_context": 2,
+  "all_gold_pages_packed": true,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, FY2020 total net sales (revenue) is $65,398 million. However, the Consolidated Balance Sheet containing Total Assets for FY2019 and FY2020 is not included in the provided text. Without the total assets figures, average total assets cannot be calculated, making the asset turnover ratio impossible to determine from the given excerpts.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03031": {
+  "query_id": "financebench_id_03031",
+  "sub_queries": [
+   "Lockheed Martin FY2021 total current assets balance sheet",
+   "Lockheed Martin FY2021 total current liabilities balance sheet"
+  ],
+  "gold_pages": [
+   67
+  ],
+  "packed_chunk_ids": [
+   "LOCKHEEDMARTIN_2021_10K::0388",
+   "LOCKHEEDMARTIN_2021_10K::0389",
+   "LOCKHEEDMARTIN_2021_10K::0396",
+   "LOCKHEEDMARTIN_2021_10K::0371",
+   "LOCKHEEDMARTIN_2021_10K::0391",
+   "LOCKHEEDMARTIN_2021_10K::0383",
+   "LOCKHEEDMARTIN_2021_10K::0395",
+   "LOCKHEEDMARTIN_2021_10K::0386",
+   "LOCKHEEDMARTIN_2021_10K::0392",
+   "LOCKHEEDMARTIN_2021_10K::0394",
+   "LOCKHEEDMARTIN_2021_10K::0387",
+   "LOCKHEEDMARTIN_2021_10K::0234",
+   "LOCKHEEDMARTIN_2021_10K::0384"
+  ],
+  "packed_pages": [
+   65,
+   68,
+   61,
+   67,
+   64,
+   38
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Balance Sheets for December 31, 2021:\nTotal current assets = $19,815 million\nTotal current liabilities = $13,997 million\nNet working capital = Total current assets - Total current liabilities = $19,815 million - $13,997 million = $5,818 million.\n\nANSWER: 5,818 USD millions"
+ },
+ "financebench_id_03718": {
+  "query_id": "financebench_id_03718",
+  "sub_queries": [
+   "Lockheed Martin FY2022 total revenue statement of income",
+   "Lockheed Martin FY2020 total revenue statement of income"
+  ],
+  "gold_pages": [
+   62
+  ],
+  "packed_chunk_ids": [
+   "LOCKHEEDMARTIN_2022_10K::0374",
+   "LOCKHEEDMARTIN_2022_10K::0377",
+   "LOCKHEEDMARTIN_2022_10K::0385",
+   "LOCKHEEDMARTIN_2022_10K::0382",
+   "LOCKHEEDMARTIN_2022_10K::0386",
+   "LOCKHEEDMARTIN_2022_10K::0375",
+   "LOCKHEEDMARTIN_2022_10K::0363",
+   "LOCKHEEDMARTIN_2022_10K::0376",
+   "LOCKHEEDMARTIN_2022_10K::0373",
+   "LOCKHEEDMARTIN_2022_10K::0383",
+   "LOCKHEEDMARTIN_2022_10K::0624",
+   "LOCKHEEDMARTIN_2022_10K::0381",
+   "LOCKHEEDMARTIN_2022_10K::0618",
+   "LOCKHEEDMARTIN_2022_10K::0384"
+  ],
+  "packed_pages": [
+   61,
+   62,
+   65,
+   64,
+   58,
+   107,
+   63,
+   105
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFrom the Consolidated Statements of Earnings:\n- FY2020 Total net sales: $65,398 million\n- FY2022 Total net sales: $65,984 million\n\nCAGR formula: (Ending Value / Beginning Value)^(1/n) - 1, where n = 2 years.\nCAGR = ($65,984 / $65,398)^(1/2) - 1 \u2248 1.004486 - 1 = 0.004486, or 0.4486%\nRounded to one decimal place: 0.4%\n\nANSWER: 0.4%"
+ },
+ "financebench_id_04171": {
+  "query_id": "financebench_id_04171",
+  "sub_queries": [
+   "MGM Resorts FY2018 accounts payable balance sheet"
+  ],
+  "gold_pages": [
+   56
+  ],
+  "packed_chunk_ids": [
+   "MGMRESORTS_2018_10K::0308",
+   "MGMRESORTS_2018_10K::0309",
+   "MGMRESORTS_2018_10K::0305",
+   "MGMRESORTS_2018_10K::0514",
+   "MGMRESORTS_2018_10K::0312",
+   "MGMRESORTS_2018_10K::0321",
+   "MGMRESORTS_2018_10K::0317",
+   "MGMRESORTS_2018_10K::0318",
+   "MGMRESORTS_2018_10K::0524",
+   "MGMRESORTS_2018_10K::0480",
+   "MGMRESORTS_2018_10K::0517"
+  ],
+  "packed_pages": [
+   54,
+   53,
+   90,
+   55,
+   56,
+   92,
+   84,
+   91
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Balance Sheets, Accounts payable as of December 31, 2018 is listed as $302,578 (in thousands). Converting to millions:\n302,578 / 1,000 = 302.578\n\nANSWER: 302.578 USD millions"
+ },
+ "financebench_id_03849": {
+  "query_id": "financebench_id_03849",
+  "sub_queries": [
+   "MGM Resorts FY2018 FY2019 FY2020 capital expenditures cash flows",
+   "MGM Resorts FY2018 FY2019 FY2020 revenue statement of income"
+  ],
+  "gold_pages": [
+   64,
+   66
+  ],
+  "packed_chunk_ids": [
+   "MGMRESORTS_2020_10K::0376",
+   "MGMRESORTS_2020_10K::0367",
+   "MGMRESORTS_2020_10K::0299",
+   "MGMRESORTS_2020_10K::0242",
+   "MGMRESORTS_2020_10K::0300",
+   "MGMRESORTS_2020_10K::0366",
+   "MGMRESORTS_2020_10K::0372",
+   "MGMRESORTS_2020_10K::0373",
+   "MGMRESORTS_2020_10K::0374",
+   "MGMRESORTS_2020_10K::0362",
+   "MGMRESORTS_2020_10K::0375",
+   "MGMRESORTS_2020_10K::0368",
+   "MGMRESORTS_2020_10K::0290"
+  ],
+  "packed_pages": [
+   64,
+   63,
+   51,
+   40,
+   62,
+   49
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided excerpts:\n\n**Capital Expenditures (from Statement of Cash Flows, in thousands):**\n- FY2018: $1,486,843\n- FY2019: $739,006\n- FY2020: $270,579\n\n**Net Revenues (from Statement of Operations, in thousands):**\n- FY2018: $11,763,096\n- FY2019: $12,899,672\n- FY2020: $5,162,082\n\n**Capex as % of Revenue:**\n- FY2018: $1,486,843 / $11,763,096 = 12.64%\n- FY2019: $739,006 / $12,899,672 = 5.73%\n- FY2020: $270,579 / $5,162,082 = 5.24%\n\n**3-Year Average:**\n(12.64% + 5.73% + 5.24%) / 3 = 7.87% \u2248 7.9%\n\nANSWER: 7.9%"
+ },
+ "financebench_id_04700": {
+  "query_id": "financebench_id_04700",
+  "sub_queries": [
+   "Microsoft FY2016 cost of goods sold statement of income USD millions"
+  ],
+  "gold_pages": [
+   51
+  ],
+  "packed_chunk_ids": [
+   "MICROSOFT_2016_10K::0429",
+   "MICROSOFT_2016_10K::0237",
+   "MICROSOFT_2016_10K::0200",
+   "MICROSOFT_2016_10K::0426",
+   "MICROSOFT_2016_10K::0423",
+   "MICROSOFT_2016_10K::0153",
+   "MICROSOFT_2016_10K::0191",
+   "MICROSOFT_2016_10K::0168",
+   "MICROSOFT_2016_10K::0149",
+   "MICROSOFT_2016_10K::0338",
+   "MICROSOFT_2016_10K::0366",
+   "MICROSOFT_2016_10K::0173"
+  ],
+  "packed_pages": [
+   92,
+   50,
+   41,
+   91,
+   31,
+   39,
+   35,
+   30,
+   74,
+   79,
+   36
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided Income Statement (Page 50), COGS is reported under the line item \"Cost of revenue.\" For the fiscal year ended June 30, 2016:\n- Product cost of revenue: $17,880 million\n- Service and other cost of revenue: $14,900 million\n- Total cost of revenue: $32,780 million\n\nANSWER: $32,780 million"
+ },
+ "financebench_id_04458": {
+  "query_id": "financebench_id_04458",
+  "sub_queries": [
+   "Netflix FY2015 operating income statement of income",
+   "Netflix FY2015 depreciation and amortization statement of cash flows"
+  ],
+  "gold_pages": [
+   39,
+   41
+  ],
+  "packed_chunk_ids": [
+   "NETFLIX_2015_10K::0184",
+   "NETFLIX_2015_10K::0186",
+   "NETFLIX_2015_10K::0180",
+   "NETFLIX_2015_10K::0092",
+   "NETFLIX_2015_10K::0187",
+   "NETFLIX_2015_10K::0287",
+   "NETFLIX_2015_10K::0182",
+   "NETFLIX_2015_10K::0308",
+   "NETFLIX_2015_10K::0309",
+   "NETFLIX_2015_10K::0191",
+   "NETFLIX_2015_10K::0194",
+   "NETFLIX_2015_10K::0136",
+   "NETFLIX_2015_10K::0172",
+   "NETFLIX_2015_10K::0205",
+   "NETFLIX_2015_10K::0197"
+  ],
+  "packed_pages": [
+   38,
+   33,
+   18,
+   58,
+   35,
+   63,
+   41,
+   26,
+   32,
+   44
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nOperating Income (2015): $305,826k (from Segment Information)\nD&A (2015): $3,405,382k + $79,380k + $62,283k = $3,547,045k (from Cash Flows)\nUnadjusted EBITDA: $305,826k + $3,547,045k = $3,852,871k\nRevenue (2015): $6,779,511k (from Segment Information)\nEBITDA Margin: $3,852,871k / $6,779,511k \u2248 56.8%\n\nANSWER: 56.8%"
+ },
+ "financebench_id_03282": {
+  "query_id": "financebench_id_03282",
+  "sub_queries": [
+   "Netflix FY2017 total current liabilities balance sheet"
+  ],
+  "gold_pages": [
+   44
+  ],
+  "packed_chunk_ids": [
+   "NETFLIX_2017_10K::0183",
+   "NETFLIX_2017_10K::0193",
+   "NETFLIX_2017_10K::0153",
+   "NETFLIX_2017_10K::0187",
+   "NETFLIX_2017_10K::0074",
+   "NETFLIX_2017_10K::0189",
+   "NETFLIX_2017_10K::0199",
+   "NETFLIX_2017_10K::0300",
+   "NETFLIX_2017_10K::0194",
+   "NETFLIX_2017_10K::0282",
+   "NETFLIX_2017_10K::0195",
+   "NETFLIX_2017_10K::0241"
+  ],
+  "packed_pages": [
+   34,
+   43,
+   28,
+   40,
+   11,
+   44,
+   63,
+   59,
+   52
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the Consolidated Balance Sheets (Page 43), the Total current liabilities as of December 31, 2017 is reported as $5,466,312 (in thousands). \nConverting to millions: $5,466,312,000 \u00f7 1,000,000 = $5,466.312 million.\n\nANSWER: $5,466.312 million"
+ },
+ "financebench_id_04302": {
+  "query_id": "financebench_id_04302",
+  "sub_queries": [
+   "Nike cost of goods sold FY2016 FY2017 FY2018",
+   "Nike total revenue FY2016 FY2017 FY2018"
+  ],
+  "gold_pages": [
+   45
+  ],
+  "packed_chunk_ids": [
+   "NIKE_2018_10K::0188",
+   "NIKE_2018_10K::0458",
+   "NIKE_2018_10K::0146",
+   "NIKE_2018_10K::0287",
+   "NIKE_2018_10K::0147",
+   "NIKE_2018_10K::0156",
+   "NIKE_2018_10K::0153",
+   "NIKE_2018_10K::0148",
+   "NIKE_2018_10K::0178",
+   "NIKE_2018_10K::0289",
+   "NIKE_2018_10K::0294",
+   "NIKE_2018_10K::0183"
+  ],
+  "packed_pages": [
+   30,
+   70,
+   22,
+   44,
+   24,
+   28,
+   46,
+   29
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFrom the Consolidated Statements of Income (Page 44):\n- FY2016: Cost of sales / Revenue = $17,405 / $32,376 = 53.76%\n- FY2017: Cost of sales / Revenue = $19,038 / $34,350 = 55.42%\n- FY2018: Cost of sales / Revenue = $20,441 / $36,397 = 56.16%\n\nThree-year average = (53.76% + 55.42% + 56.16%) / 3 = 55.11% \u2248 55.1%\n\nANSWER: 55.1%"
+ },
+ "financebench_id_03531": {
+  "query_id": "financebench_id_03531",
+  "sub_queries": [
+   "Nike FY2019 balance sheet total current assets"
+  ],
+  "gold_pages": [
+   53
+  ],
+  "packed_chunk_ids": [
+   "NIKE_2019_10K::0442",
+   "NIKE_2019_10K::0436",
+   "NIKE_2019_10K::0154",
+   "NIKE_2019_10K::0155",
+   "NIKE_2019_10K::0441",
+   "NIKE_2019_10K::0291",
+   "NIKE_2019_10K::0474",
+   "NIKE_2019_10K::0153",
+   "NIKE_2019_10K::0468",
+   "NIKE_2019_10K::0147",
+   "NIKE_2019_10K::0274",
+   "NIKE_2019_10K::0213"
+  ],
+  "packed_pages": [
+   79,
+   78,
+   27,
+   55,
+   87,
+   86,
+   25,
+   50,
+   39
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Balance Sheet or any figures for total current assets. \n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04080": {
+  "query_id": "financebench_id_04080",
+  "sub_queries": [
+   "Nike FY2021 cost of goods sold income statement",
+   "Nike FY2020 FY2021 inventory balance sheet"
+  ],
+  "gold_pages": [
+   58,
+   60
+  ],
+  "packed_chunk_ids": [
+   "NIKE_2021_10K::0491",
+   "NIKE_2021_10K::0181",
+   "NIKE_2021_10K::0330",
+   "NIKE_2021_10K::0195",
+   "NIKE_2021_10K::0194",
+   "NIKE_2021_10K::0346",
+   "NIKE_2021_10K::0238",
+   "NIKE_2021_10K::0497",
+   "NIKE_2021_10K::0196",
+   "NIKE_2021_10K::0006",
+   "NIKE_2021_10K::0224",
+   "NIKE_2021_10K::0537"
+  ],
+  "packed_pages": [
+   85,
+   30,
+   57,
+   32,
+   62,
+   41,
+   86,
+   108,
+   38,
+   94
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain the Cost of Goods Sold (COGS) or total Inventory balances for FY2020 and FY2021 required to calculate the inventory turnover ratio.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04980": {
+  "query_id": "financebench_id_04980",
+  "sub_queries": [
+   "PepsiCo FY 2021 statement of cash flows capital expenditures"
+  ],
+  "gold_pages": [
+   62
+  ],
+  "packed_chunk_ids": [
+   "PEPSICO_2021_10K::0287",
+   "PEPSICO_2021_10K::0290",
+   "PEPSICO_2021_10K::0296",
+   "PEPSICO_2021_10K::0285",
+   "PEPSICO_2021_10K::0241",
+   "PEPSICO_2021_10K::0295",
+   "PEPSICO_2021_10K::0293",
+   "PEPSICO_2021_10K::0525",
+   "PEPSICO_2021_10K::0463",
+   "PEPSICO_2021_10K::0496",
+   "PEPSICO_2021_10K::0247",
+   "PEPSICO_2021_10K::0257"
+  ],
+  "packed_pages": [
+   60,
+   62,
+   63,
+   59,
+   50,
+   115,
+   98,
+   105,
+   51,
+   53
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, only the headers for the Consolidated Statement of Cash Flows are included, without the actual line items or numerical data for investing activities. As an investment analyst restricted to these excerpts, there is no data available to determine the FY2021 capital expenditure.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03620": {
+  "query_id": "financebench_id_03620",
+  "sub_queries": [
+   "PepsiCo FY2022 income statement operating income depreciation amortization",
+   "PepsiCo FY2022 cash flow statement capital expenditures"
+  ],
+  "gold_pages": [
+   61,
+   63
+  ],
+  "packed_chunk_ids": [
+   "PEPSICO_2022_10K::0474",
+   "PEPSICO_2022_10K::0296",
+   "PEPSICO_2022_10K::0309",
+   "PEPSICO_2022_10K::0257",
+   "PEPSICO_2022_10K::0294",
+   "PEPSICO_2022_10K::0265",
+   "PEPSICO_2022_10K::0305",
+   "PEPSICO_2022_10K::0300",
+   "PEPSICO_2022_10K::0308",
+   "PEPSICO_2022_10K::0306",
+   "PEPSICO_2022_10K::0251",
+   "PEPSICO_2022_10K::0307",
+   "PEPSICO_2022_10K::0293",
+   "PEPSICO_2022_10K::0540",
+   "PEPSICO_2022_10K::0200",
+   "PEPSICO_2022_10K::0480",
+   "PEPSICO_2022_10K::0303"
+  ],
+  "packed_pages": [
+   100,
+   60,
+   64,
+   52,
+   54,
+   63,
+   62,
+   50,
+   117,
+   39,
+   101
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, FY2022 Operating Income is available ($11,512 million from the Consolidated Statement of Income). However, the actual line items for Depreciation & Amortization and Capital Expenditures from the Consolidated Statement of Cash Flows are not included in the excerpts (only section headers are provided). Without these values, the calculation cannot be completed.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04481": {
+  "query_id": "financebench_id_04481",
+  "sub_queries": [
+   "PepsiCo FY2022 operating income P&L",
+   "PepsiCo FY2022 depreciation and amortization cash flow statement"
+  ],
+  "gold_pages": [
+   61,
+   63
+  ],
+  "packed_chunk_ids": [
+   "PEPSICO_2022_10K::0474",
+   "PEPSICO_2022_10K::0296",
+   "PEPSICO_2022_10K::0309",
+   "PEPSICO_2022_10K::0257",
+   "PEPSICO_2022_10K::0307",
+   "PEPSICO_2022_10K::0300",
+   "PEPSICO_2022_10K::0308",
+   "PEPSICO_2022_10K::0306",
+   "PEPSICO_2022_10K::0200",
+   "PEPSICO_2022_10K::0479",
+   "PEPSICO_2022_10K::0305",
+   "PEPSICO_2022_10K::0293",
+   "PEPSICO_2022_10K::0251",
+   "PEPSICO_2022_10K::0238",
+   "PEPSICO_2022_10K::0294",
+   "PEPSICO_2022_10K::0493"
+  ],
+  "packed_pages": [
+   100,
+   60,
+   64,
+   52,
+   62,
+   39,
+   101,
+   63,
+   50,
+   47,
+   103
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nTo calculate the FY2022 unadjusted EBITDA margin, the following figures are required:\n- **Operating Income (2022):** $11,512 million (from Consolidated Statement of Income)\n- **Net Revenue (2022):** $86,392 million (from Consolidated Statement of Income)\n- **Depreciation & Amortization (D&A) (2022):** Required to compute EBITDA, but the Consolidated Statement of Cash Flows table is not provided in the excerpts.\n\nWithout the D&A figure, EBITDA and the margin cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_00283": {
+  "query_id": "financebench_id_00283",
+  "sub_queries": [
+   "Pfizer Upjohn spin off expected future payments USD million"
+  ],
+  "gold_pages": [
+   40
+  ],
+  "packed_chunk_ids": [
+   "Pfizer_2023Q2_10Q::0231",
+   "Pfizer_2023Q2_10Q::0223",
+   "Pfizer_2023Q2_10Q::0122",
+   "Pfizer_2023Q2_10Q::0064",
+   "Pfizer_2023Q2_10Q::0061",
+   "Pfizer_2023Q2_10Q::0270",
+   "Pfizer_2023Q2_10Q::0205",
+   "Pfizer_2023Q2_10Q::0224",
+   "Pfizer_2023Q2_10Q::0166",
+   "Pfizer_2023Q2_10Q::0139",
+   "Pfizer_2023Q2_10Q::0022"
+  ],
+  "packed_pages": [
+   22,
+   21,
+   10,
+   29,
+   17,
+   8
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nBased on the provided excerpt, Pfizer expects to incur total separation costs of approximately $700 million. Since approximately 90% has already been incurred, the remaining amount expected to be paid in the future is 10% of the total.\n10% \u00d7 $700 million = $70 million.\nANSWER: $70 million"
+ },
+ "financebench_id_06247": {
+  "query_id": "financebench_id_06247",
+  "sub_queries": [
+   "Walmart FY2017 FY2018 accounts payable inventory balance sheet",
+   "Walmart FY2018 cost of goods sold income statement"
+  ],
+  "gold_pages": [
+   56,
+   58
+  ],
+  "packed_chunk_ids": [
+   "WALMART_2018_10K::0300",
+   "WALMART_2018_10K::0319",
+   "WALMART_2018_10K::0313",
+   "WALMART_2018_10K::0228",
+   "WALMART_2018_10K::0330",
+   "WALMART_2018_10K::0309",
+   "WALMART_2018_10K::0315",
+   "WALMART_2018_10K::1142",
+   "WALMART_2018_10K::0331",
+   "WALMART_2018_10K::0317",
+   "WALMART_2018_10K::0325",
+   "WALMART_2018_10K::0226",
+   "WALMART_2018_10K::0470",
+   "WALMART_2018_10K::0295",
+   "WALMART_2018_10K::0471",
+   "WALMART_2018_10K::1141"
+  ],
+  "packed_pages": [
+   51,
+   56,
+   55,
+   41,
+   61,
+   293,
+   60,
+   40,
+   84,
+   50
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts, the Accounts Payable balances for FY2017 and FY2018 and the Inventory balances for those years are not included in the balance sheet excerpts or the notes. Without these values, the DPO formula cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04784": {
+  "query_id": "financebench_id_04784",
+  "sub_queries": [
+   "Walmart FY2018 FY2019 operating income",
+   "Walmart FY2018 FY2019 total revenue statement of income"
+  ],
+  "gold_pages": [
+   47
+  ],
+  "packed_chunk_ids": [
+   "WALMART_2019_10K::0204",
+   "WALMART_2019_10K::0281",
+   "WALMART_2019_10K::0201",
+   "WALMART_2019_10K::0267",
+   "WALMART_2019_10K::0022",
+   "WALMART_2019_10K::0278",
+   "WALMART_2019_10K::0439",
+   "WALMART_2019_10K::0287",
+   "WALMART_2019_10K::0452",
+   "WALMART_2019_10K::0286",
+   "WALMART_2019_10K::0205",
+   "WALMART_2019_10K::0288",
+   "WALMART_2019_10K::0294",
+   "WALMART_2019_10K::0453"
+  ],
+  "packed_pages": [
+   33,
+   46,
+   42,
+   6,
+   75,
+   47,
+   76,
+   50
+  ],
+  "gold_pages_in_context": 1,
+  "all_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the consolidated financial data provided:\n- FY2019 Operating Income Margin = $21,957M / $510,329M = 4.3025%\n- FY2018 Operating Income Margin = $20,437M / $495,761M = 4.1214%\n- Change = 4.3025% - 4.1214% = 0.1811% \u2248 0.2%\n\nANSWER: 0.2%"
+ },
+ "financebench_id_06741": {
+  "query_id": "financebench_id_06741",
+  "sub_queries": [
+   "Walmart FY2018 FY2019 FY2020 operating income P&L",
+   "Walmart FY2018 FY2019 FY2020 depreciation and amortization cash flow statement"
+  ],
+  "gold_pages": [
+   50,
+   55
+  ],
+  "packed_chunk_ids": [
+   "WALMART_2020_10K::0204",
+   "WALMART_2020_10K::0304",
+   "WALMART_2020_10K::0200",
+   "WALMART_2020_10K::0681",
+   "WALMART_2020_10K::0448",
+   "WALMART_2020_10K::0299",
+   "WALMART_2020_10K::0273",
+   "WALMART_2020_10K::0023",
+   "WALMART_2020_10K::0171",
+   "WALMART_2020_10K::0435",
+   "WALMART_2020_10K::0297",
+   "WALMART_2020_10K::0152",
+   "WALMART_2020_10K::0298",
+   "WALMART_2020_10K::0205"
+  ],
+  "packed_pages": [
+   36,
+   54,
+   35,
+   148,
+   80,
+   52,
+   45,
+   6,
+   31,
+   79,
+   51,
+   28
+  ],
+  "gold_pages_in_context": 0,
+  "all_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nTo calculate the 3-year average unadjusted EBITDA % margin, we need Operating Income, Depreciation & Amortization, and Net Sales for FY2018, FY2019, and FY2020.\n\nFrom the provided excerpts:\n- **FY2020**: Operating Income = $20,568M, D&A = $10,987M, Net Sales = $519,926M\n- **FY2019**: Operating Income = $21,957M, D&A = $10,678M, Net Sales = $510,329M\n- **FY2018**: Operating Income = $20,437M (Page 28), but both **Net Sales** and **Depreciation & Amortization** are not provided in the excerpts.\n\nSince the necessary FY2018 Net Sales and D&A figures are missing from the provided text, the 3-year average cannot be calculated.\n\nANSWER: NOT STATED"
+ }
+}
