@@ -1,0 +1,1507 @@
+{
+ "financebench_id_03029": {
+  "query_id": "financebench_id_03029",
+  "question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+  "gold_pages": [
+   59
+  ],
+  "packed_pages": [
+   46,
+   101,
+   24,
+   55,
+   95,
+   41,
+   40
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts only include the \"Cash Flows from Financing Activities\" table and do not contain the \"Cash Flows from Investing Activities\" section or any specific FY2018 capital expenditure figure. The text only mentions the expected capital spending for 2019.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Statement of Cash Flows, capital expenditure is reported under the \"Cash Flows from Investing Activities\" section as \"Purchases of property, plant and equipment (PP&E)\". For FY2018, this line item shows a cash outflow of $(1,577) million.\n\nANSWER: $1,577 million"
+   }
+  }
+ },
+ "financebench_id_04672": {
+  "query_id": "financebench_id_04672",
+  "question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+  "gold_pages": [
+   57
+  ],
+  "packed_pages": [
+   96,
+   14,
+   95,
+   15,
+   24,
+   29
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not contain a balance sheet or any data related to Property, Plant, and Equipment (PPNE). \n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Balance Sheet, the \"Property, plant and equipment - net\" for December 31, 2018 is $8,738 million. Converting to billions: 8,738 / 1,000 = 8.738.\n\nANSWER: 8.738 USD billions"
+   }
+  }
+ },
+ "financebench_id_02987": {
+  "query_id": "financebench_id_02987",
+  "question": "What is the FY2019 fixed asset turnover ratio for Activision Blizzard? Fixed asset turnover ratio is defined as: FY2019 revenue / (average PP&E between FY2018 and FY2019). Round your answer to two decimal places. Base your judgments on the information provided primarily in the statement of income and the statement of financial position.",
+  "gold_pages": [
+   68,
+   69
+  ],
+  "packed_pages": [
+   67,
+   102,
+   99,
+   70,
+   100,
+   101,
+   96
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nFY2019 consolidated net revenue is $6,489 million. However, the provided excerpts do not include the balance sheet or any Property, Plant, and Equipment (PP&E) balances for FY2018 or FY2019. Without these values, the average PP&E and the fixed asset turnover ratio cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2019 Total Net Revenues: $6,489 million\nPP&E, net (2019): $253 million\nPP&E, net (2018): $282 million\nAverage PP&E = ($253 + $282) / 2 = $267.5 million\nFixed Asset Turnover Ratio = $6,489 / $267.5 \u2248 24.26\nANSWER: 24.26"
+   }
+  }
+ },
+ "financebench_id_07966": {
+  "query_id": "financebench_id_07966",
+  "question": "What is the FY2017 - FY2019 3 year average of capex as a % of revenue for Activision Blizzard? Answer in units of percents and round to one decimal place. Calculate (or extract) the answer from the statement of income and the cash flow statement.",
+  "gold_pages": [
+   69,
+   72
+  ],
+  "packed_pages": [
+   67,
+   39,
+   70,
+   153,
+   27,
+   102,
+   101
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not contain the cash flow statement or capital expenditure (capex) data required to calculate this metric.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nTo calculate the 3-year average of CapEx as a % of Revenue for FY2017-FY2019:\n\n**Extract Data (in millions):**\n- **FY2017:** CapEx = $155 | Revenue = $7,017\n- **FY2018:** CapEx = $131 | Revenue = $7,500\n- **FY2019:** CapEx = $116 | Revenue = $6,489\n\n**Calculate Annual Ratios:**\n- FY2017: 155 / 7,017 = 2.209%\n- FY2018: 131 / 7,500 = 1.747%\n- FY2019: 116 / 6,489 = 1.788%\n\n**Calculate 3-Year Average:**\n(2.209% + 1.747% + 1.788%) / 3 = 1.915% \u2248 1.9%\n\nANSWER: 1.9%"
+   }
+  }
+ },
+ "financebench_id_04735": {
+  "query_id": "financebench_id_04735",
+  "question": "You are an investment banker and your only resource(s) to answer the following question is (are): the statement of financial position and the cash flow statement. Here's the question: what is the FY2015 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations / total current liabilities. Round your answer to two decimal places.",
+  "gold_pages": [
+   58,
+   62
+  ],
+  "packed_pages": [
+   69,
+   60,
+   68,
+   77,
+   49,
+   99,
+   75
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the Consolidated Balance Sheet. Consequently, the FY2015 cash from operations and total current liabilities needed to calculate the operating cash flow ratio are not present in the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nOperating cash flow ratio = Net cash provided by operating activities / Total current liabilities\n= $1,469,502 / $2,213,556 = 0.6638... \u2248 0.66\n\nANSWER: 0.66"
+   }
+  }
+ },
+ "financebench_id_07507": {
+  "query_id": "financebench_id_07507",
+  "question": "What is Adobe's year-over-year change in unadjusted operating income from FY2015 to FY2016 (in units of percents and round to one decimal place)? Give a solution to the question by using the income statement.",
+  "gold_pages": [
+   61
+  ],
+  "packed_pages": [
+   50,
+   81,
+   79,
+   97,
+   83,
+   72,
+   60,
+   43
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts contain segment revenue, balance sheet data, and non-operating income breakdowns, but do not include the Consolidated Statements of Income or any operating income figures for fiscal years 2015 and 2016. Without these values, the year-over-year percentage change cannot be calculated from the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the provided income statement:\n- Operating income for FY2016 (Year Ended December 2, 2016) = $1,493,602 thousand\n- Operating income for FY2015 (Year Ended November 27, 2015) = $903,095 thousand\n\nYear-over-year percentage change = [(FY2016 Operating Income \u2212 FY2015 Operating Income) / FY2015 Operating Income] \u00d7 100\n= [($1,493,602 \u2212 $903,095) / $903,095] \u00d7 100\n= ($590,507 / $903,095) \u00d7 100 \u2248 65.3875%\n\nRounded to one decimal place: 65.4%\n\nANSWER: 65.4%"
+   }
+  }
+ },
+ "financebench_id_03856": {
+  "query_id": "financebench_id_03856",
+  "question": "What is the FY2017 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations / total current liabilities. Round your answer to two decimal places. Please utilize information provided primarily within the balance sheet and the cash flow statement.",
+  "gold_pages": [
+   56,
+   60
+  ],
+  "packed_pages": [
+   67,
+   59,
+   93,
+   47,
+   68,
+   77,
+   74
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the Consolidated Balance Sheet, which are required to identify the FY2017 cash from operations and total current liabilities. Therefore, the ratio cannot be calculated from the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided filing excerpts:\n\n- **Cash from operations (FY2017)**: From the Consolidated Statements of Cash Flows, \"Net cash provided by operating activities\" for the year ended December 1, 2017 is `$2,912,853` (in thousands).\n- **Total current liabilities (FY2017)**: From the Consolidated Balance Sheet, \"Total current liabilities\" as of December 1, 2017 is `$3,527,457` (in thousands).\n\nOperating cash flow ratio = Cash from operations / Total current liabilities\n= $2,912,853 / $3,527,457 \u2248 0.8257\n\nRounded to two decimal places:\n\nANSWER: 0.83"
+   }
+  }
+ },
+ "financebench_id_01319": {
+  "query_id": "financebench_id_01319",
+  "question": "What is the quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.",
+  "gold_pages": [
+   131
+  ],
+  "packed_pages": [
+   97,
+   128,
+   198,
+   82,
+   95,
+   131,
+   83
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nThe provided Consolidated Statements of Operations for FY2022 list various expense categories (e.g., general and administrative expenses, interest expense, impairments, loss on disposal of business interests, other expense), but do not explicitly outline a separate line item for restructuring costs.\n\nANSWER: 0"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided filing excerpts, the Consolidated Statements of Operations for FY2022 do not contain a line item for restructuring costs. Per the specific instruction for this question, the value is 0.\n\nANSWER: 0"
+   }
+  }
+ },
+ "financebench_id_10420": {
+  "query_id": "financebench_id_10420",
+  "question": "Based on the information provided primarily in the statement of financial position and the statement of income, what is AES's FY2022 return on assets (ROA)? ROA is defined as: FY2022 net income / (average total assets between FY2021 and FY2022). Round your answer to two decimal places.",
+  "gold_pages": [
+   129,
+   131
+  ],
+  "packed_pages": [
+   97,
+   195,
+   109,
+   81,
+   98,
+   82,
+   3
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Statement of Financial Position or Statement of Income, so the necessary figures for FY2022 net income and total assets for FY2021 and FY2022 are not available. \n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nNet Income (2022) = -$505 million\nAverage Total Assets = ($38,363 million + $32,963 million) / 2 = $35,663 million\nROA = -$505 / $35,663 \u2248 -0.01416\nANSWER: -1.42%"
+   }
+  }
+ },
+ "financebench_id_06655": {
+  "query_id": "financebench_id_06655",
+  "question": "What is Amazon's FY2017 days payable outstanding (DPO)? DPO is defined as: 365 * (average accounts payable between FY2016 and FY2017) / (FY2017 COGS + change in inventory between FY2016 and FY2017). Round your answer to two decimal places. Address the question by using the line items and information shown within the balance sheet and the P&L statement.",
+  "gold_pages": [
+   37,
+   39
+  ],
+  "packed_pages": [
+   8,
+   48,
+   22,
+   47,
+   31,
+   1
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not contain the necessary financial data (Accounts Payable, Cost of Goods Sold, and Inventory balances for FY2016 and FY2017) required to calculate the Days Payable Outstanding using the given formula.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nAverage Accounts Payable = ($25,309 + $34,616) / 2 = $29,962.5 million\nChange in Inventory = $16,047 - $11,461 = $4,586 million\nDenominator = FY2017 COGS + Change in Inventory = $111,934 + $4,586 = $116,520 million\nDPO = 365 \u00d7 $29,962.5 / $116,520 \u2248 93.86 days\nANSWER: 93.86 days"
+   }
+  }
+ },
+ "financebench_id_08135": {
+  "query_id": "financebench_id_08135",
+  "question": "What is Amazon's year-over-year change in revenue from FY2016 to FY2017 (in units of percents and round to one decimal place)? Calculate what was asked by utilizing the line items clearly shown in the statement of income.",
+  "gold_pages": [
+   37
+  ],
+  "packed_pages": [
+   31,
+   24,
+   67,
+   69,
+   68,
+   1,
+   48,
+   25
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nNet sales (revenue) for FY2016: $135,987 million\nNet sales (revenue) for FY2017: $177,866 million\nYear-over-year change = (($177,866 - $135,987) / $135,987) \u00d7 100 = 30.797...% \u2248 30.8%\n\nANSWER: 30.8%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the provided income statement, Total net sales (revenue) for FY2016 is $135,987 million and for FY2017 is $177,866 million.\n\nYear-over-year change = ((177,866 - 135,987) / 135,987) \u00d7 100 = (41,879 / 135,987) \u00d7 100 \u2248 30.796%\nRounded to one decimal place: 30.8%\n\nANSWER: 30.8%"
+   }
+  }
+ },
+ "financebench_id_08286": {
+  "query_id": "financebench_id_08286",
+  "question": "By drawing conclusions from the information stated only in the income statement, what is Amazon's FY2019 net income attributable to shareholders (in USD millions)?",
+  "gold_pages": [
+   37
+  ],
+  "packed_pages": [
+   36,
+   38,
+   32,
+   37,
+   1,
+   73,
+   80,
+   76,
+   30
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Statements of Operations excerpt provided, the Net income for the year ended December 31, 2019, is explicitly listed as $11,588 million.\n\nANSWER: 11,588 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided income statement, the \"Net income\" for the year ended December 31, 2019 is listed as $11,588 million. As there are no separate line items for non-controlling interests or other allocations, this figure represents the net income attributable to shareholders.\n\nANSWER: $11,588 million"
+   }
+  }
+ },
+ "financebench_id_03882": {
+  "query_id": "financebench_id_03882",
+  "question": "What is Amcor's year end FY2020 net AR (in USD millions)? Address the question by adopting the perspective of a financial analyst who can only use the details shown within the balance sheet.",
+  "gold_pages": [
+   49
+  ],
+  "packed_pages": [
+   30,
+   47,
+   49,
+   105
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheet, the line item corresponding to net accounts receivable is listed as \"Trade receivables, net.\" For the fiscal year ended June 30, 2020, this amount is $1,615.9 million.\n\nANSWER: $1,615.9 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheet, the line item \"Trade receivables, net\" under Current Assets for the period ending June 30, 2020 is reported as $1,615.9 million.\n\nANSWER: 1,615.9 USD millions"
+   }
+  }
+ },
+ "financebench_id_03069": {
+  "query_id": "financebench_id_03069",
+  "question": "Answer the following question as if you are an equity research analyst and have lost internet connection so you do not have access to financial metric providers. According to the details clearly outlined within the P&L statement and the statement of cash flows, what is the FY2015 depreciation and amortization (D&A from cash flow statement) % margin for AMD?",
+  "gold_pages": [
+   55,
+   59
+  ],
+  "packed_pages": [
+   3,
+   101,
+   47,
+   42,
+   32,
+   56,
+   2
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts, FY2015 Net Revenue can be derived from the P&L table on Page 42 as Cost of Sales ($2,911 million) + Gross Margin ($1,080 million) = $3,991 million. However, the excerpts do not include the cash flow statement's operating activities reconciliation or a specific Depreciation & Amortization line item for FY2015. The expense table only lists \"Amortization of acquired intangible assets\" of $3 million, with no depreciation figure provided. Consequently, the total D&A and its percentage margin cannot be calculated from the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2015 Depreciation & Amortization (from Cash Flow Statement) = $167 million\nFY2015 Net Revenue (from P&L Statement) = $3,991 million\nD&A % Margin = ($167 million / $3,991 million) \u00d7 100 \u2248 4.18%\n\nANSWER: 4.18%"
+   }
+  }
+ },
+ "financebench_id_05718": {
+  "query_id": "financebench_id_05718",
+  "question": "How much (in USD billions) did American Water Works pay out in cash dividends for FY2020? Compute or extract the answer by primarily using the details outlined in the statement of cash flows.",
+  "gold_pages": [
+   85
+  ],
+  "packed_pages": [
+   82,
+   81,
+   80,
+   68,
+   103
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or any disclosure regarding cash dividends paid for FY2020. \n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nBased on the Consolidated Statements of Cash Flows for the year ended December 31, 2020, under Cash Flows from Financing Activities, \"Dividends paid\" is reported as $(389) million. Converting this amount to billions: $389 million \u00f7 1,000 = $0.389 billion.\n\nANSWER: $0.389 billion"
+   }
+  }
+ },
+ "financebench_id_04254": {
+  "query_id": "financebench_id_04254",
+  "question": "Basing your judgments off of the cash flow statement and the income statement, what is American Water Works's FY2021 unadjusted operating income + depreciation and amortization from the cash flow statement (unadjusted EBITDA) in USD millions?",
+  "gold_pages": [
+   85,
+   87
+  ],
+  "packed_pages": [
+   85,
+   83,
+   87,
+   79,
+   144
+  ],
+  "gold_pages_in_context": 2,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided financial statements:\n- Operating income (FY2021) = $1,196 million\n- Depreciation and amortization (FY2021, from Cash Flow Statement) = $636 million\n\nUnadjusted EBITDA = Operating income + Depreciation and amortization\nUnadjusted EBITDA = $1,196 million + $636 million = $1,832 million\n\nANSWER: $1,832 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nOperating income for FY2021 (from the Consolidated Statements of Operations) = $1,196 million\nDepreciation and amortization for FY2021 (from the Consolidated Statements of Cash Flows) = $636 million\nUnadjusted EBITDA = $1,196 million + $636 million = $1,832 million\n\nANSWER: $1,832 million"
+   }
+  }
+ },
+ "financebench_id_02608": {
+  "query_id": "financebench_id_02608",
+  "question": "In agreement with the information outlined in the income statement, what is the FY2015 - FY2017 3 year average net profit margin (as a %) for Best Buy? Answer in units of percents and round to one decimal place.",
+  "gold_pages": [
+   55
+  ],
+  "packed_pages": [
+   24,
+   88,
+   53,
+   78,
+   57,
+   25,
+   35
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Five-Year Financial Highlights table (Page 25), which summarizes the income statement data:\n\n- **FY2015 Net Profit Margin** = Net earnings / Revenue = $1,235M / $40,339M = 3.06%\n- **FY2016 Net Profit Margin** = Net earnings / Revenue = $897M / $39,528M = 2.27%\n- **FY2017 Net Profit Margin** = Net earnings / Revenue = $1,228M / $39,403M = 3.12%\n\n3-Year Average Net Profit Margin = (3.06% + 2.27% + 3.12%) / 3 = 2.82% \u2248 2.8%\n\nANSWER: 2.8%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2017 Net Profit Margin = $1,228 / $39,403 = 3.12%\nFY2016 Net Profit Margin = $897 / $39,528 = 2.27%\nFY2015 Net Profit Margin = $1,235 / $40,339 = 3.06%\n3-Year Average = (3.12% + 2.27% + 3.06%) / 3 = 2.82% \u2248 2.8%\nANSWER: 2.8%"
+   }
+  }
+ },
+ "financebench_id_04417": {
+  "query_id": "financebench_id_04417",
+  "question": "What is the year end FY2019 total amount of inventories for Best Buy? Answer in USD millions. Base your judgments on the information provided primarily in the balance sheet.",
+  "gold_pages": [
+   51
+  ],
+  "packed_pages": [
+   31,
+   50,
+   23,
+   79,
+   25,
+   48,
+   80
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Balance Sheets or any specific line item for inventories. While total assets, debt, and equity are listed in the Five-Year Financial Highlights, inventory values are not disclosed in the text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheets, the Merchandise inventories for the fiscal year ended February 2, 2019 (FY2019) are listed as $5,409 million.\n\nANSWER: $5,409 million"
+   }
+  }
+ },
+ "financebench_id_04660": {
+  "query_id": "financebench_id_04660",
+  "question": "Considering the data in the balance sheet, what is Block's (formerly known as Square) FY2016 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+  "gold_pages": [
+   67
+  ],
+  "packed_pages": [
+   61,
+   65,
+   66,
+   59,
+   67,
+   79
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Balance Sheets for December 31, 2016:\n- Total current assets = $1,001,425 (in thousands)\n- Total current liabilities = $577,464 (in thousands)\n\nWorking capital ratio = Total current assets / Total current liabilities\n= $1,001,425 / $577,464 \u2248 1.7342\n\nRounded to two decimal places: 1.73\n\nANSWER: 1.73"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the provided balance sheet for December 31, 2016:\n- Total current assets = $1,001,425 (in thousands)\n- Total current liabilities = $577,464 (in thousands)\n\nWorking capital ratio = Total current assets / Total current liabilities\n= 1,001,425 / 577,464 \u2248 1.734158...\n\nANSWER: 1.73"
+   }
+  }
+ },
+ "financebench_id_03838": {
+  "query_id": "financebench_id_03838",
+  "question": "What is the FY2019 - FY2020 total revenue growth rate for Block (formerly known as Square)? Answer in units of percents and round to one decimal place. Approach the question asked by assuming the standpoint of an investment banking analyst who only has access to the statement of income.",
+  "gold_pages": [
+   85
+  ],
+  "packed_pages": [
+   80,
+   61,
+   79,
+   50,
+   16,
+   82,
+   130
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Revenue table on Page 61:\nFY2020 Total net revenue = $9,497,578 thousand\nFY2019 Total net revenue = $4,713,500 thousand\nGrowth rate = (($9,497,578 - $4,713,500) / $4,713,500) \u00d7 100 = 101.495% \u2248 101.5%\n\nANSWER: 101.5%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nTotal net revenue for FY2020: $9,497,578\nTotal net revenue for FY2019: $4,713,500\nGrowth rate = [($9,497,578 - $4,713,500) / $4,713,500] \u00d7 100% \u2248 101.495%\n\nANSWER: 101.5%"
+   }
+  }
+ },
+ "financebench_id_07661": {
+  "query_id": "financebench_id_07661",
+  "question": "Using the cash flow statement, answer the following question to the best of your abilities: how much did Block (formerly known as Square) generate in cash flow from operating activities in FY2020? Answer in USD millions.",
+  "gold_pages": [
+   89
+  ],
+  "packed_pages": [
+   82,
+   80,
+   65,
+   3,
+   70,
+   69
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts reference the existence of the consolidated statements of cash flows but do not include the actual statement or any specific line items for operating cash flow. Therefore, the requested figure cannot be derived from the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Statements of Cash Flows provided, the line item \"Net cash provided by operating activities\" for the year ended December 31, 2020 is $381,603 (in thousands, as is standard for these statements). \n\nConverting to millions: $381,603 / 1,000 = $381.603 million.\n\nANSWER: $381.6 million"
+   }
+  }
+ },
+ "financebench_id_10285": {
+  "query_id": "financebench_id_10285",
+  "question": "We need to calculate a financial metric by using information only provided within the balance sheet. Please answer the following question: what is Boeing's year end FY2018 net property, plant, and equipment (in USD millions)?",
+  "gold_pages": [
+   51
+  ],
+  "packed_pages": [
+   54,
+   110,
+   51,
+   49,
+   19
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Statements of Financial Position (Balance Sheet) on Page 51, the line item \"Property, plant and equipment, net\" for December 31, 2018 is listed as 12,645 (in millions of dollars).\n\nANSWER: $12,645 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the provided Consolidated Statements of Financial Position table, the line item \"Property, plant and equipment, net\" for the year ended December 31, 2018 is listed as 12,645. The table header specifies that all dollar amounts are in millions.\n\nANSWER: 12,645 USD millions"
+   }
+  }
+ },
+ "financebench_id_03473": {
+  "query_id": "financebench_id_03473",
+  "question": "What is the FY2017 return on assets (ROA) for Coca Cola? ROA is defined as: FY2017 net income / (average total assets between FY2016 and FY2017). Round your answer to two decimal places. Give a response to the question by relying on the details shown in the balance sheet and the P&L statement.",
+  "gold_pages": [
+   73,
+   75
+  ],
+  "packed_pages": [
+   48,
+   142,
+   80,
+   167,
+   125,
+   57,
+   76
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts:\n- FY2017 Consolidated Net Income = $1,283 million (Page 48)\n- The excerpts do not include a consolidated balance sheet or total assets figures for FY2016 and FY2017. While segment data lists \"Identifiable operating assets\" and \"Investments,\" these do not represent consolidated total assets.\n\nSince the denominator (average total assets) cannot be calculated from the provided text, the ROA cannot be determined.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nBased on the provided financial statements:\n- FY2017 Consolidated Net Income = $1,283 million\n- FY2017 Total Assets = $87,896 million\n- FY2016 Total Assets = $87,270 million\n\nAverage Total Assets = ($87,896 + $87,270) / 2 = $87,583 million\nROA = $1,283 / $87,583 \u2248 0.0146489, or 1.46%\n\nANSWER: 1.46%"
+   }
+  }
+ },
+ "financebench_id_09724": {
+  "query_id": "financebench_id_09724",
+  "question": "What is Coca Cola's FY2021 COGS % margin? Calculate what was asked by utilizing the line items clearly shown in the income statement.",
+  "gold_pages": [
+   61
+  ],
+  "packed_pages": [
+   59,
+   67,
+   61,
+   64,
+   123,
+   46,
+   31
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nCOGS % margin = (Cost of Goods Sold / Net Operating Revenues) \u00d7 100\n= ($15,357 million / $38,655 million) \u00d7 100 \u2248 39.7%\nANSWER: 39.7%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nCOGS % margin = (Cost of goods sold / Net Operating Revenues) \u00d7 100 = ($15,357 / $38,655) \u00d7 100 \u2248 39.73%\nANSWER: 39.73%"
+   }
+  }
+ },
+ "financebench_id_06272": {
+  "query_id": "financebench_id_06272",
+  "question": "What is Coca Cola's FY2022 dividend payout ratio (using total cash dividends paid and net income attributable to shareholders)? Round answer to two decimal places. Answer the question asked by assuming you only have access to information clearly displayed in the cash flow statement and the income statement.",
+  "gold_pages": [
+   62,
+   65
+  ],
+  "packed_pages": [
+   68,
+   62,
+   65,
+   61,
+   64
+  ],
+  "gold_pages_in_context": 2,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nDividends paid (FY2022) = $7,616 million (from Consolidated Statements of Cash Flows)\nNet income attributable to shareowners (FY2022) = $9,542 million (from Consolidated Statements of Income)\nDividend payout ratio = $7,616 / $9,542 = 0.798155... \u2248 79.82%\n\nANSWER: 79.82%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nDividends paid (2022) = $7,616 million (from Consolidated Statements of Cash Flows)\nNet Income Attributable to Shareowners (2022) = $9,542 million (from Consolidated Statements of Income)\nDividend Payout Ratio = $7,616 / $9,542 = 0.798155... \u2248 79.82%\nANSWER: 79.82%"
+   }
+  }
+ },
+ "financebench_id_10130": {
+  "query_id": "financebench_id_10130",
+  "question": "Based on the information provided primarily in the balance sheet and the statement of income, what is FY2020 days payable outstanding (DPO) for Corning? DPO is defined as: 365 * (average accounts payable between FY2019 and FY2020) / (FY2020 COGS + change in inventory between FY2019 and FY2020). Round your answer to two decimal places.",
+  "gold_pages": [
+   69,
+   71
+  ],
+  "packed_pages": [
+   121,
+   103,
+   69,
+   42,
+   89,
+   80,
+   90,
+   113
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nFrom the Key Balance Sheet Data table on Page 42, the filing explicitly reports Days payable outstanding for FY2020 as 44 days. This reported metric aligns with the standard DPO calculation using the provided FY2020 Cost of Sales ($7,772 million) and the change in inventories ($2,438M - $2,320M = $118 million).\n\nANSWER: 44 days"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\n**Extracted Values (in millions):**\n- Accounts Payable (FY2020): $1,174\n- Accounts Payable (FY2019): $1,587\n- Cost of Sales (FY2020 COGS): $7,772\n- Inventories (FY2020): $2,438\n- Inventories (FY2019): $2,320\n\n**Calculation:**\n1. Average Accounts Payable = (1,174 + 1,587) / 2 = 1,380.5\n2. Change in Inventory = 2,438 - 2,320 = 118\n3. Denominator (COGS + Change in Inventory) = 7,772 + 118 = 7,890\n4. DPO = 365 \u00d7 (1,380.5) / 7,890 = 503,882.5 / 7,890 \u2248 63.8634\n\nANSWER: 63.86 days"
+   }
+  }
+ },
+ "financebench_id_02981": {
+  "query_id": "financebench_id_02981",
+  "question": "Taking into account the information outlined in the income statement, what is the FY2019 - FY2021 3 year average unadjusted operating income % margin for Corning? Answer in units of percents and round to one decimal place.",
+  "gold_pages": [
+   64
+  ],
+  "packed_pages": [
+   24,
+   105,
+   28,
+   81,
+   29,
+   41,
+   99,
+   31,
+   26
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided filing excerpts do not include the operating income figures for FY2019, FY2020, or FY2021, nor do they provide the necessary components (such as operating expenses or interest expense) to derive them. Consequently, the 3-year average unadjusted operating income margin cannot be calculated from the given information.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2019 Operating Income Margin = $1,306 / $11,503 = 11.35%\nFY2020 Operating Income Margin = $509 / $11,303 = 4.50%\nFY2021 Operating Income Margin = $2,112 / $14,082 = 15.00%\n3-Year Average Margin = (11.35% + 4.50% + 15.00%) / 3 = 10.28% \u2248 10.3%\n\nANSWER: 10.3%"
+   }
+  }
+ },
+ "financebench_id_04209": {
+  "query_id": "financebench_id_04209",
+  "question": "Using only the information within the balance sheet, how much total assets did Costco have at the end of FY2021? Answer in USD millions.",
+  "gold_pages": [
+   37
+  ],
+  "packed_pages": [
+   37,
+   22,
+   35,
+   17,
+   58,
+   34,
+   39
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided balance sheet, Total Assets as of August 29, 2021 (FY2021) is $59,268 million.\n\nANSWER: $59,268 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the provided balance sheet, the TOTAL ASSETS for August 29, 2021 (the end of FY2021) is listed as $59,268 million.\n\nANSWER: $59,268 million"
+   }
+  }
+ },
+ "financebench_id_05915": {
+  "query_id": "financebench_id_05915",
+  "question": "What is the FY2018 fixed asset turnover ratio for CVS Health? Fixed asset turnover ratio is defined as: FY2018 revenue / (average PP&E between FY2017 and FY2018). Round your answer to two decimal places. Calculate what was asked by utilizing the line items clearly shown in the P&L statement and the balance sheet.",
+  "gold_pages": [
+   301,
+   303
+  ],
+  "packed_pages": [
+   323,
+   370,
+   300,
+   369,
+   371
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nFY2018 Revenue: $194,579 million (from the Segment Reporting table)\nFY2017 and FY2018 PP&E balances: Not provided in the excerpts. The provided text only lists \"Additions to property and equipment\" (capital expenditures), and the balance sheet is not included.\nSince the PP&E balances are required to calculate the average, the ratio cannot be computed.\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2018 Total Revenues = $194,579 million\nFY2018 Property and equipment, net = $11,349 million\nFY2017 Property and equipment, net = $10,292 million\nAverage PP&E = ($11,349 + $10,292) / 2 = $10,820.5 million\nFixed Asset Turnover = $194,579 / $10,820.5 \u2248 17.98\nANSWER: 17.98"
+   }
+  }
+ },
+ "financebench_id_04103": {
+  "query_id": "financebench_id_04103",
+  "question": "What is the FY2019 cash conversion cycle (CCC) for General Mills? CCC is defined as: DIO + DSO - DPO. DIO is defined as: 365 * (average inventory between FY2018 and FY2019) / (FY2019 COGS). DSO is defined as: 365 * (average accounts receivable between FY2018 and FY2019) / (FY2019 Revenue). DPO is defined as: 365 * (average accounts payable between FY2018 and FY2019) / (FY2019 COGS + change in inventory between FY2018 and FY2019). Round your answer to two decimal places. Address the question by using the line items and information shown within the income statement and the balance sheet.",
+  "gold_pages": [
+   52,
+   54
+  ],
+  "packed_pages": [
+   55,
+   54,
+   50,
+   76
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts, the balance sheet line items for Inventories, Receivables, and Accounts Payable for FY2018 and FY2019 are available. However, the excerpts do not include the Consolidated Statements of Earnings (Income Statement), so FY2019 COGS and Revenue are missing. Without these values, DIO, DSO, and DPO cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nUsing the provided financial data:\n- FY2019 COGS = $11,108.4\n- FY2019 Revenue = $16,865.2\n- Inventory: FY2019 = $1,559.3; FY2018 = $1,642.2\n- Receivables: FY2019 = $1,679.7; FY2018 = $1,684.2\n- Accounts Payable: FY2019 = $2,854.1; FY2018 = $2,746.2\n\nDIO = 365 \u00d7 [(1,559.3 + 1,642.2) / 2] / 11,108.4 = 365 \u00d7 1,600.75 / 11,108.4 \u2248 52.60 days\nDSO = 365 \u00d7 [(1,679.7 + 1,684.2) / 2] / 16,865.2 = 365 \u00d7 1,681.95 / 16,865.2 \u2248 36.40 days\nDPO = 365 \u00d7 [(2,854.1 + 2,746.2) / 2] / [11,108.4 + (1,559.3 - 1,642.2)] = 365 \u00d7 2,800.15 / 11,025.5 \u2248 92.70 days\nCCC = DIO + DSO - DPO = 52.60 + 36.40 - 92.70 = -3.70 days\n\nANSWER: -3.70 days"
+   }
+  }
+ },
+ "financebench_id_03471": {
+  "query_id": "financebench_id_03471",
+  "question": "By drawing conclusions from the information stated only in the statement of financial position, what is General Mills's FY2020 working capital ratio? Define working capital ratio as total current assets divided by total current liabilities. Round your answer to two decimal places.",
+  "gold_pages": [
+   49
+  ],
+  "packed_pages": [
+   46,
+   49,
+   50,
+   42,
+   78,
+   26
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Statements of Financial Position (Page 49) for the fiscal year ended May 31, 2020:\n- Total current assets = $5,121.3 million\n- Total current liabilities = $7,491.5 million\n\nWorking capital ratio = Total current assets / Total current liabilities\n= 5,121.3 / 7,491.5 \u2248 0.6836\n\nANSWER: 0.68"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nWorking capital ratio = Total current assets / Total current liabilities\n= 5,121.3 / 7,491.5 \u2248 0.68\nANSWER: 0.68"
+   }
+  }
+ },
+ "financebench_id_04854": {
+  "query_id": "financebench_id_04854",
+  "question": "According to the information provided in the statement of cash flows, what is the FY2020 free cash flow (FCF) for General Mills? FCF here is defined as: (cash from operations - capex). Answer in USD millions.",
+  "gold_pages": [
+   51
+  ],
+  "packed_pages": [
+   49,
+   48,
+   78,
+   46,
+   87,
+   96
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the necessary line items (cash from operations and capital expenditures) to calculate free cash flow.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nCash from operations (FY2020) = $3,676.2 million\nCapex (FY2020) = $460.8 million (Purchases of land, buildings, and equipment)\nFCF = 3,676.2 - 460.8 = 3,215.4\nANSWER: 3215.4 USD millions"
+   }
+  }
+ },
+ "financebench_id_10136": {
+  "query_id": "financebench_id_10136",
+  "question": "We want to calculate a financial metric. Please help us compute it by basing your answers off of the cash flow statement and the income statement. Here's the question: what is the FY2022 retention ratio (using total cash dividends paid and net income attributable to shareholders) for General Mills? Round answer to two decimal places.",
+  "gold_pages": [
+   44,
+   48
+  ],
+  "packed_pages": [
+   45,
+   26,
+   65,
+   82,
+   69,
+   75
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nNet income attributable to General Mills (FY2022) = $2,707.3 million (from Note 11 / Comprehensive Income table)\nTotal cash dividends paid (FY2022) = $1,244.5 million (from Cash Flows from Financing Activities)\nRetention Ratio = (Net Income - Dividends) / Net Income = ($2,707.3 - $1,244.5) / $2,707.3 = $1,462.8 / $2,707.3 \u2248 0.54033\n\nANSWER: 54.03%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nNet income attributable to shareholders (FY2022) = $2,707.3 million\nCash dividends paid (FY2022) = $1,244.5 million\nRetention Ratio = 1 - (Dividends Paid / Net Income) = 1 - (1,244.5 / 2,707.3) \u2248 0.5403\n\nANSWER: 0.54"
+   }
+  }
+ },
+ "financebench_id_10499": {
+  "query_id": "financebench_id_10499",
+  "question": "What is Kraft Heinz's FY2019 inventory turnover ratio? Inventory turnover ratio is defined as: (FY2019 COGS) / (average inventory between FY2018 and FY2019). Round your answer to two decimal places. Please base your judgments on the information provided primarily in the balance sheet and the P&L statement.",
+  "gold_pages": [
+   49,
+   51
+  ],
+  "packed_pages": [
+   108,
+   49,
+   110,
+   111
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts, FY2019 Cost of Products Sold (COGS) is $16,830 million. However, the inventory balances for FY2018 and FY2019 are not included in the provided filing excerpts. Without these values, the average inventory and inventory turnover ratio cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nCOGS (FY2019) = $16,830 million\nInventory (FY2019) = $2,721 million\nInventory (FY2018) = $2,667 million\nAverage Inventory = ($2,721 + $2,667) / 2 = $2,694 million\nInventory Turnover Ratio = $16,830 / $2,694 \u2248 6.2472 \u2192 6.25\n\nANSWER: 6.25"
+   }
+  }
+ },
+ "financebench_id_04412": {
+  "query_id": "financebench_id_04412",
+  "question": "We need to calculate a reasonable approximation (or exact number if possible) of a financial metric. Basing your judgment by information plainly provided in the balance sheet and the P&L statement, what is Lockheed Martin's FY2020 asset turnover ratio? Asset turnover ratio is defined as: FY2020 revenue / (average total assets between FY2019 and FY2020). Round your answer to two decimal places.",
+  "gold_pages": [
+   66,
+   68
+  ],
+  "packed_pages": [
+   68,
+   65,
+   69,
+   62,
+   56,
+   66
+  ],
+  "gold_pages_in_context": 2,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2020 Revenue (Total net sales) = $65,398 million (from Consolidated Statements of Earnings)\nTotal Assets (FY2020) = $50,710 million (from Consolidated Balance Sheets)\nTotal Assets (FY2019) = $47,528 million (from Consolidated Balance Sheets)\nAverage Total Assets = ($50,710 + $47,528) / 2 = $49,119 million\nAsset Turnover Ratio = $65,398 / $49,119 \u2248 1.3314\n\nANSWER: 1.33"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2020 Revenue (Total net sales) = $65,398 million\nTotal Assets (FY2019) = $47,528 million\nTotal Assets (FY2020) = $50,710 million\nAverage Total Assets = ($47,528 + $50,710) / 2 = $49,119 million\nAsset Turnover Ratio = $65,398 / $49,119 \u2248 1.33\n\nANSWER: 1.33"
+   }
+  }
+ },
+ "financebench_id_03031": {
+  "query_id": "financebench_id_03031",
+  "question": "What is Lockheed Martin's FY2021 net working capital? Define net working capital as total current assets less total current liabilities. Answer in USD millions. Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the balance sheet.",
+  "gold_pages": [
+   67
+  ],
+  "packed_pages": [
+   65,
+   67,
+   38,
+   64,
+   83,
+   68,
+   75
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheets for December 31, 2021:\n- Total current assets = $19,815 million\n- Total current liabilities = $13,997 million\n\nNet working capital = Total current assets - Total current liabilities\n= $19,815 million - $13,997 million\n= $5,818 million\n\nANSWER: $5,818 million"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nTotal current assets (2021) = $19,815 million\nTotal current liabilities (2021) = $13,997 million\nNet working capital = $19,815 million - $13,997 million = $5,818 million\nANSWER: $5,818 million"
+   }
+  }
+ },
+ "financebench_id_03718": {
+  "query_id": "financebench_id_03718",
+  "question": "What is Lockheed Martin's 2 year total revenue CAGR from FY2020 to FY2022 (in units of percents and round to one decimal place)? Provide a response to the question by primarily using the statement of income.",
+  "gold_pages": [
+   62
+  ],
+  "packed_pages": [
+   61,
+   64,
+   62,
+   65,
+   24,
+   107,
+   58
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Statements of Earnings:\n- FY2020 Total net sales: $65,398 million\n- FY2022 Total net sales: $65,984 million\n\nCAGR = (Ending Value / Beginning Value)^(1/n) - 1\nCAGR = ($65,984 / $65,398)^(1/2) - 1 \u2248 0.004486 \u2192 0.4%\n\nANSWER: 0.4%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nUsing the Consolidated Statements of Earnings:\n- Total net sales (FY2020) = $65,398 million\n- Total net sales (FY2022) = $65,984 million\n- Number of years (n) = 2\n\nCAGR = (Ending Value / Beginning Value)^(1/n) - 1\nCAGR = (65,984 / 65,398)^(1/2) - 1\nCAGR = (1.0089916)^(0.5) - 1 \u2248 0.004486\nCAGR \u2248 0.4486% \u2192 0.4% (rounded to one decimal place)\n\nANSWER: 0.4%"
+   }
+  }
+ },
+ "financebench_id_04171": {
+  "query_id": "financebench_id_04171",
+  "question": "Basing your judgments off of the balance sheet, what is the year end FY2018 amount of accounts payable for MGM Resorts? Answer in USD millions.",
+  "gold_pages": [
+   56
+  ],
+  "packed_pages": [
+   54,
+   56,
+   48,
+   178,
+   53,
+   90,
+   84
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheets, the Accounts payable line item for December 31, 2018 is listed as $302,578. Financial statements of this scale are presented in thousands, so converting to millions: 302,578 / 1,000 = 302.578.\n\nANSWER: 302.578"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Balance Sheets, the Accounts payable for December 31, 2018 is listed as $302,578. Since SEC financial statements are standardly presented in thousands, this amount converts to $302.578 million.\n\nANSWER: $302.578 million"
+   }
+  }
+ },
+ "financebench_id_03849": {
+  "query_id": "financebench_id_03849",
+  "question": "What is the FY2018 - FY2020 3 year average of capex as a % of revenue for MGM Resorts? Answer in units of percents and round to one decimal place. Please utilize information provided primarily within the statement of cash flows and the statement of income.",
+  "gold_pages": [
+   64,
+   66
+  ],
+  "packed_pages": [
+   98,
+   63,
+   64,
+   40,
+   48,
+   62
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts include the Consolidated Statements of Operations (which list total revenues for 2018, 2019, and 2020) but do not include the Consolidated Statements of Cash Flows or any explicit capital expenditure figures for those years. Without capital expenditure data, the capex-to-revenue ratio cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nRevenues (in thousands):\n2020: $5,162,082\n2019: $12,899,672\n2018: $11,763,096\n\nCapital expenditures (in thousands):\n2020: $270,579\n2019: $739,006\n2018: $1,486,843\n\nCapex as % of Revenue:\n2020: 270,579 / 5,162,082 = 5.24%\n2019: 739,006 / 12,899,672 = 5.73%\n2018: 1,486,843 / 11,763,096 = 12.64%\n\n3-Year Average: (5.24% + 5.73% + 12.64%) / 3 = 7.87% \u2248 7.9%\n\nANSWER: 7.9%"
+   }
+  }
+ },
+ "financebench_id_04700": {
+  "query_id": "financebench_id_04700",
+  "question": "What is the FY2016 COGS for Microsoft? Please state answer in USD millions. Provide a response to the question by primarily using the statement of income.",
+  "gold_pages": [
+   51
+  ],
+  "packed_pages": [
+   41,
+   50,
+   42,
+   39,
+   91,
+   82,
+   79,
+   92,
+   93
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts, the Income Statement and a specific line item for Cost of Goods Sold (COGS) or Cost of Revenue are not included. While the excerpts provide Total Revenue ($85,320 million) and Total Operating Income ($20,182 million) for FY2016, Operating Income is calculated after deducting COGS along with all other operating expenses (e.g., R&D, sales & marketing, G&A). Without the operating expense breakdown or a direct COGS figure, the value cannot be derived from the given text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided income statement, the \"Total cost of revenue\" for the fiscal year ended June 30, 2016, is $32,780 million. This line item corresponds to COGS.\n\nANSWER: 32,780 USD millions"
+   }
+  }
+ },
+ "financebench_id_04458": {
+  "query_id": "financebench_id_04458",
+  "question": "We want to calculate a financial metric. Please help us compute it by basing your answers off of the statement of income and the statement of cash flows. Here's the question: what is the FY2015 unadjusted EBITDA % margin for Netflix? Calculate unadjusted EBITDA using unadjusted operating income and D&A (from cash flow statement).",
+  "gold_pages": [
+   39,
+   41
+  ],
+  "packed_pages": [
+   25,
+   26,
+   38,
+   59,
+   42,
+   20,
+   32
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the consolidated operating income, depreciation & amortization (D&A) from the cash flow statement, or total consolidated revenue, which are all required to calculate unadjusted EBITDA and its margin. \n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nOperating Income (2015) = $305,826\nD&A (2015) = Amortization of streaming content assets ($3,405,382) + Amortization of DVD content assets ($79,380) + Depreciation and amortization of property, equipment and intangibles ($62,283) = $3,547,045\nUnadjusted EBITDA = $305,826 + $3,547,045 = $3,852,871\nRevenues (2015) = $6,779,511\nEBITDA % Margin = ($3,852,871 / $6,779,511) \u00d7 100% = 56.83%\n\nANSWER: 56.83%"
+   }
+  }
+ },
+ "financebench_id_03282": {
+  "query_id": "financebench_id_03282",
+  "question": "What is Netflix's year end FY2017 total current liabilities (in USD millions)? Base your judgments on the information provided primarily in the balance sheet.",
+  "gold_pages": [
+   44
+  ],
+  "packed_pages": [
+   34,
+   43,
+   11,
+   40,
+   28,
+   63
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Balance Sheets, Total current liabilities as of December 31, 2017 is reported as $5,466,312 (in thousands). \nConverting to millions: $5,466,312 / 1,000 = $5,466.312 million.\n\nANSWER: $5,466.312 million"
+   }
+  }
+ },
+ "financebench_id_04302": {
+  "query_id": "financebench_id_04302",
+  "question": "We need to calculate a reasonable approximation (or exact number if possible) of a financial metric. Basing your judgment by information plainly provided in the statement of income, what is Nike's three year average of cost of goods sold as a % of revenue from FY2016 to FY2018? Answer in units of percents and round to one decimal place.",
+  "gold_pages": [
+   45
+  ],
+  "packed_pages": [
+   23,
+   26,
+   21,
+   20,
+   30,
+   69
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nBased on the provided excerpts:\n- **FY2018:** Revenues = $36,397M. Gross Profit (sum of quarterly data) = $3,962 + $3,678 + $3,938 + $4,378 = $15,956M. COGS = $36,397M - $15,956M = $20,441M. COGS/Revenue = 56.2%.\n- **FY2017:** Revenues = $34,350M. Gross Profit (sum of quarterly data) = $4,123 + $3,616 + $3,750 + $3,823 = $15,312M. COGS = $34,350M - $15,312M = $19,038M. COGS/Revenue = 55.4%.\n- **FY2016:** Revenues = $32,376M. However, the excerpts do not contain FY2016 Gross Profit or Cost of Goods Sold data.\n\nSince FY2016 COGS is not provided, the three-year average cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2016 COGS % = 17,405 / 32,376 = 53.76%\nFY2017 COGS % = 19,038 / 34,350 = 55.42%\nFY2018 COGS % = 20,441 / 36,397 = 56.16%\nThree-year average = (53.76% + 55.42% + 56.16%) / 3 = 55.11%\n\nANSWER: 55.1%"
+   }
+  }
+ },
+ "financebench_id_03531": {
+  "query_id": "financebench_id_03531",
+  "question": "According to the details clearly outlined within the balance sheet, how much total current assets did Nike have at the end of FY2019? Answer in USD millions.",
+  "gold_pages": [
+   53
+  ],
+  "packed_pages": [
+   79,
+   39,
+   78,
+   66,
+   27,
+   80,
+   21
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Balance Sheet or any data regarding total current assets. ANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Balance Sheets table, the \"Total current assets\" row under the \"MAY 31, 2019\" column shows $16,525. The table header specifies that all amounts are in millions.\n\nANSWER: $16,525 million"
+   }
+  }
+ },
+ "financebench_id_04080": {
+  "query_id": "financebench_id_04080",
+  "question": "When primarily referencing the income statement and the statement of financial position, what is the FY2021 inventory turnover ratio for Nike? Inventory turnover ratio is defined as: (FY2021 COGS) / (average inventory between FY2020 and FY2021). Round your answer to two decimal places.",
+  "gold_pages": [
+   58,
+   60
+  ],
+  "packed_pages": [
+   85,
+   30,
+   62,
+   52,
+   41,
+   39
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Operations or Balance Sheet, which are required to identify FY2021 COGS and the inventory balances for FY2020 and FY2021. Therefore, the inventory turnover ratio cannot be calculated from the given information.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2021 COGS (Cost of sales) = $24,576 million\nFY2020 Inventory = $7,367 million\nFY2021 Inventory = $6,854 million\nAverage Inventory = ($7,367 + $6,854) / 2 = $7,110.5 million\nInventory Turnover Ratio = $24,576 / $7,110.5 \u2248 3.4563\n\nANSWER: 3.46"
+   }
+  }
+ },
+ "financebench_id_04980": {
+  "query_id": "financebench_id_04980",
+  "question": "What is the FY2021 capital expenditure amount (in USD billions) for PepsiCo? Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the statement of cash flows.",
+  "gold_pages": [
+   62
+  ],
+  "packed_pages": [
+   50,
+   53,
+   60,
+   99,
+   62,
+   0,
+   105,
+   63,
+   51
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Statement of Cash Flows for FY2021, the \"Capital spending\" line item under Investing Activities reports a cash outflow of $4,625 million. Converting this figure to billions yields $4.625 billion.\n\nANSWER: $4.625 billion"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFrom the Consolidated Statement of Cash Flows, the line item \"Capital spending\" under Investing Activities for FY2021 is listed as $(4,625) million. Converting this amount to billions: 4,625 million \u00f7 1,000 = 4.625 billion.\n\nANSWER: $4.625 billion"
+   }
+  }
+ },
+ "financebench_id_03620": {
+  "query_id": "financebench_id_03620",
+  "question": "What is the FY2022 unadjusted EBITDA less capex for PepsiCo? Define unadjusted EBITDA as unadjusted operating income + depreciation and amortization [from cash flow statement]. Answer in USD millions. Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the statement of cash flows and the income statement.",
+  "gold_pages": [
+   61,
+   63
+  ],
+  "packed_pages": [
+   101,
+   100,
+   60,
+   423,
+   102,
+   52,
+   474
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts do not contain the FY2022 unadjusted operating income or depreciation and amortization figures required to calculate unadjusted EBITDA. While net capital spending is noted as $5.0 billion, the necessary income statement and cash flow statement components are absent from the provided text.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the provided FY2022 financial data:\n- Operating Profit = $11,512 million\n- Depreciation and amortization = $2,763 million\n- Unadjusted EBITDA = $11,512 + $2,763 = $14,275 million\n- Capital spending (Capex) = $5,207 million\n- Unadjusted EBITDA less Capex = $14,275 - $5,207 = $9,068 million\n\nANSWER: $9,068 million"
+   }
+  }
+ },
+ "financebench_id_04481": {
+  "query_id": "financebench_id_04481",
+  "question": "What is the FY2022 unadjusted EBITDA % margin for PepsiCo? Calculate unadjusted EBITDA using unadjusted operating income and D&A (from cash flow statement). Give a response to the question by relying on the details shown in the statement of cash flows and the P&L statement.",
+  "gold_pages": [
+   61,
+   63
+  ],
+  "packed_pages": [
+   100,
+   101,
+   248,
+   52,
+   64,
+   63,
+   0
+  ],
+  "gold_pages_in_context": 1,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nTo calculate the FY2022 unadjusted EBITDA % margin, we need:\n- Unadjusted Operating Income\n- Depreciation & Amortization (D&A)\n- Revenue\n\nFrom the provided excerpts, D&A for FY2022 is $2,763 million (Page 63, Consolidated Statement of Cash Flows). However, the excerpts do not include the P&L statement, so neither Unadjusted Operating Income nor Revenue for FY2022 is provided. Without these figures, EBITDA and the margin cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nOperating Income (2022) = $11,512 million\nDepreciation & Amortization (2022) = $2,763 million\nUnadjusted EBITDA = $11,512 + $2,763 = $14,275 million\nNet Revenue (2022) = $86,392 million\nEBITDA Margin = ($14,275 / $86,392) \u00d7 100% \u2248 16.5%\n\nANSWER: 16.5%"
+   }
+  }
+ },
+ "financebench_id_00283": {
+  "query_id": "financebench_id_00283",
+  "question": "How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?",
+  "gold_pages": [
+   40
+  ],
+  "packed_pages": [
+   22
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts only contain information regarding long-term debt and derivative financial instruments/hedging activities. There is no mention of Upjohn or any expected costs associated with a spin-off.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_value",
+    "reply": "\n\nBased on the provided excerpt, Pfizer expects total costs of approximately $700 million for the separation of Upjohn, with about 90% already incurred. The remaining future costs are calculated as follows:\n$700 million \u00d7 (1 - 0.90) = $70 million.\n\nANSWER: $70 million"
+   }
+  }
+ },
+ "financebench_id_06247": {
+  "query_id": "financebench_id_06247",
+  "question": "What is FY2018 days payable outstanding (DPO) for Walmart? DPO is defined as: 365 * (average accounts payable between FY2017 and FY2018) / (FY2018 COGS + change in inventory between FY2017 and FY2018). Round your answer to two decimal places. Please base your judgments on the information provided primarily in the statement of financial position and the P&L statement.",
+  "gold_pages": [
+   56,
+   58
+  ],
+  "packed_pages": [
+   61,
+   102,
+   156,
+   101,
+   217,
+   208,
+   125,
+   33,
+   221,
+   100
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": false,
+    "verdict": "abstained",
+    "reply": "\n\nThe provided excerpts only contain the Consolidated Statements of Cash Flows and various deferred compensation plan documents. They do not include the Consolidated Statements of Financial Position (Balance Sheet) or the Consolidated Statements of Income (P&L) required to obtain the FY2017 and FY2018 Accounts Payable balances, FY2018 COGS, or Inventory balances. Therefore, the DPO cannot be calculated.\n\nANSWER: NOT STATED"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nAverage Accounts Payable = ($46,092 + $41,433) / 2 = $43,762.5 million\nChange in Inventory = $43,783 - $43,046 = $737 million\nDenominator = $373,396 + $737 = $374,133 million\nDPO = 365 \u00d7 $43,762.5 / $374,133 \u2248 42.6941\n\nANSWER: 42.69 days"
+   }
+  }
+ },
+ "financebench_id_04784": {
+  "query_id": "financebench_id_04784",
+  "question": "Based on the information provided primarily in the statement of income, what is the FY2018 - FY2019 change in unadjusted operating income % margin for Walmart? Answer in units of percents and round to one decimal place.",
+  "gold_pages": [
+   47
+  ],
+  "packed_pages": [
+   33,
+   57,
+   42,
+   6,
+   4
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nBased on the Consolidated Results of Operations table:\n- FY2019 operating income margin = 4.3%\n- FY2018 operating income margin = 4.1%\nChange = 4.3% - 4.1% = 0.2%\n\nANSWER: 0.2%"
+   },
+   "oracle_gold_pages": {
+    "correct": false,
+    "verdict": "wrong_sign",
+    "reply": "\n\nFY2018 Operating Income Margin = $20,437 / $500,343 = 4.08%\nFY2019 Operating Income Margin = $21,957 / $514,405 = 4.27%\nChange (FY2018 - FY2019) = 4.08% - 4.27% = -0.19%\nRounded to one decimal place: -0.2%\n\nANSWER: -0.2%"
+   }
+  }
+ },
+ "financebench_id_06741": {
+  "query_id": "financebench_id_06741",
+  "question": "What is the FY2018 - FY2020 3 year average unadjusted EBITDA % margin for Walmart? Define unadjusted EBITDA as unadjusted operating income + depreciation and amortization from the cash flow statement. Answer in units of percents and round to one decimal place. Calculate what was asked by utilizing the line items clearly shown in the P&L statement and the cash flow statement.",
+  "gold_pages": [
+   50,
+   55
+  ],
+  "packed_pages": [
+   69,
+   61,
+   31,
+   35,
+   149,
+   80
+  ],
+  "gold_pages_in_context": 0,
+  "arms": {
+   "direct_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nUsing the provided excerpts:\n\n**FY2018:**\n- Operating Income = $20,437M\n- Depreciation & Amortization = $10,529M\n- EBITDA = $20,437M + $10,529M = $30,966M\n- Net Sales = $495,761M\n- EBITDA Margin = ($30,966M / $495,761M) \u00d7 100 = 6.25%\n\n**FY2019:**\n- Operating Income = $21,957M\n- Depreciation & Amortization = $10,678M\n- EBITDA = $21,957M + $10,678M = $32,635M\n- Net Sales = $510,329M\n- EBITDA Margin = ($32,635M / $510,329M) \u00d7 100 = 6.39%\n\n**FY2020:**\n- Operating Income = $20,568M\n- Depreciation & Amortization = $10,987M\n- EBITDA = $20,568M + $10,987M = $31,555M\n- Net Sales = $519,926M\n- EBITDA Margin = ($31,555M / $519,926M) \u00d7 100 = 6.07%\n\n**3-Year Average EBITDA Margin:**\n(6.25% + 6.39% + 6.07%) / 3 = 6.24% \u2248 6.2%\n\nANSWER: 6.2%"
+   },
+   "oracle_gold_pages": {
+    "correct": true,
+    "verdict": "correct",
+    "reply": "\n\nFY2020 EBITDA = Operating Income ($20,568) + Depreciation & Amortization ($10,987) = $31,555\nFY2019 EBITDA = Operating Income ($21,957) + Depreciation & Amortization ($10,678) = $32,635\nFY2018 EBITDA = Operating Income ($20,437) + Depreciation & Amortization ($10,529) = $30,966\n\nEBITDA Margins (EBITDA / Total Revenues):\nFY2020: $31,555 / $523,964 = 6.02%\nFY2019: $32,635 / $514,405 = 6.34%\nFY2018: $30,966 / $500,343 = 6.19%\n\n3-Year Average Margin = (6.02% + 6.34% + 6.19%) / 3 = 6.18% \u2248 6.2%\nANSWER: 6.2%"
+   }
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "financebench_id_02987": {
+  "sub_queries": [
+   "Activision Blizzard FY2019 revenue",
+   "Activision Blizzard FY2018 FY2019 property plant and equipment PP&E"
+  ],
+  "packed_pages": [
+   67,
+   50,
+   70,
+   99,
+   39,
+   68,
+   78,
+   31
+  ],
+  "both_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFY2019 Revenue: $4.9 billion / 0.76 = $6,447 million (derived from Page 31)\nFY2019 PP&E: $253 million (Page 68)\nFY2018 PP&E: $282 million (Page 68)\nAverage PP&E: ($253 + $282) / 2 = $267.5 million\nFixed Asset Turnover: $6,447 / $267.5 = 24.10\n\nANSWER: 24.10"
+ },
+ "financebench_id_07966": {
+  "sub_queries": [
+   "Activision Blizzard FY2017 FY2018 FY2019 revenue statement of income",
+   "Activision Blizzard FY2017 FY2018 FY2019 capital expenditures cash flow statement"
+  ],
+  "packed_pages": [
+   67,
+   70,
+   99,
+   102,
+   96,
+   101
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the cash flow statement or any capital expenditure (capex) figures for FY2017, FY2018, or FY2019. Without capex data, the requested ratio cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04735": {
+  "sub_queries": [
+   "Adobe FY2015 cash from operations",
+   "Adobe FY2015 total current liabilities"
+  ],
+  "packed_pages": [
+   60,
+   94,
+   69,
+   77,
+   79,
+   38
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the Consolidated Balance Sheets, which are necessary to find cash from operations and total current liabilities for FY2015. Therefore, the required data is not available.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03856": {
+  "sub_queries": [
+   "Adobe FY2017 cash from operations",
+   "Adobe FY2017 total current liabilities"
+  ],
+  "packed_pages": [
+   67,
+   74,
+   59,
+   92,
+   76,
+   91,
+   87
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the Consolidated Balance Sheet, which are necessary to identify the FY2017 cash from operations and total current liabilities. Therefore, the ratio cannot be calculated from the given information.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_10420": {
+  "sub_queries": [
+   "AES FY2022 net income",
+   "AES total assets FY2021 FY2022"
+  ],
+  "packed_pages": [
+   198,
+   82,
+   128,
+   97,
+   195,
+   210,
+   83
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nBased on the provided excerpts:\n- FY2022 Net Income: $(546) million\n- FY2021 Total Assets: $32,963 million\n- FY2022 Total Assets: $38,363 million\n\nAverage Total Assets = ($32,963 + $38,363) / 2 = $35,663 million\nROA = $(546) / $35,663 \u2248 -0.015309, or -1.53%\n\nANSWER: -1.53%"
+ },
+ "financebench_id_06655": {
+  "sub_queries": [
+   "Amazon FY2016 FY2017 accounts payable inventory balance sheet",
+   "Amazon FY2017 cost of goods sold income statement"
+  ],
+  "packed_pages": [
+   33,
+   31,
+   37,
+   67,
+   8,
+   1,
+   48
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain the balance sheet data required to calculate DPO, specifically the Accounts Payable and Inventory balances for FY2016 and FY2017. While the income statement provides FY2017 Cost of Sales ($111,934 million), the missing balance sheet figures prevent the calculation.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03069": {
+  "sub_queries": [
+   "AMD FY2015 statement of cash flows depreciation and amortization",
+   "AMD FY2015 revenue P&L statement"
+  ],
+  "packed_pages": [
+   3,
+   101,
+   100,
+   58,
+   47,
+   32,
+   2
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Statements of Cash Flows or the Consolidated Statements of Operations (P&L) for fiscal year 2015. Without the explicit D&A figure from the cash flow statement and the total revenue figure from the P&L, the D&A margin cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04254": {
+  "sub_queries": [
+   "American Water Works FY 2021 operating income income statement",
+   "American Water Works FY 2021 depreciation and amortization cash flow statement"
+  ],
+  "packed_pages": [
+   83,
+   85,
+   79,
+   142,
+   140,
+   141
+  ],
+  "both_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided Consolidated Statements of Operations for FY2021:\n- Operating income = $1,196 million\n- Depreciation and amortization = $636 million\n\nUnadjusted EBITDA = Operating income + Depreciation & Amortization = $1,196 million + $636 million = $1,832 million.\n*(Note: The cash flow statement is not included in the excerpts, so the depreciation and amortization figure from the income statement is used, which is standard for this calculation.)*\n\nANSWER: $1,832 million"
+ },
+ "financebench_id_03473": {
+  "sub_queries": [
+   "Coca Cola FY2017 net income",
+   "Coca Cola total assets FY2016 FY2017"
+  ],
+  "packed_pages": [
+   80,
+   90,
+   125,
+   73,
+   167,
+   76,
+   48,
+   147,
+   150
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nFY2017 Net Income is $1,283 million (from the Consolidated Statements of Income). However, the provided excerpts do not include the Consolidated Balance Sheets or total assets figures for FY2016 and FY2017. Without these values, the average total assets cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_06272": {
+  "sub_queries": [
+   "Coca Cola FY2022 cash dividends paid cash flow statement",
+   "Coca Cola FY2022 net income attributable to shareholders income statement"
+  ],
+  "packed_pages": [
+   64,
+   61,
+   65,
+   62
+  ],
+  "both_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nDividends paid (FY2022) = $7,616 million (from Consolidated Statements of Cash Flows)\nNet income attributable to shareowners (FY2022) = $9,542 million (from Consolidated Statements of Income)\nDividend payout ratio = $7,616 / $9,542 = 0.7982 \u2248 80.00%\n\nANSWER: 80.00%"
+ },
+ "financebench_id_10130": {
+  "sub_queries": [
+   "Corning accounts payable inventory FY2019 FY2020 balance sheet",
+   "Corning cost of goods sold FY2020 income statement"
+  ],
+  "packed_pages": [
+   121,
+   26,
+   69,
+   24,
+   27,
+   63,
+   38,
+   61
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts contain the FY2020 Cost of Sales ($7,772 million) from the Consolidated Statements of Income. However, the excerpts do not include the Balance Sheet or any data regarding Accounts Payable or Inventory balances for FY2019 and FY2020, which are required to calculate the average accounts payable and the change in inventory per the given formula. Therefore, the DPO cannot be calculated from the provided information.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_05915": {
+  "sub_queries": [
+   "CVS Health FY2018 revenue",
+   "CVS Health FY2017 FY2018 property plant and equipment"
+  ],
+  "packed_pages": [
+   323,
+   62,
+   329,
+   300,
+   371,
+   353,
+   1,
+   357,
+   262
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not contain the FY2018 revenue or the PP&E (Property, Plant, and Equipment) balances for FY2017 and FY2018 required to calculate the fixed asset turnover ratio.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04103": {
+  "sub_queries": [
+   "General Mills FY 2019 income statement revenue cost of goods sold",
+   "General Mills FY 2018 FY 2019 balance sheet inventory accounts receivable accounts payable"
+  ],
+  "packed_pages": [
+   50,
+   54,
+   19,
+   76,
+   47
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nTo calculate the Cash Conversion Cycle (CCC), we need the following components:\n- **DIO** requires Average Inventory and FY2019 COGS\n- **DSO** requires Average Accounts Receivable and FY2019 Revenue\n- **DPO** requires Average Accounts Payable and (FY2019 COGS + Change in Inventory)\n\nFrom the provided excerpts (Page 54), we can extract the balance sheet figures:\n- **Inventories:** FY2019 = $1,559.3M; FY2018 = $1,642.2M\n- **Receivables:** FY2019 = $1,679.7M; FY2018 = $1,684.2M\n- **Accounts Payable:** FY2019 = $2,854.1M; FY2018 = $2,746.2M\n\nHowever, the provided filing excerpts do not contain the FY2019 Revenue (Net Sales) or FY2019 Cost of Goods Sold (COGS) needed to compute DIO, DSO, and DPO. Without these income statement line items, the CCC cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_10136": {
+  "sub_queries": [
+   "General Mills FY2022 net income attributable to shareholders",
+   "General Mills FY2022 total cash dividends paid cash flow statement"
+  ],
+  "packed_pages": [
+   45,
+   65,
+   43,
+   47,
+   17,
+   69,
+   91
+  ],
+  "both_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided excerpts:\n- **Net income attributable to General Mills (FY2022):** $2,707.3 million (from Consolidated Statements of Total Equity/Comprehensive Income)\n- **Cash dividends (FY2022):** $1,244.5 million (from Consolidated Statements of Total Equity; cash flow statement body is not provided, so declared dividends are used as the proxy)\n\n**Retention Ratio Calculation:**\nRetention Ratio = 1 \u2212 (Dividends / Net Income Attributable to Shareholders)\n= 1 \u2212 ($1,244.5 / $2,707.3)\n= 1 \u2212 0.4597\n= 0.5403\n\nANSWER: 54.03%"
+ },
+ "financebench_id_10499": {
+  "sub_queries": [
+   "Kraft Heinz FY2019 cost of goods sold COGS",
+   "Kraft Heinz FY2018 FY2019 inventory balance sheet"
+  ],
+  "packed_pages": [
+   107,
+   49,
+   106,
+   108,
+   48,
+   113
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nFY2019 COGS: $16,830 million (from Consolidated Statements of Income)\nFY2019 Inventory: $2,721 million (from Condensed Consolidating Balance Sheets)\nFY2018 Inventory: Not provided in the excerpts (the 2018 balance sheet table is truncated/cut off).\nSince FY2018 inventory is missing, the average inventory and inventory turnover ratio cannot be calculated.\nANSWER: NOT STATED"
+ },
+ "financebench_id_04412": {
+  "sub_queries": [
+   "Lockheed Martin FY2020 revenue",
+   "Lockheed Martin total assets FY2019 FY2020"
+  ],
+  "packed_pages": [
+   65,
+   68,
+   69,
+   66,
+   112
+  ],
+  "both_gold_pages_packed": true,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nFY2020 Revenue (Total net sales) = $65,398 million\nFY2019 Total Assets = $47,528 million\nFY2020 Total Assets = $50,710 million\nAverage Total Assets = ($47,528 million + $50,710 million) / 2 = $49,119 million\nAsset Turnover Ratio = $65,398 million / $49,119 million \u2248 1.3314\n\nANSWER: 1.33"
+ },
+ "financebench_id_03849": {
+  "sub_queries": [
+   "MGM Resorts FY2018 FY2019 FY2020 capital expenditures cash flows",
+   "MGM Resorts FY2018 FY2019 FY2020 revenue statement of income"
+  ],
+  "packed_pages": [
+   64,
+   63,
+   51,
+   40,
+   62
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts:\n- **Revenues** (from Consolidated Statements of Operations): FY2020: $5,162,082k | FY2019: $12,899,672k | FY2018: $11,763,096k\n- **Capital Expenditures** (from MD&A): FY2020: $271M | FY2019: $739M\n- The filing excerpts do not provide capital expenditures for FY2018. Without the FY2018 capex figure, the 3-year average cannot be calculated.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04458": {
+  "sub_queries": [
+   "Netflix FY2015 operating income statement of income",
+   "Netflix FY2015 depreciation and amortization statement of cash flows"
+  ],
+  "packed_pages": [
+   38,
+   33,
+   18,
+   58,
+   35,
+   63,
+   41
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "wrong_value",
+  "reply": "\n\nRevenue (2015) = $6,779,511 thousand (Page 18)\nOperating Income (2015) = $305,826 thousand (Page 18)\nD&A (2015) = Amortization of streaming content assets ($3,405,382) + Amortization of DVD content assets ($79,380) + Depreciation and amortization of property, equipment and intangibles ($62,283) = $3,547,045 thousand (Page 41)\nUnadjusted EBITDA = Operating Income + D&A = $305,826 + $3,547,045 = $3,852,871 thousand\nEBITDA % Margin = ($3,852,871 / $6,779,511) \u00d7 100% = 56.83%\n\nANSWER: 56.83%"
+ },
+ "financebench_id_04080": {
+  "sub_queries": [
+   "Nike FY2021 cost of goods sold income statement",
+   "Nike FY2020 FY2021 inventory balance sheet"
+  ],
+  "packed_pages": [
+   85,
+   30,
+   57,
+   32,
+   62,
+   41,
+   86,
+   108
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the FY2020 and FY2021 inventory balances from the statement of financial position, which are required to calculate the average inventory. Therefore, the ratio cannot be computed.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_03620": {
+  "sub_queries": [
+   "PepsiCo FY2022 income statement operating income depreciation amortization",
+   "PepsiCo FY2022 cash flow statement capital expenditures"
+  ],
+  "packed_pages": [
+   100,
+   60,
+   64,
+   52,
+   54,
+   63,
+   62,
+   50,
+   117
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nBased on the provided excerpts:\n- Depreciation and amortization (FY2022): $2,763 million (from Consolidated Statement of Cash Flows)\n- Capital spending (FY2022): $5,207 million (from Consolidated Statement of Cash Flows)\n- Unadjusted operating income: Not provided in the excerpts (the Consolidated Statement of Income section contains only a header with no data).\n\nSince the operating income figure is missing from the provided text, the calculation cannot be completed.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_04481": {
+  "sub_queries": [
+   "PepsiCo FY2022 operating income P&L",
+   "PepsiCo FY2022 depreciation and amortization cash flow statement"
+  ],
+  "packed_pages": [
+   100,
+   60,
+   64,
+   52,
+   62,
+   39,
+   101,
+   63,
+   50,
+   47
+  ],
+  "both_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nUnadjusted Operating Income (2022) = $11,512 million (Page 39)\nDepreciation & Amortization (2022) = $2,763 million (Page 63)\nUnadjusted EBITDA = $11,512M + $2,763M = $14,275 million\nNet Revenue (2022) = $86,392 million (Page 39)\nEBITDA Margin = ($14,275M / $86,392M) \u00d7 100 \u2248 16.5%\n\nANSWER: 16.5%"
+ },
+ "financebench_id_06247": {
+  "sub_queries": [
+   "Walmart FY2017 FY2018 accounts payable inventory balance sheet",
+   "Walmart FY2018 cost of goods sold income statement"
+  ],
+  "packed_pages": [
+   51,
+   56,
+   55,
+   41,
+   61,
+   293,
+   60,
+   40
+  ],
+  "both_gold_pages_packed": false,
+  "correct": false,
+  "verdict": "abstained",
+  "reply": "\n\nThe provided excerpts do not include the Consolidated Balance Sheet (Statement of Financial Position), which is necessary to determine the absolute Accounts Payable balances for FY2017 and FY2018. While the Cash Flow statement provides the *changes* in accounts payable and inventories, the actual ending balances required to calculate the average accounts payable are missing. Therefore, the DPO cannot be computed from the given information.\n\nANSWER: NOT STATED"
+ },
+ "financebench_id_06741": {
+  "sub_queries": [
+   "Walmart FY2018 FY2019 FY2020 operating income P&L",
+   "Walmart FY2018 FY2019 FY2020 depreciation and amortization cash flow statement"
+  ],
+  "packed_pages": [
+   36,
+   54,
+   35,
+   148,
+   80,
+   52,
+   45
+  ],
+  "both_gold_pages_packed": false,
+  "correct": true,
+  "verdict": "correct",
+  "reply": "\n\nBased on the provided excerpts:\n- **FY2020:** Operating Income = $20,568M; D&A = $10,987M; Net Sales = $519,926M  \n  EBITDA = $20,568M + $10,987M = $31,555M  \n  Margin = ($31,555M / $519,926M) \u00d7 100 = 6.07%\n- **FY2019:** Operating Income = $21,957M; D&A = $10,678M; Net Sales = $510,329M  \n  EBITDA = $21,957M + $10,678M = $32,635M  \n  Margin = ($32,635M / $510,329M) \u00d7 100 = 6.39%\n- **FY2018:** Operating Income = $20,437M; D&A = $10,529M; Net Sales = $495,761M  \n  EBITDA = $20,437M + $10,529M = $30,966M  \n  Margin = ($30,966M / $495,761M) \u00d7 100 = 6.25%\n\n3-Year Average Margin = (6.07% + 6.39% + 6.25%) / 3 = 6.24% \u2248 6.2%\n\nANSWER: 6.2%"
+ }
+}
